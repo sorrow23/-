@@ -306,7 +306,17 @@ async function doSync(manual){
     observe(S);save(true);if(norm(S)!==before)refreshAfterSync();
     const snapshot=norm(S),files={[own]:{content:snapshot}};
     if(!id){files[GF]={content:snapshot};const g=await gh("/gists","POST",{description:"蓝桥杯备赛计划 · 三端同步",public:false,files});id=g.id}
-    else if(!existing||norm(existing)!==snapshot)await gh("/gists/"+id,"PATCH",{files});
+    else if(!existing||norm(existing)!==snapshot){
+      // Different files still share one Git-backed Gist revision. Replay only
+      // this installation's idempotent file update when GitHub rejects a race.
+      for(let attempt=0;;attempt++){
+        if(cfg!==SC)return;
+        try{await gh("/gists/"+id,"PATCH",{files});break}
+        catch(err){if(!err.message.includes("（409）")||attempt>=4)throw err;
+          setSync("run","其他设备也在同步，正在重试…");
+          await new Promise(resolve=>setTimeout(resolve,350*2**attempt+Math.random()*400))}
+      }
+    }
     if(cfg!==SC)return;cfg.gist=id;cfg.last=new Date().toLocaleString();saveSC();
     setSync("ok","已同步 "+cfg.last);if($("#syGist")&&document.activeElement!==$("#syGist"))$("#syGist").value=id;
     if($("#syncId"))$("#syncId").textContent=id;
