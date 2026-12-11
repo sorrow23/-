@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111827">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="蓝桥杯备赛">
+<meta name="format-detection" content="telephone=no">
+<title>第18届蓝桥杯 Java 大学B组 · 零基础冲省一 每日备赛计划</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--tx:#1f2937;--mu:#6b7280;--bd:#e5e7eb;--pr:#2563eb;--ok:#16a34a;--wa:#d97706;--er:#dc2626;--p1:#0ea5e9;--p2:#8b5cf6;--p3:#f59e0b;--p4:#ef4444}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.7 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--tx)}
+a{color:var(--pr);text-decoration:none}a:hover{text-decoration:underline}
+header{background:#111827;color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+header h1{font-size:17px;margin:0;font-weight:600}
+header .meta{font-size:13px;color:#d1d5db}
+header .meta b{color:#fbbf24}
+nav{display:flex;gap:4px;background:#fff;border-bottom:1px solid var(--bd);padding:0 12px;position:sticky;top:0;z-index:5;overflow-x:auto}
+nav button{border:0;background:none;padding:11px 14px;font-size:14px;cursor:pointer;color:var(--mu);border-bottom:2px solid transparent;white-space:nowrap}
+nav button.on{color:var(--pr);border-color:var(--pr);font-weight:600}
+main{max-width:1280px;margin:0 auto;padding:14px}
+.tab{display:none}.tab.on{display:block}
+.layout{display:grid;grid-template-columns:300px 1fr;gap:14px;align-items:start}
+aside{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px;max-height:calc(100vh - 70px);overflow:auto;position:sticky;top:56px}
+.wk{margin-bottom:8px}.wkt{font-size:12.5px;color:var(--mu);margin:4px 0}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.p1{background:var(--p1)}.p2{background:var(--p2)}.p3{background:var(--p3)}.p4{background:var(--p4)}
+.chips{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.chip{font-size:11px;padding:4px 0;border:1px solid var(--bd);background:#fafafa;border-radius:5px;cursor:pointer;color:#374151}
+.chip.part{background:#fef3c7}.chip.full{background:#bbf7d0}.chip.test{font-weight:700}
+.chip.today{outline:2px solid var(--wa)}.chip.cur{border-color:var(--pr);box-shadow:0 0 0 2px #bfdbfe inset}
+.chip.dbl{border:1.5px dashed var(--p2)}.chip.buf{background:#e0f2fe}
+.tg.gh{background:#111827;color:#fff}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.btn{border:1px solid var(--bd);background:#fff;border-radius:7px;padding:6px 11px;cursor:pointer;font-size:13.5px}
+.btn:hover{border-color:var(--pr)}.btn.pr{background:var(--pr);color:#fff;border-color:var(--pr)}
+.btn.sm{padding:3px 8px;font-size:12.5px}
+input,select,textarea{font:inherit;border:1px solid var(--bd);border-radius:7px;padding:6px 8px;background:#fff}
+textarea{width:100%;min-height:70px;resize:vertical}
+.badge{display:inline-block;color:#fff;border-radius:5px;padding:1px 8px;font-size:12px;margin-right:6px}
+.dh h2{margin:6px 0 6px;font-size:21px}
+.sub{color:var(--mu);font-size:13px}
+.bar{height:8px;background:#eef0f3;border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--ok)}
+.step{border-left:4px solid var(--pr);padding-left:12px}
+.step h3{margin:0 0 8px;font-size:16.5px}.step h3 small{color:var(--mu);font-weight:400;font-size:12.5px;margin-left:6px}
+.s2{border-color:var(--p2)}.s3{border-color:var(--p3)}
+.kp{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:8px;padding:9px 12px;margin-bottom:9px}
+.kp b{color:#0f172a}
+ul.res{margin:0 0 8px;padding-left:4px;list-style:none}ul.res li{margin:5px 0}
+.tg{display:inline-block;font-size:11.5px;border-radius:4px;padding:0 6px;margin-right:6px;background:#e0e7ff;color:#3730a3}
+.tg.v{background:#fee2e2;color:#991b1b}.tg.lg{background:#dcfce7;color:#166534}.tg.lc{background:#ffedd5;color:#9a3412}.tg.lq{background:#e0f2fe;color:#075985}.tg.tx{background:#f3f4f6;color:#374151}
+.ck{display:flex;gap:8px;align-items:flex-start;padding:5px 6px;border-radius:6px}.ck:hover{background:#f8fafc}
+.ck input{margin-top:5px;width:16px;height:16px;flex:none}
+.ck.done span.t{color:var(--mu);text-decoration:line-through}
+.lab{font-size:12.5px;font-weight:700;margin:8px 0 2px}.lab.must{color:var(--er)}.lab.opt{color:var(--mu)}
+.adj{background:#fffbeb;border:1px solid #fde68a}.adj li{margin:3px 0}
+.low{background:#f0f9ff;border:1px solid #bae6fd}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}th{background:#f9fafb}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat div{background:#f8fafc;border:1px solid var(--bd);border-radius:8px;padding:10px}.stat b{font-size:22px;display:block}
+.wi{border:1px solid var(--bd);border-radius:8px;padding:9px 11px;margin-bottom:8px}
+.wi.due{border-color:var(--wa);background:#fffbeb}.wi.ok{opacity:.65}
+.guide h3{margin:18px 0 6px;font-size:17px;border-left:4px solid var(--pr);padding-left:8px}
+.guide p{margin:6px 0}
+.note{font-size:12.5px;color:var(--mu)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hm{display:grid;grid-template-columns:70px repeat(7,1fr);gap:3px;font-size:11.5px}
+.hm span{padding:3px;border-radius:4px;text-align:center;background:#f3f4f6}
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+button,a,label,.chip{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+table{word-break:break-word}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+code{word-break:break-all}
+#syncDot,#syncDot2{display:inline-block;width:8px;height:8px;border-radius:50%;background:#6b7280;margin-right:4px}
+aside{position:sticky}
+.sy-ok{background:#22c55e!important}.sy-run{background:#f59e0b!important}.sy-err{background:#ef4444!important}
+.sidetg{display:none}
+/* 平板横屏 / 小笔记本 */
+@media(min-width:861px) and (max-width:1100px){.layout{grid-template-columns:250px 1fr}}
+/* 平板竖屏 + 手机 */
+@media(max-width:860px){
+ .layout{grid-template-columns:1fr}
+ aside{position:relative;top:0;max-height:300px}
+ aside.fold{max-height:118px}
+ .sidetg{display:inline-block}
+ .grid2{grid-template-columns:1fr}.dh h2{font-size:18px}
+ nav{top:0}
+}
+/* 手机 */
+@media(max-width:600px){
+ header{padding:10px 12px calc(10px) 12px}header h1{font-size:15px}header .meta{font-size:12px;line-height:1.6}
+ header details{width:100%}
+ header details input[type=date]{width:100%}
+ main{padding:8px}
+ .card{padding:12px;border-radius:9px}
+ .step{padding-left:10px}
+ .step h3 small{display:block;margin:2px 0 0}
+ nav{padding:0 4px}nav button{padding:10px 9px;font-size:13.5px}
+ .toolbar{gap:6px}.toolbar #pick{order:-1;flex:1 1 100%}.toolbar .btn{flex:1 1 0;padding:9px 6px}
+ #rangeNote{flex-basis:100%}
+ .chip{padding:7px 0;font-size:11px}
+ .ck{padding:8px 4px}.ck input{width:20px;height:20px;margin-top:3px}
+ .btn.sm{padding:6px 10px;font-size:13px}
+ input,select,textarea{font-size:16px}  /* 防止 iOS 聚焦时自动放大 */
+ .stat{grid-template-columns:1fr 1fr}.stat b{font-size:19px}
+ .hm{grid-template-columns:44px repeat(7,1fr);font-size:10px}
+ .hm span{padding:3px 1px}
+ table{font-size:13px}th,td{padding:5px 6px}
+ .dh h2{font-size:17px}
+ .kp{padding:8px 10px}
+}
+#side{overscroll-behavior:contain}.layout>*,.grid2>*,header>*,.card{min-width:0}
+@media(max-width:860px){
+ #side.fold .wk:not(.active-week){display:none}#side.fold{max-height:none}
+ .guide,.card{overflow-wrap:anywhere}.guide table,.card table{display:block;overflow-x:auto}
+}
+@media(max-width:600px){.toolbar #pick{min-width:0;width:100%}input:not([type=checkbox]),select,textarea{font-size:16px!important}header details label input{max-width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>第18届蓝桥杯 Java 大学B组 · 零基础冲省一 · 每日备赛计划</h1>
+  <div class="meta" id="hmeta"></div></div>
+  <details style="font-size:13px"><summary style="cursor:pointer">⚙ 设置（日期/时长）</summary>
+    <div style="background:#1f2937;padding:10px;border-radius:8px;margin-top:6px;display:grid;gap:6px">
+      <label>计划开始日期（默认=首次打开当天）<input type="date" id="sStart"></label>
+      <label>省赛日期（假设，可改）<input type="date" id="sContest"></label>
+      <label>工作日每天(小时) <input type="number" step="0.5" min="0.5" max="8" id="sWd" style="width:70px"></label>
+      <label>周末每天(小时) <input type="number" step="0.5" min="0.5" max="10" id="sWe" style="width:70px"></label>
+      <div class="row"><button class="btn sm" id="sSave">保存</button><button class="btn sm" id="sBack">从今天重新排期（只排未完成）</button></div>
+    </div>
+  </details>
+</header>
+<nav id="nav">
+  <button data-t="plan" class="on">📅 每日计划</button>
+  <button data-t="wrong">📕 错题本</button>
+  <button data-t="prog">📈 进度记录</button>
+  <button data-t="sync"><span id="syncDot"></span>三端同步</button>
+  <button data-t="guide">📘 备赛指南（假设/平台/规则）</button>
+</nav>
+<main>
+<section class="tab on" id="t-plan">
+  <div class="toolbar">
+    <button class="btn" id="prev">◀ 前一天</button>
+    <input type="date" id="pick">
+    <button class="btn" id="next">后一天 ▶</button>
+    <button class="btn pr" id="today">回到今天</button>
+    <span class="note" id="rangeNote"></span>
+    <button class="btn sm sidetg" id="sideTg" aria-controls="side" aria-expanded="false">📅 展开日历</button>
+  </div>
+  <div class="layout">
+    <aside id="side" class="fold"></aside>
+    <div id="day"></div>
+  </div>
+</section>
+<section class="tab" id="t-wrong"></section>
+<section class="tab" id="t-prog"></section>
+<section class="tab guide" id="t-sync"></section>
+<section class="tab guide" id="t-guide"></section>
+</main>
+
+<script>
+/* ===================== 工具 ===================== */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd=s=>{const a=s.split("-").map(Number);return Date.UTC(a[0],a[1]-1,a[2])};
+const fd=t=>new Date(t).toISOString().slice(0,10);
+const todayStr=()=>{const n=new Date();return fd(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))};
+const WD="日一二三四五六";
+const KEY="lq18_javaB_plan_v2";
+function defaults(){return{start:"",contest:"2027-04-10",wd:2.5,we:4,checks:{},notes:{},logs:{},wrong:[],bchk:{},excl:[],mt:{},del:{},setT:0,rst:0}}
+function backfill(s){   // 给没有修改时间的旧数据补上时间戳 1，保证同步合并时不丢
+  s.mt=s.mt||{};const m=s.mt,f=k=>{if(!m[k])m[k]=1};
+  Object.keys(s.checks||{}).forEach(u=>Object.keys(s.checks[u]||{}).forEach(id=>f("c:"+u+":"+id)));
+  Object.keys(s.notes||{}).forEach(u=>f("n:"+u));
+  Object.keys(s.logs||{}).forEach(d=>f("l:"+d));
+  Object.keys(s.bchk||{}).forEach(d=>Object.keys(s.bchk[d]||{}).forEach(k=>f("b:"+d+":"+k)));
+  (s.wrong||[]).forEach(w=>{if(!w.ut)w.ut=1});
+  return s;
+}
+function load(){
+  let o=null;
+  try{o=JSON.parse(localStorage.getItem(KEY)||"null");
+    if(!o){const v1=JSON.parse(localStorage.getItem("lq18_javaB_plan_v1")||"null");   // 迁移旧版：勾选/笔记/错题按单元编号沿用
+      if(v1)o={contest:v1.contest,wd:v1.wd,we:v1.we,checks:v1.checks||{},notes:v1.notes||{},wrong:v1.wrong||[]}}}catch(e){o=null}
+  const s=Object.assign(defaults(),o||{});
+  if(!s.start)s.start=todayStr();   // 从今天（首次打开当天）开始算
+  if(o&&o.setT==null)s.setT=1;           // 已有数据的设备：设置时间记为 1；全新设备为 0，首次同步时让位给云端
+  return backfill(s);
+}
+let S=load();
+let syncTimer=null;
+function save(quiet){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){alert("本地保存失败："+e.message)}
+  if(!quiet&&SC.token&&SC.auto){clearTimeout(syncTimer);syncTimer=setTimeout(()=>doSync(false),4000)}}
+let logical=0;
+function observe(s){for(const v of [s.setT,s.rst,...Object.values(s.mt||{}),...Object.values(s.del||{}),...(s.wrong||[]).map(w=>w.ut)])if(Number.isSafeInteger(v))logical=Math.max(logical,v)}
+observe(S);const tick=()=>logical=Math.max(Date.now(),logical+1);
+const touch=k=>{S.mt[k]=tick()};
+const touchSet=()=>{S.setT=tick()};
+
+/* ===================== 合并（多设备同步核心：逐项按修改时间取新） ===================== */
+function gv(s,k){const p=k.split(":");
+  if(p[0]==="c")return (s.checks[p[1]]||{})[p[2]];
+  if(p[0]==="n")return s.notes[p[1]];
+  if(p[0]==="l")return s.logs[p[1]];
+  if(p[0]==="b")return (s.bchk[p[1]]||{})[p[2]]}
+function sv(s,k,v){const p=k.split(":");if(v===undefined)return;
+  if(p[0]==="c")(s.checks[p[1]]=s.checks[p[1]]||{})[p[2]]=v;
+  else if(p[0]==="n")s.notes[p[1]]=v;
+  else if(p[0]==="l")s.logs[p[1]]=v;
+  else if(p[0]==="b")(s.bchk[p[1]]=s.bchk[p[1]]||{})[p[2]]=v}
+// Every installation owns one file. A PATCH never replaces another device's file.
+const SKEY="lq18_sync_cfg", GF="lanqiao18-sync.json", API="https://api.github.com";
+let SC={};try{SC=JSON.parse(localStorage.getItem(SKEY)||"{}")||{}}catch{}
+if(SC.auto==null)SC.auto=true;
+const saveSC=()=>localStorage.setItem(SKEY,JSON.stringify(SC));
+const validID=id=>typeof id==="string"&&/^[0-9a-f]{16,64}$/i.test(id);
+function shard(){
+  const k="lq18_sync_install";let id=localStorage.getItem(k);
+  if(!validID(id)){id=Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,"0")).join("");localStorage.setItem(k,id)}
+  return "lanqiao18-device-"+id+".json";
+}
+let syncing=false,syncAgain=false,syncState="",syncMsg=SC.token?"已配置，等待同步":"未配置";
+function setSync(state,msg){
+  syncState=state;syncMsg=msg;for(const k of ["#syncDot","#syncDot2"]){const d=$(k);if(d){d.className=state?"sy-"+state:"";d.title=msg}}
+  if($("#syncMsg"))$("#syncMsg").textContent=msg;
+}
+function deviceName(){const ua=navigator.userAgent;if(/iPad/.test(ua)||(/Mac/.test(navigator.platform)&&navigator.maxTouchPoints>1))return "iPad 平板";
+  if(/iPhone|iPod/.test(ua))return "iPhone 手机";if(/Android/.test(ua))return /Mobile/.test(ua)?"Android 手机":"Android 平板";
+  return (/Windows/.test(ua)?"Windows":/Mac/.test(ua)?"Mac":/Linux/.test(ua)?"Linux":"桌面浏览器")+" 电脑"}
+function validate(x){
+  const bad=()=>{throw Error("不是有效的蓝桥杯进度，原数据未覆盖")}, map=y=>y&&typeof y==="object"&&!Array.isArray(y);
+  const stamp=v=>Number.isSafeInteger(v)&&v>=0&&v<8e15, date=v=>typeof v==="string"&&/^\d{4}-\d\d-\d\d$/.test(v)&&Number.isFinite(pd(v))&&fd(pd(v))===v;
+  const entries=(v,fn)=>{if(!map(v))bad();Object.entries(v).forEach(([k,z])=>{if(!fn(k,z))bad()});return true};
+  const unit=k=>/^\d{1,4}$/.test(k),task=k=>/^(learn|sum|[mo]\d+)$/.test(k),safe=k=>/^[\w-]{1,100}$/.test(k)&&!(k in Object.prototype);
+  if(!map(x)||!["checks","notes","wrong","logs","bchk"].some(k=>k in x))bad();
+  for(const k of Object.keys(x))if(!(k in defaults())||k in Object.prototype)bad();
+  for(const k of ["start","contest"])if(x[k]!=null&&x[k]!==""&&!date(x[k]))bad();
+  if(x.start&&x.contest&&pd(x.contest)-pd(x.start)>864e5*3660)bad();
+  for(const k of ["wd","we"])if(x[k]!=null&&!(Number.isFinite(+x[k])&&+x[k]>0&&+x[k]<=24))bad();
+  for(const k of ["setT","rst"])if(k in x&&!stamp(x[k]))bad();
+  if("excl" in x&&(!Array.isArray(x.excl)||!x.excl.every(n=>Number.isInteger(n)&&n>=0)))bad();
+  if("checks" in x)entries(x.checks,(k,v)=>unit(k)&&entries(v,(k,b)=>task(k)&&typeof b==="boolean"));
+  if("bchk" in x)entries(x.bchk,(k,v)=>date(k)&&entries(v,(k,b)=>/^[abc]$/.test(k)&&typeof b==="boolean"));
+  if("notes" in x)entries(x.notes,(k,v)=>unit(k)&&typeof v==="string");
+  if("logs" in x)entries(x.logs,(k,v)=>date(k)&&map(v)&&[v.min,v.mood].every(n=>n==null||/^\d*(?:\.\d+)?$/.test(String(n))));
+  if("del" in x)entries(x.del,(k,v)=>safe(k)&&stamp(v));
+  if("mt" in x)entries(x.mt,(k,v)=>{let [a,b,c,...rest]=k.split(":");return !rest.length&&stamp(v)&&(a==="c"&&unit(b)&&task(c)||a==="b"&&date(b)&&/^[abc]$/.test(c)||a==="n"&&unit(b)&&c===undefined||a==="l"&&date(b)&&c===undefined)});
+  if("wrong" in x&&(!Array.isArray(x.wrong)||!x.wrong.every(w=>map(w)&&safe(String(w.id))&&typeof w.t==="string"&&
+    Number.isInteger(w.day)&&Number.isInteger(w.st)&&date(w.date)&&date(w.next)&&(!("ut" in w)||stamp(w.ut)))))bad();
+  return x;
+}
+const norm=s=>JSON.stringify(s,(_,v)=>v&&typeof v==="object"&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
+function merge(A,B){
+  const init=x=>backfill(Object.assign(defaults(),x));A=init(A);B=init(B);
+  const o=defaults(), pick=(a,b,ta,tb)=>ta!==tb?(ta>tb?a:b):(norm(a)>norm(b)?a:b);
+  const settings=s=>Object.fromEntries(["start","contest","wd","we","excl"].map(k=>[k,s[k]]));
+  Object.assign(o,pick(settings(A),settings(B),A.setT,B.setT));o.setT=Math.max(A.setT,B.setT);o.rst=Math.max(A.rst,B.rst);
+  for(const k of new Set([...Object.keys(A.mt),...Object.keys(B.mt)])){
+    const a=A.mt[k]||0,b=B.mt[k]||0,t=Math.max(a,b);if(t<=o.rst)continue;
+    o.mt[k]=t;sv(o,k,pick(gv(A,k),gv(B,k),a,b));
+  }
+  for(const s of [A,B])for(const [k,t] of Object.entries(s.del))o.del[k]=Math.max(t,o.del[k]||0);
+  const W=new Map();for(const w of [...A.wrong,...B.wrong]){if(o.del[w.id]||w.ut<=o.rst)continue;
+    const old=W.get(w.id);W.set(w.id,old?pick(old,w,old.ut,w.ut):w)}
+  o.wrong=Array.from(W.values()).sort((a,b)=>String(a.id)<String(b.id)?-1:1);return o;
+}
+async function request(url,opts){
+  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),25000);
+  try{const r=await fetch(url,{...opts,signal:ctrl.signal,cache:"no-store",referrerPolicy:"no-referrer"});
+    if(!r.ok)throw Error((({401:"令牌无效或已过期",403:"无权限或请求受限，请检查 gist 权限",404:"找不到同步数据，请检查同步 ID",429:"请求过于频繁，请稍后重试"})[r.status]||"GitHub 请求失败")+"（"+r.status+"）");
+    return await r.text()
+  }catch(e){if(e.name==="AbortError")throw Error("连接超时，请检查网络");throw e}finally{clearTimeout(timer)}
+}
+async function doSync(manual){
+  if(!SC.token||(!manual&&!SC.auto))return;if(!navigator.onLine){setSync("err","离线中，联网后自动同步");return}
+  if(syncing){syncAgain=true;return}syncing=true;const cfg=SC,token=cfg.token;
+  const gh=async(path,method="GET",body)=>JSON.parse(await request(API+path,{method,headers:{Authorization:"Bearer "+token,Accept:"application/vnd.github+json","Content-Type":"application/json"},body:body?JSON.stringify(body):undefined}));
+  setSync("run","同步中…");
+  try{
+    const own=shard();let id=cfg.gist;if(id&&!validID(id))throw Error("同步 ID 格式不正确");
+    if(!id){let matches=[];
+      for(let p=1;;p++){const rows=await gh("/gists?per_page=100&page="+p);matches.push(...rows.filter(g=>g.public===false&&Object.hasOwn(g.files,GF)));if(rows.length<100)break}
+      if(matches.length>1)throw Error("找到多份计划，请填写第一台设备显示的同步 ID");id=matches[0]?.id;
+    }
+    if(cfg!==SC)return;
+    let existing,remote=null;
+    if(id){
+      if(!validID(id))throw Error("同步 ID 格式不正确");const g=await gh("/gists/"+id);
+      if(g.public!==false||!g.files?.[GF]||g.truncated)throw Error("目标不是完整的非公开计划 Gist，已停止写入");
+      for(const [name,file] of Object.entries(g.files)){
+        if(name!==GF&&!/^lanqiao18-device-[a-f0-9]{32}\.json$/.test(name))continue;
+        let txt=file.content;if(file.truncated){const u=new URL(file.raw_url);if(u.origin!=="https://gist.githubusercontent.com")throw Error("文件地址异常");txt=await request(u.href,{})}
+        let obj;try{obj=validate(JSON.parse(txt))}catch{throw Error("云端文件 "+name+" 格式异常，已停止写入")}
+        if(!obj.setT&&obj.start)obj.setT=1;if(name===own)existing=obj;remote=remote?merge(remote,obj):obj;
+      }
+    }
+    if(cfg!==SC)return;
+    const before=norm(S);if(remote)S=merge(S,remote);else if(!S.setT)S.setT=1;
+    observe(S);save(true);if(norm(S)!==before)refreshAfterSync();
+    const snapshot=norm(S),files={[own]:{content:snapshot}};
+    if(!id){files[GF]={content:snapshot};const g=await gh("/gists","POST",{description:"蓝桥杯备赛计划 · 三端同步",public:false,files});id=g.id}
+    else if(!existing||norm(existing)!==snapshot)await gh("/gists/"+id,"PATCH",{files});
+    if(cfg!==SC)return;cfg.gist=id;cfg.last=new Date().toLocaleString();saveSC();
+    setSync("ok","已同步 "+cfg.last);if($("#syGist")&&document.activeElement!==$("#syGist"))$("#syGist").value=id;
+    if($("#syncId"))$("#syncId").textContent=id;
+  }catch(e){if(cfg===SC)setSync("err","同步失败："+e.message+(/fetch|NetworkError|Load failed/i.test(e.message)?"（请检查网络，或使用同步码）":""))}
+  finally{syncing=false;if(syncAgain){syncAgain=false;setTimeout(()=>doSync(!!SC.token),100)}}
+}
+
+function refreshAfterSync(){   // 正在输入时不打断，只刷新数据
+  buildPlan();cur=clamp(cur);fillSet();
+  const a=document.activeElement;if(a&&(a.tagName==="TEXTAREA"||a.tagName==="INPUT")){a.addEventListener("blur",()=>setTimeout(()=>{if(document.querySelector("nav button.on").dataset.t==="plan"&&!$("#day").contains(document.activeElement))renderPlan()},0),{once:true});return renderHead()}
+  const t=document.querySelector("nav button.on").dataset.t;showTab(t,true)}
+/* 同步码：把全部数据编码成一段文字，可经微信/QQ/邮件发给自己，在另一台设备粘贴合并 */
+const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s)));
+const makeCode=()=>"LQ18:"+b64e(JSON.stringify(S));
+function readCode(t){t=(t||"").trim();if(t.indexOf("LQ18:")===0)t=t.slice(5);return JSON.parse(t[0]==="{"?t:b64d(t))}
+const idxOf=ds=>Math.round((pd(ds)-pd(S.start))/864e5);
+const dateOf=i=>fd(pd(S.start)+i*864e5);
+const wdOf=i=>new Date(pd(dateOf(i))).getUTCDay();
+
+/* ===================== 资源/题目解析 ===================== */
+const BV=k=>"https://search.bilibili.com/all?keyword="+encodeURIComponent(k);
+function res(s){
+  const i=s.indexOf(":"),c=s.slice(0,i),r=s.slice(i+1);
+  if(c==="bv")return{v:1,n:r,u1:BV(r)+"&order=click",u2:BV(r)+"&order=pubdate"};
+  const sp=r.indexOf(" "),p=r.slice(0,sp),n=r.slice(sp+1);
+  const base={ow:"https://oi-wiki.org/",ha:"https://www.hello-algo.com/",rn:"https://www.runoob.com/java/",url:""}[c];
+  return{n:n,u:base+p};
+}
+function prob(s){
+  const i=s.indexOf(":"),c=s.slice(0,i),r=s.slice(i+1);
+  if(c==="tx")return{c:"tx",n:r,u:""};
+  if(c==="lq")return{c:"lq",n:r,u:"https://www.lanqiao.cn/problems/?keyword="+encodeURIComponent(r)};
+  const sp=r.indexOf(" "),id=r.slice(0,sp),n=r.slice(sp+1);
+  if(c==="lg")return{c:"lg",n:id+" "+n,u:"https://www.luogu.com.cn/problem/"+id};
+  return{c:"lc",n:n,u:"https://leetcode.cn/problems/"+id+"/"};
+}
+const TAGN={lg:"洛谷",lc:"力扣",lq:"蓝桥云课",tx:"任务"};
+
+/* ===================== 阶段与周 ===================== */
+const PH=[
+ {n:"阶段一·基础夯实",c:"p1",col:"var(--p1)",r:"单元 D1–D35",g:"零基础学会竞赛用 Java：语法、集合、快读、基础算法（模拟/枚举/前缀和/差分/二分/双指针）。"},
+ {n:"阶段二·专题突破",c:"p2",col:"var(--p2)",r:"单元 D36–D91",g:"攻克省赛高频专题：搜索、贪心、DP、数论、图论、数据结构、字符串。"},
+ {n:"阶段三·真题训练",c:"p3",col:"var(--p3)",r:"单元 D92–D126",g:"历年省赛 Java B 组整套真题 + 全真模考 + 专题回炉，练考场策略。"},
+ {n:"阶段四·省一冲刺",c:"p4",col:"var(--p4)",r:"单元 D127–D146",g:"模板默写、错题二刷、部分分策略、考前环境演练与状态调整。"}];
+const phOf=i=>i<35?0:i<91?1:i<126?2:3;
+
+const T3=["tx:重做本周两套卷中失分最多的 3 题（不看题解）","tx:错题本中所有到期题目复习一遍"];
+const P3PASS="达标：3 题中 ≥2 题独立 AC，且本周模考估分不低于上周；未达标 → 下周「专题回炉日」继续本专题。";
+const WK=[null,
+ {n:"Java 环境与基础语法",f:"每天 10 分钟熟悉 IDE 快捷键（运行、格式化、注释）；学读英文报错（如 Exception in thread main …），建立自己的「报错词典」。",t:["lg:P5712 【深基3.例4】Apples","lg:P5713 【深基3.例5】洛谷团队系统","lg:P5737 【深基7.例3】闰年展示","lg:P1046 [NOIP2005 普及组] 陶陶摘苹果"],p:"达标：2 小时内 AC ≥ 3 题。"},
+ {n:"数组、字符串、方法与快读",f:"学会 IDE 断点调试（设断点、单步执行、看变量），出错先调试而不是乱改。",t:["lg:P5742 【深基7.例11】评等级","lg:P1914 小书童——凯撒密码","lg:P1125 [NOIP2008 提高组] 笨小猴","lg:P1055 [NOIP2008 普及组] ISBN 号码"],p:"达标：2 小时内 AC ≥ 3 题，且使用了自己的快读模板。"},
+ {n:"Java 集合框架",f:"手写一页「集合 API 速查卡」：ArrayList/HashMap/TreeMap/ArrayDeque/PriorityQueue 各 5 个常用方法。",t:["lg:P4715 【深基16.例1】淘汰赛","lg:P1160 队列安排","lc:top-k-frequent-elements 前 K 个高频元素"],p:"达标：2 小时内 AC ≥ 2 题，能不看资料写出各集合的声明与常用方法。"},
+ {n:"模拟、日期、进制、枚举、排序",f:"读题训练：每题先用笔圈出数据范围、输出格式、特殊情况，再动手写。",t:["lg:P2550 [AHOI2001] 彩票摇奖","lq:跑步锻炼","lg:P1618 三连击（升级版）","lg:P1088 [NOIP2004 普及组] 火星人"],p:"达标：2.5 小时内 AC ≥ 3 题。"},
+ {n:"前缀和/差分/二分/双指针（阶段测试1）",f:"建立「数据范围→复杂度」直觉：每题动手前先写一句复杂度估算。",t:["lg:P3406 海底高铁","lg:P1678 烦恼的高考志愿","lg:P1638 逛画展","lg:P2280 [HNOI2003] 激光炸弹"],p:"阶段测试1 达标：4 小时内 AC ≥ 3 题 → 进入阶段二；未达标 → 下周前两天回炉本阶段最弱专题，用周日缓冲补进度。"},
+ {n:"搜索：DFS / BFS / 记忆化",f:"画递归树：任选 1 题手画递归前 3 层，理解「选择—递归—撤销」。",t:["lg:P1141 01迷宫","lg:P1451 求细胞数量","lg:P1101 单词方阵","lg:P1683 入门"],p:"达标：2.5 小时 AC ≥ 3 题。"},
+ {n:"贪心与二分综合",f:"学会对拍：暴力程序 + 正解程序 + 随机数据生成，比较输出。",t:["lg:P4995 跳跳！","lg:P1209 [USACO1.3] 修理牛棚 Barn Repair","lg:P1478 陶陶摘苹果（升级版）"],p:"达标：2 小时 AC ≥ 2 题，并能说出贪心正确性的理由。"},
+ {n:"动态规划 I：线性与背包",f:"每道 DP 题先在纸上画 dp 表手算样例，再写代码。",t:["lg:P1802 5 倍经验日","lg:P1510 精卫填海","lg:P1832 A+B Problem（再升级）","lg:P1435 [IOI2000] 回文字串"],p:"达标：2.5 小时 AC ≥ 3 题。"},
+ {n:"动态规划 II：计数/区间/状压/树形",f:"整理「DP 模板速查表」并默写一次。",t:["lg:P1004 [NOIP2000 提高组] 方格取数","lg:P2196 [NOIP1996 提高组] 挖地雷","lg:P3146 [USACO16OPEN] 248 G"],p:"达标：2.5 小时 AC ≥ 2 题。"},
+ {n:"数学与数论",f:"建「数学公式本」：gcd、筛法、快速幂、逆元、组合数，各写模板 + 适用条件。",t:["lg:P1888 三角函数","lg:P1835 素数密度","lg:P2613 【模板】有理数取余"],p:"达标：2 小时 AC ≥ 2 题。"},
+ {n:"图论基础",f:"邻接表、链式前向星、Dijkstra、Kruskal 模板各默写一次并计时。",t:["lg:P1339 [USACO09OCT] Heat Wave G","lg:P1111 修复公路","lg:P1536 村村通","lg:P1983 [NOIP2013 普及组] 车站分级"],p:"达标：2.5 小时 AC ≥ 3 题。"},
+ {n:"数据结构进阶",f:"对比递归与迭代写法，掌握 Java 扩栈技巧（new Thread 指定栈大小）。",t:["lg:P1440 求m区间内的最小值","lg:P2251 质量检测","lg:P1816 忠诚","lg:P1198 [JSOI2008] 最大数"],p:"达标：2.5 小时 AC ≥ 3 题。"},
+ {n:"字符串、位运算与综合（阶段测试2）",f:"整理「考场检查清单 v1」：溢出、边界、IO、类名、输出格式。",t:["lq:k倍区间","lq:日志统计","lq:全球变暖","lq:包子凑数"],p:"阶段测试2 达标：4 小时 AC ≥ 3 题（或总分 ≥ 60%）→ 进入真题阶段；未达标 → 真题周的「专题回炉日」改为你的薄弱专题。"},
+ {n:"真题①：第12届 + 填空策略",f:"熟悉蓝桥云课在线判题流程，确认 Main 类、无 package。",t:T3,p:P3PASS},
+ {n:"真题②：第13届 + 部分分策略",f:"练「先写暴力」：每题 10 分钟内写出可提交的暴力版本。",t:T3,p:P3PASS},
+ {n:"真题③：第14届 + 时间分配",f:"制定个人 4 小时时间分配表，在模考中执行。",t:T3,p:P3PASS},
+ {n:"真题④：第15届 + Java 避坑",f:"整理 Java 坑清单，每次提交前过一遍。",t:T3,p:P3PASS},
+ {n:"真题⑤：第16届 + 自测对拍",f:"给 2 道题写暴力 + 随机数据对拍。",t:T3,p:P3PASS},
+ {n:"省一冲刺：模板与策略",f:"每天 15 分钟轮换默写模板。",t:[],p:""},
+ {n:"省一冲刺：错题二刷与模考",f:"错题本按错因排序二刷。",t:[],p:""},
+ {n:"考前调整与比赛日",f:"不学新算法，保手感、保睡眠。",t:[],p:""}];
+
+/* ===================== 每日内容 ===================== */
+const D=[];
+function d(t,k,r,m,o,s,x){D.push({t:t,k:k,r:r,m:m,o:o,s:s,test:!!x})}
+function wt(w){const W=WK[w];const stage=(w===5||w===13);
+ d((stage?"阶段测试 + ":"")+"第"+w+"周检测："+W.n,
+  "检测日=考场演练：关掉题解、只用 IDE 与笔记以外的本地环境，限时完成下列检测题；结束后对照达标标准判定，并把所有错题录入错题本。本日同时是「周缓冲日」：本周未完成的必做题在检测前先补完。",
+  ["bv:蓝桥杯 Java 备赛 "+W.n.replace(/（.*）/,"")+" 复习","url:https://www.luogu.com.cn/training/list 洛谷·官方题单广场（同类题加练）"],
+  W.t.concat(["tx:把本周模板/笔记整理成一页纸"]),
+  ["tx:补完本周未完成的必做题","tx:未达标的专题：下周按「次日调整规则」回炉"],
+  W.p+" 举一反三：写本周复盘——3 个收获、2 个错因、1 个下周改进动作。",1)}
+
+/* ---------- 阶段一 第1周 ---------- */
+d("环境搭建与第一个程序：Main 类 + Scanner",
+"安装 JDK（练习用 JDK 8/11/17 均可，比赛版本以当年官方通知为准）与 IntelliJ IDEA 社区版或 Eclipse。蓝桥杯 Java 提交铁律：类名必须是 Main、不能写 package 语句、使用标准输入输出。掌握 public static void main、Scanner 读入 nextInt/next/nextLine、System.out.println 输出。",
+["rn:java-environment-setup.html 菜鸟教程·Java 开发环境配置","ow:lang/java/ OI Wiki·Java 速成（竞赛向）","bv:黑马程序员 Java 零基础 入门","url:https://www.luogu.com.cn/training/list 洛谷·官方入门题单"],
+["lg:P1001 A+B Problem","lg:P5703 【深基2.例5】苹果采购","lg:P5704 【深基2.例6】字母转换"],
+["lg:P5705 【深基2.例7】数字反转","tx:不看代码默写 Main 模板 3 遍"],
+"记住「Main 类 + 无 package + Scanner」模板。变式：读入未知组数的数据，用 while(sc.hasNextInt()) 循环处理。");
+d("变量、数据类型与运算符（溢出意识）",
+"int 约 ±2.1×10^9，超出用 long（字面量加 L）；整数除法向零截断，% 结果符号随被除数；浮点比较用误差 1e-9；强制转换 (int)、Math.max/min/abs/sqrt/pow。蓝桥填空题常因 int 溢出丢分，养成「看范围定类型」习惯。",
+["rn:java-basic-datatypes.html 菜鸟教程·基本数据类型","rn:java-operators.html 菜鸟教程·运算符","bv:Java 基本数据类型 运算符 零基础"],
+["lg:P5706 【深基2.例8】再分肥宅水","lg:P5708 【深基2.习2】三角形面积","lg:P5709 【深基2.习6】Apples Prologue"],
+["tx:分别用 int 和 long 计算 20!，观察溢出","lg:P5705 【深基2.例7】数字反转"],
+"变式：把题目数据范围放大到 1e18，哪些变量要改 long？哪些需要 BigInteger？总结「看范围定类型」。");
+d("分支结构 if / switch 与闰年判断",
+"if/else if/else、switch、逻辑运算短路（&& ||）；多条件时先写最特殊的情况。闰年判断 (y%4==0&&y%100!=0)||y%400==0 是日期类真题的基石，务必背熟。",
+["rn:java-if-else-switch.html 菜鸟教程·条件语句","bv:Java if switch 分支结构 零基础"],
+["lg:P5710 【深基3.例2】数的性质","lg:P5711 【深基3.例3】闰年判断","lg:P5714 【深基3.例7】肥胖问题","lg:P5715 【深基3.例8】三位数排序"],
+["lg:P5716 【深基3.例9】月份天数","lg:P5717 【深基3.习8】三角形分类"],
+"变式：用数组 days={31,28,31,…} 查表代替 switch 求月份天数。总结「多分支 → 查表」的思想。");
+d("循环结构：累加、计数、求最值",
+"for/while/do-while 与 break/continue；三个万能模板：累加器、计数器、最值（初值用第一个元素或 Integer.MAX_VALUE）。循环边界写 < 还是 <= 是新手第一大错误来源，写完用最小样例手推一遍。",
+["rn:java-loop.html 菜鸟教程·循环结构","bv:Java for while 循环 练习 零基础"],
+["lg:P5718 【深基4.例2】找最小值","lg:P5720 【深基4.例4】一尺之棰","lg:P5722 【深基4.例11】数列求和","lg:P5724 【深基4.习5】求极差"],
+["lg:P5721 【深基4.例6】数字直角三角形","lg:P5727 【深基5.例3】冰雹猜想"],
+"变式：把「找最小值」改成「找次小值」。总结最值变量的两种初始化方式及各自风险。");
+d("循环嵌套与质数判断 O(√n)",
+"双重循环打印图形；质数判断只需枚举到 √n（写成 i*i<=n，i 用 long 防溢出），复杂度 O(√n)；使用 flag 标记 + 提前 break。",
+["ow:math/number-theory/prime/ OI Wiki·素数","bv:Java 循环嵌套 判断质数"],
+["lg:P5723 【深基4.例13】质数口袋","lg:P5725 【深基4.习8】求三角形","lg:P5726 【深基4.习9】打分"],
+["lg:P1217 [USACO1.5] 回文质数","lg:P5719 【深基4.例3】分类平均"],
+"变式：统计 [1,n] 内质数个数，n=1e7 时还能逐个 O(√n) 判断吗？（引出第 65 天的「筛法」）");
+d("一维数组与桶计数",
+"int[] a=new int[n]，下标从 0 开始，越界抛 ArrayIndexOutOfBoundsException；竞赛中常把数组开大一点（n+5）并从下标 1 开始用。桶计数：cnt[x]++ 统计出现次数。常用 Arrays.sort / Arrays.fill / Arrays.toString。",
+["rn:java-array.html 菜鸟教程·Java 数组","ha:chapter_array_and_linkedlist/array/ Hello 算法·数组（可切换 Java 代码）","bv:Java 数组 零基础 练习"],
+["lg:P1047 [NOIP2005 普及组] 校门外的树","lg:P5728 【深基5.例5】旗鼓相当的对手","lg:P1428 小鱼比可爱"],
+["lg:P1059 [NOIP2006 普及组] 明明的随机数","lg:P5729 【深基5.例7】工艺品制作"],
+"变式：校门外的树若 L=1e9，数组开不下怎么办？（预告：差分 + 离散化）总结「桶计数」适用条件：值域小。");
+wt(1);
+/* ---------- 第2周 ---------- */
+d("二维数组与方向数组",
+"int[][] g=new int[n][m]；按行列遍历；方向数组 dx={0,1,0,-1}, dy={1,0,-1,0} 实现蛇形/螺旋填数，越界或已访问就转向。方向数组是后续 DFS/BFS 的基础。",
+["rn:java-array.html 菜鸟教程·多维数组","bv:Java 二维数组 蛇形方阵 方向数组"],
+["lg:P5731 【深基5.习6】蛇形方阵","lg:P5732 【深基5.习7】杨辉三角","lg:P2615 [NOIP2015 提高组] 神奇的幻方"],
+["lc:spiral-matrix 螺旋矩阵","lg:P5730 【深基5.例10】显示屏"],
+"变式：把顺时针蛇形改为逆时针、或从中心向外。总结「dx/dy + 越界判断」模板。");
+d("字符、String 与 StringBuilder",
+"char 与 int 互转：c-'0'、c-'a'；String 不可变，常用 charAt、length、substring、indexOf、split、toCharArray；比较内容必须用 equals 而不是 ==；循环拼接用 StringBuilder（append、reverse、toString）。",
+["rn:java-string.html 菜鸟教程·String 类","rn:java-stringbuffer.html 菜鸟教程·StringBuilder","bv:Java String StringBuilder 常用方法"],
+["lg:P5733 【深基6.例1】自动修正","lg:P5734 【深基6.例6】文字处理软件","lg:P1308 [NOIP2011 普及组] 统计单词数"],
+["lg:P1055 [NOIP2008 普及组] ISBN 号码","lc:reverse-words-in-a-string 反转字符串中的单词"],
+"变式：统计字符串中每个字母出现次数（int[26]）。总结字符→下标映射 c-'a'。");
+d("方法（函数）与递归入门",
+"static 方法的定义、参数与返回值；递归 = 终止条件 + 缩小规模的自调用。Java 默认栈较小，递归深度超过约 1e4 级可能 StackOverflowError，后面会学扩栈（new Thread(null, r, \"\", 1<<26)）或改迭代。",
+["rn:java-methods.html 菜鸟教程·Java 方法","ha:chapter_computational_complexity/iteration_and_recursion/ Hello 算法·迭代与递归","bv:递归 入门 讲解 Java"],
+["lg:P5735 【深基7.例1】距离函数","lg:P5739 【深基7.例7】计算阶乘","lg:P5743 【深基7.习8】猴子吃桃","lg:P1028 [NOIP2001 普及组] 数的计算"],
+["lg:P1464 Function","lg:P5736 【深基7.例2】质数筛"],
+"变式：猴子吃桃分别用循环和递归写。总结「递归式 ↔ 递推式」互转方法。");
+d("类与对象、自定义排序（Comparator）",
+"用 class 存多字段记录（姓名、成绩、编号）；对象数组排序 Arrays.sort(arr,(a,b)->…)；比较器返回负/0/正，用 Integer.compare 避免相减溢出；多关键字排序：先比主关键字，相等再比次关键字。",
+["rn:java-object-classes.html 菜鸟教程·对象和类","ow:lang/java/ OI Wiki·Java 速成（排序部分）","bv:Java Comparator Lambda 多关键字排序"],
+["lg:P5740 【深基7.例9】最厉害的学生","lg:P1104 生日","lg:P1093 [NOIP2007 普及组] 奖学金"],
+["lg:P5738 【深基7.例4】歌唱比赛","lg:P1068 [NOIP2009 普及组] 分数线划定"],
+"变式：按成绩降序、同分按学号升序。总结比较器模板 (a,b)->a.s!=b.s?Integer.compare(b.s,a.s):Integer.compare(a.id,b.id)。");
+d("快速输入输出（竞赛必备）",
+"Scanner 在 1e5 以上数据量时明显偏慢。两种快读：BufferedReader + StringTokenizer（稳）；StreamTokenizer（快，但读超大 long 会丢精度，字符串需另处理）。输出用 PrintWriter，结束前 flush()。今天写好自己的 IO 模板并长期复用。",
+["ow:lang/java-pro/ OI Wiki·Java 进阶（输入输出优化）","url:https://docs.oracle.com/javase/8/docs/api/java/io/StreamTokenizer.html Oracle·StreamTokenizer 文档","bv:Java 算法竞赛 快读 快写 模板"],
+["lg:P1923 【深基9.例4】求第 k 小的数","lg:P1177 【模板】排序","tx:写好并保存快读模板（BufferedReader 版 + StreamTokenizer 版）"],
+["tx:分别用 Scanner 与快读读入 1e6 个数，对比耗时"],
+"变式：P1177 若用 int[] 直接 Arrays.sort 可能被特殊数据卡，可改 Integer[] 或先随机打乱。总结 Java 排序防卡技巧。");
+d("时间复杂度与数据范围估算",
+"经验值：1 秒约 1e8 次简单运算。n≤20 → 指数/状压；n≤500 → O(n³)；n≤5000 → O(n²)；n≤1e6 → O(n log n)/O(n)。读题第一步看数据范围决定算法，这也是拿「部分分」的核心技能。",
+["ha:chapter_computational_complexity/time_complexity/ Hello 算法·时间复杂度","bv:算法 时间复杂度 数据范围 估算"],
+["lg:P1059 [NOIP2006 普及组] 明明的随机数","lg:P1068 [NOIP2009 普及组] 分数线划定","lg:P1271 【深基9.例1】选举学生会"],
+["lc:two-sum 两数之和（对比 O(n²) 与 O(n)）"],
+"做一张「数据范围 → 可用复杂度」表贴在桌边。变式：选举学生会 n=2e6 时用计数排序。");
+wt(2);
+/* ---------- 第3周 ---------- */
+d("ArrayList 与包装类陷阱",
+"ArrayList<Integer>：add/get/set/size/remove（remove(int 下标) 与 remove(Object) 的区别）；List<int[]> 存多元组；Collections.sort/reverse/max。陷阱：两个 Integer 用 == 比较，在 -128~127 之外会出错，必须用 equals 或拆箱。",
+["rn:java-arraylist.html 菜鸟教程·ArrayList","bv:Java ArrayList 集合 刷题 常用方法"],
+["lg:P3156 【深基15.例1】询问学号","lg:P3613 【深基15.例2】寄包柜","lg:P1996 约瑟夫问题"],
+["lc:pascals-triangle 杨辉三角"],
+"变式：约瑟夫问题用 ArrayDeque 循环队列再写一遍。总结 Integer 缓存陷阱。");
+d("HashMap / HashSet：计数与查重",
+"HashMap 统计频次：map.merge(k,1,Integer::sum) 或 getOrDefault；HashSet 去重与 O(1) 查找；遍历 entrySet。经典思路：枚举一个数，用哈希表查另一个。",
+["rn:java-hashmap.html 菜鸟教程·HashMap","ha:chapter_hashing/hash_map/ Hello 算法·哈希表","bv:HashMap 计数 刷题 Java"],
+["lg:P1102 A-B 数对","lc:two-sum 两数之和","lg:P2580 于是他错误的点名开始了"],
+["lc:group-anagrams 字母异位词分组","lc:longest-consecutive-sequence 最长连续序列"],
+"变式：A-B 数对改为统计 A+B=C 的对数。总结「枚举一个、哈希查另一个」。");
+d("TreeMap / TreeSet：有序集合",
+"基于红黑树，插入/删除/查找 O(log n)；floor/ceiling/lower/higher/first/last 可直接求「最接近 x 的数」，这是 Java 选手的便利工具。TreeSet 不能存重复值，多重集合用 TreeMap<值,次数>。",
+["url:https://docs.oracle.com/javase/8/docs/api/java/util/TreeMap.html Oracle·TreeMap API","bv:Java TreeMap TreeSet ceiling floor 用法"],
+["lg:P5250 【深基17.例5】木材仓库","lg:P2234 [HNOI2002] 营业额统计"],
+["lc:my-calendar-i 我的日程安排表 I"],
+"变式：营业额统计改为「与前面最接近的两个数之差的和」。总结 TreeMap 模拟多重集合的增删写法。");
+d("栈、队列与 ArrayDeque",
+"用 ArrayDeque 代替 Stack/LinkedList：push/pop/peek 当栈，offer/poll/peek 当队列。「最近相关」用栈（括号匹配、表达式求值），「先来先服务」用队列（排队、缓存模拟）。",
+["ha:chapter_stack_and_queue/stack/ Hello 算法·栈","ha:chapter_stack_and_queue/queue/ Hello 算法·队列","bv:栈 队列 ArrayDeque Java 刷题"],
+["lg:P1739 表达式括号匹配","lg:P1449 后缀表达式","lg:P4387 【深基15.习9】验证栈序列","lg:P1540 [NOIP2010 提高组] 机器翻译"],
+["lc:valid-parentheses 有效的括号","lc:min-stack 最小栈"],
+"变式：括号种类扩展为 ()[]{}。总结栈与队列的使用信号。");
+d("优先队列（堆）",
+"PriorityQueue 默认小根堆，大根堆用 (a,b)->b-a（注意溢出时用 Integer.compare）或 Collections.reverseOrder()；O(log n) 取最值。「反复取最小/最大」就想到堆，合并果子是经典贪心 + 堆。",
+["ha:chapter_heap/heap/ Hello 算法·堆","bv:PriorityQueue 优先队列 Java 堆"],
+["lg:P3378 【模板】堆","lg:P1090 [NOIP2004 提高组] 合并果子","lc:kth-largest-element-in-an-array 数组中的第K个最大元素"],
+["lg:P1168 中位数","lc:top-k-frequent-elements 前 K 个高频元素"],
+"变式：合并果子改为每次合并 3 堆。总结堆的 3 个典型用途：Top-K、贪心取最值、Dijkstra。");
+d("BigInteger 与高精度",
+"Java 自带 BigInteger/BigDecimal：add/subtract/multiply/divide/mod/pow/modPow/compareTo。填空题求大数阶乘、大数运算可直接用。注意它比 long 慢得多；若只要求「对 M 取模」，应用 long 边算边取模。",
+["url:https://docs.oracle.com/javase/8/docs/api/java/math/BigInteger.html Oracle·BigInteger API","ow:math/bignum/ OI Wiki·高精度计算","bv:Java BigInteger 大数 用法"],
+["lg:P1601 A+B Problem（高精）","lg:P1303 A*B Problem","lg:P1009 [NOIP1998 普及组] 阶乘之和","lg:P1255 数楼梯"],
+["lq:阶乘求和"],
+"总结：何时 BigInteger、何时 long + 取模。变式：求 2^1000 的各位数字之和。");
+wt(3);
+/* ---------- 第4周 ---------- */
+d("模拟（一）：把规则翻译成代码",
+"模拟题 = 精确实现题目规则。先在纸上列出状态变量和每一步如何更新，再写代码；写完用样例逐步手推。蓝桥杯每年都有 1–2 道模拟/细节题，是省一必拿分。",
+["ow:basic/simulate/ OI Wiki·模拟","bv:蓝桥杯 Java 模拟题 讲解"],
+["lg:P1042 [NOIP2003 普及组] 乒乓球","lg:P1563 [NOIP2016 提高组] 玩具谜题","lg:P1328 [NOIP2014 提高组] 生活大爆炸版石头剪刀布"],
+["lg:P1067 [NOIP2009 普及组] 多项式输出","lq:时间显示"],
+"总结模拟三步：定义状态 → 写单步函数 → 主循环。变式：乒乓球改为 15 分制。");
+d("日期类问题（蓝桥高频）",
+"日期枚举模板：从起始日逐日 +1，维护年/月/日与星期，用 days 数组 + 闰年判断。也可用 java.time.LocalDate（plusDays、getDayOfWeek、isLeapYear）快速解填空。回文日期、顺子日期、星期计算都是历年真题原型。",
+["rn:java-date-time.html 菜鸟教程·日期时间","url:https://docs.oracle.com/javase/8/docs/api/java/time/LocalDate.html Oracle·LocalDate API","bv:蓝桥杯 日期问题 Java LocalDate"],
+["lg:P2010 [NOIP2016 普及组] 回文日期","lq:顺子日期","lq:星期计算","lq:日期统计"],
+["lq:跑步锻炼","lq:回文日期"],
+"手写 nextDay() 模板并背熟。变式：统计 2000–2099 年中「月份数=日期数」的天数。");
+d("进制转换与位运算基础",
+"Integer.toString(n,k)、Integer.parseInt(s,k)、Long.toBinaryString；手写短除法转 k 进制（逆序输出）。位运算：& | ^ ~ << >>，lowbit = x&-x，Integer.bitCount 数 1 的个数。",
+["ow:math/bit/ OI Wiki·位运算","bv:进制转换 位运算 算法 Java"],
+["lg:P1143 进制转换","lq:九进制转十进制","lq:X进制减法","lc:number-of-1-bits 位1的个数"],
+["lg:P1017 [NOIP2000 提高组] 进制转换"],
+"变式：判断一个数在二进制和八进制下的数位和是否相等。总结短除法模板。");
+d("枚举（一）：暴力枚举与降维",
+"枚举 = 确定枚举对象 + 范围 + 判断条件。优化关键是降维：由两个变量直接算出第三个。填空题可以直接暴力跑出答案（哪怕本地跑几十秒）。",
+["ow:basic/enumerate/ OI Wiki·枚举","bv:蓝桥杯 枚举 暴力 填空 Java"],
+["lg:P2241 统计方形（数据加强版）","lg:P1149 [NOIP2008 提高组] 火柴棒等式","lg:P3392 涂国旗","lq:卡片"],
+["lq:幸运数字","lq:货物摆放"],
+"变式：火柴棒等式改为 A-B=C。总结「填空先暴力、编程题再优化」。");
+d("枚举（二）：子集与排列",
+"二进制枚举子集 for(mask=0; mask<(1<<n); mask++)；DFS + used 数组生成排列/组合；n≤10 时全排列约 3.6e6 种可接受。",
+["ha:chapter_backtracking/permutations_problem/ Hello 算法·全排列问题","ha:chapter_backtracking/subset_sum_problem/ Hello 算法·子集和问题","bv:全排列 组合 DFS 回溯 Java"],
+["lg:P1706 全排列问题","lg:P1157 组合的输出","lg:P1036 [NOIP2002 普及组] 选数"],
+["lg:P1088 [NOIP2004 普及组] 火星人","lc:subsets 子集"],
+"变式：选数改为「和为完全平方数」。总结二进制枚举与 DFS 组合两种写法。");
+d("排序综合与离散化初识",
+"排序是很多算法的前置：排序后相邻比较、去重、二分。拼数题用 (a+b).compareTo(b+a) 排序；离散化 = 排序 + 去重 + 二分映射下标。",
+["ha:chapter_sorting/ Hello 算法·排序","ow:misc/discrete/ OI Wiki·离散化","bv:排序 离散化 Java 讲解"],
+["lg:P1012 [NOIP1998 提高组] 拼数","lg:P1781 宇宙总统","lg:P1116 车厢重组"],
+["lg:P1908 逆序对","lc:largest-number 最大数"],
+"变式：拼数改为拼出最小的数。总结「交换相邻两项更优 → 排序规则」的交换论证。");
+wt(4);
+/* ---------- 第5周 ---------- */
+d("一维前缀和",
+"s[i]=s[i-1]+a[i]，区间和 = s[r]-s[l-1]，O(1) 查询；下标从 1 开始避免边界判断；前缀和 + HashMap 可统计「和为 k 的子数组」。",
+["ow:basic/prefix-sum/ OI Wiki·前缀和 & 差分","bv:前缀和 差分 蓝桥杯 Java"],
+["lg:P8218 【深进1.例1】求区间和","lc:range-sum-query-immutable 区域和检索 - 数组不可变","lc:subarray-sum-equals-k 和为 K 的子数组"],
+["lg:P1115 最大子段和","lq:求和"],
+"变式：统计区间和能被 k 整除的子数组数（前缀和取模 + 计数）。总结「区间 → 前缀差」。");
+d("二维前缀和",
+"s[i][j]=s[i-1][j]+s[i][j-1]-s[i-1][j-1]+a[i][j]；子矩阵和用四项容斥。枚举上下边界 + 一维双指针可解「统计子矩阵」类真题。",
+["ow:basic/prefix-sum/ OI Wiki·二维前缀和","bv:二维前缀和 子矩阵 蓝桥杯"],
+["lg:P1719 最大加权矩形","lg:P2004 领地选择","lc:range-sum-query-2d-immutable 二维区域和检索 - 矩阵不可变"],
+["lq:统计子矩阵"],
+"画图记忆容斥公式。变式：求所有 k×k 正方形中和的最大值。");
+d("差分（一维/二维）",
+"区间 [l,r] 加 v：d[l]+=v, d[r+1]-=v，最后前缀和还原；二维差分改四个角。适用于「多次区间修改、最后统一查询」。",
+["ow:basic/prefix-sum/ OI Wiki·差分","bv:差分数组 二维差分 讲解"],
+["lg:P2367 语文成绩","lg:P3397 地毯","lg:P4552 [Poetize6] IncDec Sequence"],
+["lg:P1083 [NOIP2012 提高组] 借教室","lc:corporate-flight-bookings 航班预订统计"],
+"用差分重做「校门外的树」。总结：改多查一 → 差分；改一查多 → 前缀和。");
+d("二分查找（边界模板）",
+"在有序数组中找第一个 ≥x 的位置（lower_bound）：while(l<r){mid=(l+r)>>>1; if(a[mid]>=x) r=mid; else l=mid+1;}。Arrays.binarySearch 只保证找到任意一个，不适合找边界。",
+["ha:chapter_searching/binary_search/ Hello 算法·二分查找","ow:basic/binary/ OI Wiki·二分","bv:二分查找 模板 边界 讲解"],
+["lg:P2249 【深基13.例1】查找","lc:find-first-and-last-position-of-element-in-sorted-array 在排序数组中查找元素的第一个和最后一个位置","lg:P1102 A-B 数对（二分写法）"],
+["lc:search-in-rotated-sorted-array 搜索旋转排序数组"],
+"默写左边界、右边界两套模板各 2 遍。变式：求有序数组中等于 x 的元素个数。");
+d("二分答案（蓝桥高频）",
+"答案具有单调性（越大越难满足或越容易满足）时，二分答案 + check(mid) 判定，check 通常是 O(n) 贪心。信号词：「最大值最小」「最小值最大」「至少/至多」。",
+["ow:basic/binary/ OI Wiki·二分答案","bv:二分答案 蓝桥杯 Java 真题"],
+["lg:P1873 [COCI 2011/2012 #5] EKO / 砍树","lg:P2440 木材加工","lg:P2678 [NOIP2015 提高组] 跳石头"],
+["lg:P1182 数列分段 Section II","lq:冶炼金属","lq:分巧克力"],
+"总结识别信号与 check 写法。变式：跳石头改为「移走恰好 M 块」。");
+d("双指针与滑动窗口",
+"同向双指针维护窗口 [l,r]：r 右移扩张，条件不满足时 l 右移收缩，总复杂度 O(n)；前提是窗口满足单调性（扩大只会更「坏」或更「好」）。",
+["ow:misc/two-pointer/ OI Wiki·双指针","bv:双指针 滑动窗口 模板 讲解"],
+["lg:P1147 连续自然数和","lc:longest-substring-without-repeating-characters 无重复字符的最长子串","lc:minimum-size-subarray-sum 长度最小的子数组"],
+["lq:子串简写","lq:日志统计"],
+"变式：求「至多含 k 种字符的最长子串」。总结双指针模板与适用条件。");
+wt(5);
+/* ---------- 阶段二 第6周 搜索 ---------- */
+d("DFS 与回溯模板 · 八皇后",
+"回溯 = 做选择 → 递归 → 撤销选择；画递归树理解搜索顺序。八皇后用列、主对角线 (r+c)、副对角线 (r-c+n) 三个标记数组 O(1) 判断冲突。",
+["ha:chapter_backtracking/backtracking_algorithm/ Hello 算法·回溯算法","ha:chapter_backtracking/n_queens_problem/ Hello 算法·N 皇后","ow:search/dfs/ OI Wiki·DFS","bv:DFS 回溯 八皇后 Java"],
+["lg:P1219 [USACO1.5] 八皇后 Checker Challenge","lc:combination-sum 组合总和","lc:permutations 全排列"],
+["lc:permutations-ii 全排列 II","lq:飞机降落"],
+"总结回溯模板。变式：含重复元素的全排列如何去重（排序 + 跳过相同且未使用的前一个）。");
+d("DFS 连通块（Flood Fill）",
+"网格图用方向数组做 DFS/BFS 染色统计连通块；递归太深时改 BFS 或扩栈。「岛屿个数」类真题常需从外部海域反向搜索判断是否被包围。",
+["ow:search/dfs/ OI Wiki·DFS","bv:岛屿数量 连通块 DFS BFS 蓝桥杯"],
+["lg:P1596 [USACO10OCT] Lake Counting S","lg:P1162 填涂颜色","lc:number-of-islands 岛屿数量"],
+["lq:岛屿个数","lq:全球变暖"],
+"变式：统计每个连通块面积并输出最大值。总结 Flood Fill 模板。");
+d("搜索剪枝",
+"四类剪枝：可行性剪枝（已不可能满足）、最优性剪枝（已不优于当前答案）、搜索顺序优化（先搜分支少/数值大的）、去重剪枝（规定非降序选择）。",
+["ow:search/opt/ OI Wiki·搜索优化","bv:DFS 剪枝 技巧 讲解"],
+["lg:P1025 [NOIP2001 提高组] 数的划分","lg:P1605 迷宫","lg:P1135 奇怪的电梯"],
+["lg:P1120 小木棍","lq:飞机降落"],
+"为 4 类剪枝各写一句话示例。变式：数的划分要求各份互不相同。");
+d("BFS 基础：网格最短路",
+"BFS 按层扩展，边权为 1 时第一次到达即最短距离；队列存 int[]{x,y}，dist 数组兼作 visited（初始化 -1）；入队时标记而不是出队时标记。",
+["ha:chapter_graph/graph_traversal/ Hello 算法·图的遍历","ow:search/bfs/ OI Wiki·BFS","bv:BFS 最短路 迷宫 Java 模板"],
+["lg:P1443 马的遍历","lg:P1135 奇怪的电梯（BFS 写法）","lc:shortest-path-in-binary-matrix 二进制矩阵中的最短路径"],
+["lg:P1746 离开中山路"],
+"变式：马的遍历同时输出一条最短路径（记录前驱）。总结 BFS 模板。");
+d("BFS 进阶：多源与状态 BFS",
+"多源 BFS：把所有起点同时入队；状态 BFS：把（位置, 钥匙/时间/朝向）编码成状态；数轴类 BFS（x-1, x+1, 2x）注意设置合理上界。",
+["ow:search/bfs/ OI Wiki·BFS","bv:多源BFS 状态BFS 讲解"],
+["lg:P1588 [USACO07OPEN] Catch That Cow S","lc:rotting-oranges 腐烂的橘子","lg:P2895 [USACO08FEB] Meteor Shower S"],
+["lc:01-matrix 01 矩阵","lq:九宫重排"],
+"总结「状态如何编码成数组下标或字符串」。变式：九宫重排用 HashMap<String,Integer> 记距离。");
+d("记忆化搜索：从搜索到 DP 的桥梁",
+"DFS 中重复子问题用 memo 数组缓存结果，复杂度降为「状态数 × 转移数」。考场上想不出递推时，记忆化搜索是稳妥写法。",
+["ow:dp/memo/ OI Wiki·记忆化搜索","ha:chapter_dynamic_programming/intro_to_dynamic_programming/ Hello 算法·初探动态规划","bv:记忆化搜索 动态规划 入门"],
+["lg:P1464 Function","lg:P1434 [SHOI2002] 滑雪","lc:climbing-stairs 爬楼梯"],
+["lg:P1048 [NOIP2005 普及组] 采药（记忆化写法）"],
+"总结「暴力 DFS → 加 memo → 改递推」三步。变式：滑雪改为求最长路径的条数。");
+wt(6);
+/* ---------- 第7周 贪心 ---------- */
+d("贪心入门与交换论证",
+"每一步做当前最优选择，需能用「交换论证」说明交换后不会更差；常见：排序后贪心、按单位价值排序。拿不准时用小数据暴力对拍验证。",
+["ha:chapter_greedy/greedy_algorithm/ Hello 算法·贪心算法","ow:basic/greedy/ OI Wiki·贪心","bv:贪心算法 入门 蓝桥杯"],
+["lg:P1223 排队接水","lg:P2240 【深基12.例1】部分背包问题","lg:P3817 小A的糖果"],
+["lg:P1094 [NOIP2007 普及组] 纪念品分组"],
+"用一句话写出每题的交换论证。变式：部分背包改为物品不可分割（→ 01 背包，贪心失效）。");
+d("区间贪心",
+"选最多不相交区间 → 按右端点排序；区间合并 → 按左端点排序；用最少的点覆盖所有区间 → 按右端点排序、在右端点放点。",
+["ow:basic/greedy/ OI Wiki·贪心","bv:区间贪心 区间调度 合并区间"],
+["lg:P1803 凌乱的yyy / 线段覆盖","lc:merge-intervals 合并区间","lc:minimum-number-of-arrows-to-burst-balloons 用最少数量的箭引爆气球"],
+["lc:non-overlapping-intervals 无重叠区间","lq:合并区域"],
+"整理三类区间问题的「排序依据」对照表。");
+d("堆与反悔贪心",
+"带截止时间的任务调度：按截止时间排序，用小根堆维护已选收益，超出时弹出最小（反悔）。「每次删除最小并影响邻居」类真题用堆 + 双向链表模拟。",
+["ha:chapter_heap/heap/ Hello 算法·堆","bv:反悔贪心 优先队列 讲解"],
+["lg:P2949 [USACO09OPEN] Work Scheduling G","lg:P1090 [NOIP2004 提高组] 合并果子（复习）","lq:整数删除"],
+["lc:course-schedule-iii 课程表 III"],
+"总结「先贪心选入，冲突时用堆反悔」。");
+d("构造与思维题",
+"部分题需要观察性质：相邻差、奇偶性、单调性。方法：先手算小样例找规律，再证明或对拍验证。",
+["ow:basic/greedy/ OI Wiki·贪心（例题）","bv:蓝桥杯 思维题 构造 贪心 讲解"],
+["lg:P1106 删数问题","lg:P5019 [NOIP2018 提高组] 铺设道路","lq:买二赠一"],
+["lq:修剪灌木","lc:remove-k-digits 移掉 K 位数字"],
+"变式：铺设道路允许区间 +1 或 -1（→ IncDec Sequence）。总结「看相邻差」套路。");
+d("蓝桥真题小专题：二分 / 搜索 / 规律",
+"用历年 B 组省赛真题检验本阶段：冶炼金属（推上下界或二分）、飞机降落（n≤10 全排列/DFS）、修剪灌木（找规律）。限时 2 小时，按考场节奏完成。",
+["url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库（按题名搜索）","bv:蓝桥杯 冶炼金属 飞机降落 修剪灌木 讲解"],
+["lq:冶炼金属","lq:飞机降落","lq:修剪灌木"],
+["lq:分巧克力","lq:k倍区间"],
+"为每题写「看到什么信号 → 想到什么算法」。");
+d("二分 + 贪心综合",
+"二分答案的 check 里经常嵌一个贪心：「每段和 ≤ mid 时，最少能分几段？」是标准模型；check 中也常结合差分/前缀和。",
+["ow:basic/binary/ OI Wiki·二分","bv:二分答案 贪心 check 讲解"],
+["lg:P1824 进击的奶牛","lg:P1182 数列分段 Section II","lq:分巧克力"],
+["lg:P1083 [NOIP2012 提高组] 借教室"],
+"总结 check 函数写法清单：贪心计数 / 差分 / 前缀和。");
+wt(7);
+/* ---------- 第8周 DP I ---------- */
+d("动态规划入门：四要素",
+"DP 四要素：状态定义、转移方程、初始化、计算顺序。从「最后一步」倒推转移；数字三角形与过河卒是经典起点（过河卒答案需 long）。",
+["ha:chapter_dynamic_programming/ Hello 算法·动态规划","ow:dp/basic/ OI Wiki·动态规划基础","bv:动态规划 入门 零基础 讲解"],
+["lg:P1216 [USACO1.5] 数字三角形 Number Triangles","lg:P1002 [NOIP2002 普及组] 过河卒","lc:min-cost-climbing-stairs 使用最小花费爬楼梯"],
+["lg:P1192 台阶问题"],
+"每题写一句「dp[i] 表示 …」。变式：数字三角形输出最优路径。");
+d("线性 DP 与 LIS",
+"最大子段和 dp[i]=max(a[i], dp[i-1]+a[i])；最长上升子序列 O(n²) 与「贪心 + 二分」O(n log n)；合唱队形 = 左右各一次 LIS。",
+["ow:dp/basic/ OI Wiki·最长不下降子序列","bv:最长上升子序列 LIS 二分优化 讲解"],
+["lg:P1115 最大子段和","lc:longest-increasing-subsequence 最长递增子序列","lg:P1091 [NOIP2004 提高组] 合唱队形"],
+["lg:P1020 [NOIP1999 提高组] 导弹拦截"],
+"变式：最长不下降 / 最长下降子序列。总结 lower_bound 与 upper_bound 的选择。");
+d("01 背包",
+"dp[j]=max(dp[j], dp[j-w]+v)，容量 j 倒序保证每件物品只用一次。先写二维再压一维；可行性背包用 boolean，方案数背包用加法。",
+["ha:chapter_dynamic_programming/knapsack_problem/ Hello 算法·0-1 背包","ow:dp/knapsack/ OI Wiki·背包 DP","bv:01背包 讲解 一维优化"],
+["lg:P1048 [NOIP2005 普及组] 采药","lg:P1049 [NOIP2001 普及组] 装箱问题","lg:P1164 小A点菜"],
+["lc:partition-equal-subset-sum 分割等和子集"],
+"总结「最大价值 / 方案数 / 可行性」三种背包的初始化差异。");
+d("完全背包与多重背包",
+"完全背包容量 j 正序；多重背包用二进制拆分转成 01 背包；零钱兑换是完全背包的最值版与计数版。",
+["ha:chapter_dynamic_programming/unbounded_knapsack_problem/ Hello 算法·完全背包","ow:dp/knapsack/ OI Wiki·背包 DP","bv:完全背包 多重背包 二进制优化"],
+["lg:P1616 疯狂的采药","lc:coin-change 零钱兑换","lc:coin-change-ii 零钱兑换 II"],
+["lg:P1776 宝物筛选"],
+"对比 01/完全背包只差循环方向。注意疯狂的采药答案需 long。");
+d("分组背包与二维费用背包",
+"分组背包：组外循环 → 容量倒序 → 组内物品；二维费用：两个容量维都倒序；依赖背包可枚举主件 + 附件组合。",
+["ow:dp/knapsack/ OI Wiki·分组背包","bv:分组背包 二维费用背包 讲解"],
+["lg:P1757 通天之分组背包","lg:P1855 榨取kkksc03","lg:P1060 [NOIP2006 普及组] 开心的金明"],
+["lg:P1064 [NOIP2006 提高组] 金明的预算方案"],
+"整理「背包变形识别表」。");
+d("双序列 DP：LCS 与编辑距离",
+"dp[i][j] 表示 A 前 i 个字符与 B 前 j 个字符的答案；字符相等从 dp[i-1][j-1] 转移，否则取 max/min；编辑距离的三种操作对应三个方向。",
+["ha:chapter_dynamic_programming/edit_distance_problem/ Hello 算法·编辑距离","bv:最长公共子序列 编辑距离 DP"],
+["lc:longest-common-subsequence 最长公共子序列","lg:P2758 编辑距离","lc:delete-operation-for-two-strings 两个字符串的删除操作"],
+["lg:P1439 【模板】最长公共子序列"],
+"画 dp 表格手算一个样例。变式：输出一个具体的最长公共子序列。");
+wt(8);
+/* ---------- 第9周 DP II ---------- */
+d("计数 DP 与取模",
+"方案数类 DP 每步取模：(a+b)%MOD，乘法先转 long；减法要 (a-b+MOD)%MOD。状态常需带「结尾形态」（如积木画中第 i 列的缺口状态）。",
+["ow:dp/basic/ OI Wiki·动态规划基础","bv:蓝桥杯 积木画 计数DP 讲解"],
+["lc:unique-paths 不同路径","lg:P1077 [NOIP2012 普及组] 摆花","lq:积木画"],
+["lg:P1255 数楼梯"],
+"总结「取模三原则」：加后取模、乘前转 long、减法加 MOD。");
+d("区间 DP",
+"dp[l][r] 由更短的区间合并而来：外层枚举长度 len，内层枚举左端点 l 与分割点 k；环形问题把数组复制一倍。",
+["ow:dp/interval/ OI Wiki·区间 DP","bv:区间DP 石子合并 讲解"],
+["lg:P1775 石子合并（弱化版）","lg:P1880 [NOI1995] 石子合并","lc:longest-palindromic-subsequence 最长回文子序列"],
+["lg:P1063 [NOIP2006 提高组] 能量项链"],
+"背熟区间 DP 三重循环的顺序。");
+d("状压 DP",
+"n≤20 时用二进制 mask 表示集合；dp[mask][i] 解决 TSP/哈密顿路径；取第 i 位 (mask>>i)&1，同行/相邻冲突用 (s&(s<<1))==0 判断。",
+["ow:dp/state/ OI Wiki·状压 DP","bv:状态压缩DP 入门 讲解"],
+["lg:P1896 [SCOI2005] 互不侵犯","lg:P1433 吃奶酪","lq:回路计数"],
+["lg:P1171 售货员的难题"],
+"总结 6 个常用位运算：取位、置位、清位、最低位、枚举子集、统计 1 的个数。");
+d("树形 DP",
+"在树上 DFS，子树信息向上合并；dp[u][0/1] 表示 u 不选/选。Java 建树用邻接表 List<Integer>[] 或链式前向星；深树注意栈溢出。",
+["ow:dp/tree/ OI Wiki·树形 DP","bv:树形DP 没有上司的舞会 讲解"],
+["lg:P1352 没有上司的舞会","lc:house-robber-iii 打家劫舍 III","lc:diameter-of-binary-tree 二叉树的直径"],
+["lg:P2014 [CTSC1997] 选课"],
+"总结「先递归子节点，再用子节点结果更新自己」。");
+d("蓝桥 DP 真题专练",
+"蓝桥省赛 DP 题多为「线性 DP / 背包变形 + 一点观察」：接龙数列（按末位数字 DP，最少删除 = n - 最长保留）、砝码称重（可达性背包，含减法）、李白打酒加强版（三维计数 DP）。",
+["url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库","bv:蓝桥杯 接龙数列 砝码称重 李白打酒 DP"],
+["lq:接龙数列","lq:砝码称重","lq:李白打酒加强版"],
+["lq:包子凑数","lq:地宫取宝"],
+"为每题写清状态定义。总结「最少删除 ↔ 最长保留」的转化。");
+d("DP 优化与模板整理",
+"滚动数组降空间；前缀和优化转移；考场上先写 O(n²) 拿部分分再优化。今天整理一页 DP 模板速查：背包×4、LIS、LCS、区间、状压、树形。",
+["ow:dp/opt/ OI Wiki·DP 优化","bv:动态规划 总结 模板 蓝桥杯"],
+["lc:target-sum 目标和","lc:house-robber 打家劫舍","lc:maximal-square 最大正方形"],
+["lc:word-break 单词拆分"],
+"产出「DP 模板速查表」，冲刺阶段反复使用。");
+wt(9);
+/* ---------- 第10周 数论 ---------- */
+d("GCD / LCM 与约数枚举",
+"辗转相除 gcd(a,b)=b==0?a:gcd(b,a%b)；lcm=a/gcd*b（先除后乘防溢出）；约数枚举到 √n，成对出现。",
+["ow:math/number-theory/gcd/ OI Wiki·最大公约数","bv:gcd lcm 约数枚举 算法"],
+["lg:P1029 [NOIP2001 普及组] 最大公约数和最小公倍数问题","lq:货物摆放","lc:find-greatest-common-divisor-of-array 找出数组的最大公约数"],
+["lq:等差数列"],
+"变式：1..n 中约数个数为奇数的数有哪些（完全平方数）。总结约数枚举模板。");
+d("质数筛法",
+"埃氏筛 O(n log log n)、欧拉线性筛 O(n)；boolean[] 标记合数 + primes 数组；1e7 级别注意内存（boolean 约 10MB）。",
+["ow:math/number-theory/sieve/ OI Wiki·筛法","bv:埃氏筛 欧拉筛 线性筛 讲解"],
+["lg:P3383 【模板】线性筛素数","lg:P5736 【深基7.例2】质数筛","lg:P1217 [USACO1.5] 回文质数"],
+["lc:count-primes 计数质数"],
+"默写两种筛法，比较速度。");
+d("快速幂与取模运算",
+"a^b mod p 用二进制拆分 O(log b)，中间结果用 long；模意义下加、减、乘可随时取模，除法不行（需要逆元）。",
+["ow:math/binary-exponentiation/ OI Wiki·快速幂","bv:快速幂 取模 讲解 Java"],
+["lg:P1226 【模板】快速幂","lg:P1965 [NOIP2013 提高组] 转圈游戏","lc:powx-n Pow(x, n)"],
+["tx:选学：矩阵快速幂求斐波那契第 n 项"],
+"默写快速幂模板；注意 b=0 与 p=1 的边界。");
+d("乘法逆元与组合数",
+"p 为质数时 a 的逆元 = a^(p-2) mod p；预处理阶乘与逆阶乘后 O(1) 求 C(n,m)；小范围直接杨辉三角递推。",
+["ow:math/number-theory/inverse/ OI Wiki·乘法逆元","ow:math/combinatorics/combination/ OI Wiki·排列组合","bv:组合数 逆元 阶乘预处理"],
+["lg:P3811 【模板】模意义下的乘法逆元","lg:P2822 [NOIP2016 提高组] 组合数问题","lq:杨辉三角形"],
+["lg:P3807 【模板】卢卡斯定理"],
+"总结求 C(n,m) 三种方法的适用范围。");
+d("质因数分解与欧拉函数",
+"试除法分解质因数 O(√n)；约数个数 = Π(ci+1)；欧拉函数 φ(n)=n·Π(1-1/p)；n! 中质因子 p 的个数 = Σ n/p^k（阶乘末尾 0 的个数即 p=5）。",
+["ow:math/number-theory/euler/ OI Wiki·欧拉函数","bv:质因数分解 约数个数 欧拉函数"],
+["lg:P1075 [NOIP2012 普及组] 质因数分解","lg:P2158 [SDOI2008] 仪仗队","lq:求阶乘"],
+["lq:质因数个数"],
+"背熟 Σ n/p^k 公式。变式：求阶乘末尾恰好 k 个 0 的最小 n（二分）。");
+d("数学题与填空题技巧",
+"填空题可「本地暴力跑答案」：几何（直线条数用约分后的斜率与截距去重）、图论（路径：建图 + 最短路）、计数枚举。Java 可用 HashSet<String> 存分数形式去重。",
+["url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库","bv:蓝桥杯 填空题 技巧 Java 直线 路径"],
+["lq:直线","lq:路径","lq:空间"],
+["lq:门牌制作","lq:既约分数"],
+"建立「填空题脚本」文件夹：每题一个 Main，保留代码以备复用。");
+wt(10);
+/* ---------- 第11周 图论 ---------- */
+d("存图与图的遍历",
+"邻接矩阵（n≤1000）、邻接表 ArrayList<int[]>[]、链式前向星（head/nxt/to/w 数组，速度最快）；在图上做 DFS/BFS。",
+["ow:graph/save/ OI Wiki·存图","ha:chapter_graph/graph/ Hello 算法·图","bv:图的存储 邻接表 链式前向星 Java"],
+["lg:B3643 图的存储","lg:P5318 【深基18.例3】查找文献","lc:find-if-path-exists-in-graph 寻找图中是否存在路径"],
+["lc:clone-graph 克隆图"],
+"背熟链式前向星的 add(u,v,w) 函数。");
+d("拓扑排序",
+"入度为 0 的点入队，出队时删除其出边；能排完所有点说明无环。拓扑序上可做 DP（最长路、关键路径）。",
+["ow:graph/topo/ OI Wiki·拓扑排序","bv:拓扑排序 BFS 入度 讲解"],
+["lg:B3644 【模板】拓扑排序 / 家谱树","lg:P1113 杂务","lc:course-schedule 课程表"],
+["lg:P1807 最长路"],
+"变式：要求字典序最小的拓扑序 → 把队列换成优先队列。");
+d("Dijkstra（堆优化）",
+"非负权单源最短路：堆优化 O(m log n)。PriorityQueue<long[]> 存 {dist, 点}，弹出时若 d>dist[u] 则跳过；dist 用 long，INF 取 Long.MAX_VALUE/4 防加法溢出。",
+["ow:graph/shortest-path/ OI Wiki·最短路","bv:Dijkstra 堆优化 Java 模板"],
+["lg:P3371 【模板】单源最短路径（弱化版）","lg:P4779 【模板】单源最短路径（标准版）","lc:network-delay-time 网络延迟时间"],
+["lg:P1144 最短路计数"],
+"默写堆优化 Dijkstra 2 遍，计时目标 ≤ 8 分钟。");
+d("Floyd 与 Bellman-Ford / SPFA",
+"Floyd O(n³) 求全源最短路，k 循环必须在最外层；有负权边用 Bellman-Ford/SPFA；n≤400 优先 Floyd。",
+["ow:graph/shortest-path/ OI Wiki·最短路","bv:Floyd SPFA 最短路 讲解"],
+["lg:B3647 【模板】Floyd","lg:P1119 灾后重建","lq:路径"],
+["lg:P3385 【模板】负环"],
+"整理「最短路算法选择表」（边权、n、m）。");
+d("并查集",
+"find 路径压缩 + union 合并；判断连通性、统计连通块数；扩展域并查集处理「敌人的敌人是朋友」。n 到 1e6 时递归 find 可能爆栈，改迭代写法。",
+["ow:ds/dsu/ OI Wiki·并查集","bv:并查集 路径压缩 讲解 Java"],
+["lg:P3367 【模板】并查集","lg:P1551 亲戚","lc:number-of-provinces 省份数量"],
+["lg:P1525 [NOIP2010 提高组] 关押罪犯","lq:合根植物"],
+"写出迭代版 find。变式：统计每个集合的大小。");
+d("最小生成树",
+"Kruskal：边按权排序 + 并查集，O(m log m)，竞赛首选；Prim 适合稠密图；选中边数 = n-1 才连通。",
+["ow:graph/mst/ OI Wiki·最小生成树","bv:Kruskal Prim 最小生成树 讲解"],
+["lg:P3366 【模板】最小生成树","lg:P1546 [USACO3.1] 最短网络 Agri-Net","lg:P1194 买礼物"],
+["lc:min-cost-to-connect-all-points 连接所有点的最小费用"],
+"变式：求生成树中最大边最小（瓶颈生成树 = MST）。");
+wt(11);
+/* ---------- 第12周 数据结构 ---------- */
+d("单调栈",
+"维护单调递增/递减的下标栈，O(n) 求每个元素左/右第一个更大或更小的元素；柱状图最大矩形是经典应用。",
+["ow:ds/monotonous-stack/ OI Wiki·单调栈","bv:单调栈 模板 讲解"],
+["lg:P5788 【模板】单调栈","lc:daily-temperatures 每日温度","lc:largest-rectangle-in-histogram 柱状图中最大的矩形"],
+["lg:P2947 [USACO09MAR] Look Up S"],
+"总结信号：「找最近的更大/更小」→ 单调栈。");
+d("单调队列",
+"双端队列维护窗口内单调的下标，O(n) 求滑动窗口最值；也能优化 dp[i]=max(dp[j])+c（j 在窗口内）的转移。",
+["ow:ds/monotonous-queue/ OI Wiki·单调队列","bv:单调队列 滑动窗口最大值 讲解"],
+["lg:P1886 滑动窗口 /【模板】单调队列","lc:sliding-window-maximum 滑动窗口最大值","lg:P1714 切蛋糕"],
+["lg:P2627 [USACO11OPEN] Mowing the Lawn G"],
+"对比单调栈与单调队列的异同。");
+d("树状数组",
+"lowbit 实现单点修改 + 前缀查询 O(log n)；对差分数组建树可「区间修改 + 单点查询」；离散化 + 树状数组求逆序对。",
+["ow:ds/fenwick/ OI Wiki·树状数组","bv:树状数组 讲解 逆序对"],
+["lg:P3374 【模板】树状数组 1","lg:P3368 【模板】树状数组 2","lg:P1908 逆序对"],
+["lq:小朋友排队"],
+"背熟 add/query 两个函数（不超过 10 行）。");
+d("线段树（省一加分项）",
+"区间修改 + 区间查询用懒标记线段树，数组开 4n。考场策略：先写暴力拿部分分，时间充裕再上线段树；只有单点修改 + 区间和时用树状数组更省事。",
+["ow:ds/seg/ OI Wiki·线段树","bv:线段树 懒标记 模板 Java"],
+["lg:P3372 【模板】线段树 1","lc:range-sum-query-mutable 区域和检索 - 数组可修改"],
+["lg:P3373 【模板】线段树 2"],
+"总结树状数组 vs 线段树的选择。");
+d("ST 表与字符串哈希",
+"ST 表：O(n log n) 预处理、O(1) 查询静态区间最值；字符串哈希：h[i]=h[i-1]*B+c，用 long 自然溢出或双模数，O(1) 比较任意子串。",
+["ow:ds/sparse-table/ OI Wiki·ST 表","ow:string/hash/ OI Wiki·字符串哈希","bv:ST表 RMQ 字符串哈希 讲解"],
+["lg:P3865 【模板】ST 表 && RMQ 问题","lg:P3370 【模板】字符串哈希","lc:repeated-dna-sequences 重复的DNA序列"],
+["lc:longest-duplicate-substring 最长重复子串"],
+"总结：静态区间最值 → ST 表；带修改 → 线段树。");
+d("树的基础与 LCA",
+"树的遍历、深度、子树大小；倍增 LCA：fa[u][k]；树上两点距离 = d[u]+d[v]-2·d[lca]。景区导游、砍树等真题都是 LCA 应用。深树用 BFS 求深度与父亲，避免递归爆栈。",
+["ha:chapter_tree/binary_tree/ Hello 算法·二叉树","ow:graph/lca/ OI Wiki·最近公共祖先","bv:LCA 倍增 讲解"],
+["lg:P4913 【深基16.例3】二叉树深度","lg:P3379 【模板】最近公共祖先（LCA）","lq:景区导游"],
+["lq:砍树","lg:P1030 [NOIP2001 普及组] 求先序排列"],
+"变式：求树上路径的边权和。");
+wt(12);
+/* ---------- 第13周 字符串 + 综合 ---------- */
+d("字符串处理技巧",
+"split 按空白切分（正则 \\s+）、toCharArray、StringBuilder.reverse、双指针判回文、compareTo 字典序比较；大量输出先用 StringBuilder 拼接再一次打印。",
+["rn:java-string.html 菜鸟教程·String 方法","bv:Java 字符串 算法题 技巧"],
+["lc:valid-palindrome 验证回文串","lq:子串简写","lc:longest-palindromic-substring 最长回文子串"],
+["lg:P1603 斯诺登的密码"],
+"总结 10 个最常用的 String/StringBuilder 方法。");
+d("KMP 字符串匹配",
+"next 数组（最长相等前后缀）实现 O(n+m) 匹配；最小循环节 = n - next[n]。考场若忘了 KMP，可用字符串哈希替代。",
+["ow:string/kmp/ OI Wiki·前缀函数与 KMP","bv:KMP 算法 next数组 讲解"],
+["lg:P3375 【模板】KMP","lc:find-the-index-of-the-first-occurrence-in-a-string 找出字符串中第一个匹配项的下标","lc:repeated-substring-pattern 重复的子字符串"],
+["lg:P4391 [BOI2009] Radio Transmission 无线传输"],
+"默写 next 数组求法。");
+d("字典树 Trie",
+"用 int[N][26] 数组实现 Trie，cnt 记录经过次数，end 记录结尾；处理前缀统计、异或最大值（01-Trie）。节点数约为总字符数 + 1。",
+["ow:string/trie/ OI Wiki·字典树","bv:字典树 Trie 模板 讲解"],
+["lg:P8306 【模板】字典树","lg:P2580 于是他错误的点名开始了（Trie 写法）","lc:implement-trie-prefix-tree 实现 Trie (前缀树)"],
+["lc:maximum-xor-of-two-numbers-in-an-array 数组中两个数的最大异或值"],
+"总结 Trie 节点数估算与数组大小。");
+d("位运算专题",
+"异或性质 a^a=0、a^0=a，前缀异或；按位拆贡献：每一位单独统计 0/1 个数再合并。蓝桥「异或数列」「异或和之和」类题都用这些思路。",
+["ow:math/bit/ OI Wiki·位运算","bv:位运算 异或 技巧 蓝桥杯"],
+["lc:single-number 只出现一次的数字","lc:counting-bits 比特位计数","lq:异或数列"],
+["lq:异或和之和"],
+"总结「按位拆分 + 前缀计数」套路。");
+d("离散化与综合应用",
+"值域大（1e9）但个数少（1e5）时：排序 → 去重 → 二分取下标。常与并查集、差分、树状数组组合出题。",
+["ow:misc/discrete/ OI Wiki·离散化","bv:离散化 讲解 Java"],
+["lg:P1955 [NOI2015] 程序自动分析","lg:P1496 火烧赤壁","lc:count-of-smaller-numbers-after-self 计算右侧小于当前元素的个数"],
+["lq:油漆面积"],
+"默写离散化代码（排序 → 去重 → 二分）。");
+d("专题查漏：错题回炉 + 模板默写",
+"打开错题本按错因（读题/边界/溢出/超时/不会算法/实现错误）分类；出现 ≥2 次的错因写进「考场检查清单」。然后默写阶段二全部核心模板。",
+["url:https://www.luogu.com.cn/training/list 洛谷·题单广场","bv:蓝桥杯 Java 省赛 高频考点 总结"],
+["tx:不看题解重做错题本中最近 5 道错题","tx:默写模板：二分、前缀和、BFS、Dijkstra、并查集、01 背包"],
+["tx:为最弱专题补做 2 道题"],
+"产出「考场检查清单 v1」。");
+wt(13);
+/* ---------- 阶段三 真题训练（第14–18周） ---------- */
+const P3=[
+ {k:"第12届（2021）",s:"第12届（2021）省赛 Java 大学B组（第一场）",m:"第11届（2020）省赛 Java 大学B组（第二场）",tp:"模拟 / 枚举 / 日期 / 填空暴力",pr:["lq:时间显示","lq:跑步锻炼","lq:门牌制作","lq:既约分数"],st:"本周考场技能——填空题策略：填空只看结果，允许本地暴力跑几十秒甚至几分钟；用 long/BigInteger 防溢出；提交前用两种方法交叉验证。"},
+ {k:"第13届（2022）",s:"第13届（2022）省赛 Java 大学B组",m:"第12届（2021）省赛 Java 大学B组（第二场）",tp:"动态规划",pr:["lq:积木画","lq:李白打酒加强版","lq:砝码称重","lq:包子凑数"],st:"本周考场技能——部分分策略：蓝桥杯按测试点给分，先写正确的暴力（如 O(n²)）拿到 30%–60% 的分，再考虑优化；任何一道编程题都不要空着。"},
+ {k:"第14届（2023）",s:"第14届（2023）省赛 Java 大学B组",m:"第14届（2023）省赛 C/C++ 大学B组（用 Java 作答）",tp:"搜索 + 二分",pr:["lq:飞机降落","lq:岛屿个数","lq:冶炼金属","lq:分巧克力"],st:"本周考场技能——时间分配：前 15 分钟通读全卷并按「把握大、分值高」排序；填空约 30 分钟；每题设止损线（40 分钟无进展先交暴力并跳过）；最后 20 分钟只做检查。"},
+ {k:"第15届（2024）",s:"第15届（2024）省赛 Java 大学B组",m:"第13届（2022）省赛 C/C++ 大学B组（用 Java 作答）",tp:"数论 + 图论",pr:["lq:路径","lq:合根植物","lq:求阶乘","lq:景区导游"],st:"本周考场技能——Java 专属坑：类名 Main、无 package；大输入用快读；深递归用扩栈线程或改迭代；int 溢出；对象数组排序比较器不要用相减；输出用 PrintWriter 且记得 flush。"},
+ {k:"第16届（2025）",s:"第16届（2025）省赛 Java 大学B组",m:"第17届（2026）省赛 Java 大学B组（若题库已上线；否则用蓝桥云课模拟赛或重做第15届）",tp:"数据结构 + 贪心",pr:["lq:整数删除","lq:小朋友排队","lq:日志统计","lq:k倍区间"],st:"本周考场技能——自测与对拍：自造边界数据（n=1、最大值、全相同、严格递减）；对拿不准的题，用暴力程序与正解对拍小数据，确认一致再提交。"}];
+P3.forEach(function(c,j){const w=14+j;const LQ="url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库（真题分类中搜索「"+c.k+"」）";
+ d("真题套卷（上）："+c.s,
+  c.st+" 今天完成本套卷前半部分（填空题 + 前 3 道编程题），严格限时 2 小时、不查资料。开题前先通读所有题目。",
+  [LQ,"bv:蓝桥杯 "+c.k+" 省赛 Java B组 真题 讲解","url:https://dasai.lanqiao.cn/ 蓝桥杯大赛官网（历年通知与规则）"],
+  ["tx:限时 2 小时：完成 "+c.s+" 的填空题与前 3 道编程题","tx:每题开写前在草稿上写：数据范围 → 目标复杂度 → 预计得分"],
+  ["tx:没把握的题先交暴力版本拿部分分"],
+  "复盘：哪道题卡得最久？卡在读题、建模还是实现？错题录入错题本并标注错因类别。");
+ d("真题套卷（下）："+c.s,
+  "继续完成本套卷剩余编程题（难度递增）。目标：至少 1 题完整 AC，其余全部写出暴力拿部分分。注意观察：后几题往往前 30% 数据只需 O(n²) 暴力。",
+  [LQ,"bv:蓝桥杯 "+c.k+" 省赛 Java B组 后三题 题解"],
+  ["tx:限时 2 小时：完成本套卷剩余编程题","tx:每题至少提交一个能通过样例的版本"],
+  ["tx:对最难的一题写出 O(n²) 或指数级暴力"],
+  "统计本套估分（满分以当届为准），并对照省一目标「填空全对 + 前 4 道编程题基本拿满 + 其余拿部分分」找差距。");
+ d("订正与题解精读："+c.k,
+  "订正流程：先自己再想 15 分钟 → 只看题解思路不看代码 → 自己实现 → 仍不会再看代码。重点不是记答案，而是记住「想到该算法的信号」。",
+  ["bv:蓝桥杯 "+c.k+" Java B组 真题 题解",LQ],
+  ["tx:所有未 AC 题订正到 AC，或至少理解题解并写出代码","tx:错题录入错题本（错因 + 正解关键一句）"],
+  ["tx:挑 1 题用另一种方法再写一遍"],
+  "举一反三：每道订正题写一句「同类题信号」，例如「最大值最小 → 二分答案」「n≤10 → 全排列」。");
+ d("专题回炉①："+c.tp,
+  "针对本周真题暴露的问题回炉「"+c.tp+"」：先复习阶段二对应日期的笔记和模板，再限时完成下列经典题。阶段测试2未达标的同学，今天改练自己的薄弱专题。",
+  ["bv:蓝桥杯 "+c.tp.replace(/ /g,"")+" 专题 Java",LQ],
+  [c.pr[0],c.pr[1]],
+  ["tx:重做本周套卷中同专题的错题"],
+  "对比两题的共同模型，写出可复用的模板骨架。");
+ d("专题回炉②："+c.tp,
+  "继续「"+c.tp+"」专题，同时练习模板默写速度——考场上模板越熟，留给思考的时间越多。",
+  ["bv:蓝桥杯 "+c.tp.replace(/ /g,"")+" 真题 讲解",LQ],
+  [c.pr[2],c.pr[3],"tx:计时默写本专题核心模板（目标 ≤ 10 分钟）"],
+  ["tx:从洛谷题单中挑 1 道同专题题加练"],
+  "总结本专题「题型 → 模板 → 易错点」三栏表。");
+ d("全真模考（4 小时）："+c.m,
+  "周末完整模拟：按正式比赛时长 4 小时一次做完，断网、不看题解，只用本地 IDE 和 JDK 文档。执行你的时间分配表，结束后立即记录每题用时与得分。",
+  [LQ,"bv:蓝桥杯 省赛 Java B组 模拟赛"],
+  ["tx:4 小时完成 "+c.m,"tx:记录每题用时、提交次数、预估得分"],
+  ["tx:晚上看最难一题的题解思路"],
+  "写模考复盘：时间分配是否合理？哪些分本该拿到却丢了？");
+ wt(w);
+});
+/* ---------- 阶段四 省一冲刺（第19–21周） ---------- */
+d("冲刺·模板默写①：基础算法",
+"冲刺期核心目标是「稳拿中档题」。今天 30 分钟内默写：快读快写、二分（左右边界）、二分答案、一维/二维前缀和、差分、双指针。默写后与笔记逐行对照，错一处记一次。",
+["ow:basic/binary/ OI Wiki·二分","ow:basic/prefix-sum/ OI Wiki·前缀和 & 差分","bv:蓝桥杯 Java 考前 模板 总结"],
+["tx:限时 30 分钟默写上述模板","lg:P2678 [NOIP2015 提高组] 跳石头（重做）","lg:P3397 地毯（重做）","lq:分巧克力"],
+["lq:k倍区间"],
+"默写出错的位置用红笔标出，明天开头先复查。");
+d("冲刺·模板默写②：搜索",
+"默写 DFS 回溯、网格 BFS、连通块、记忆化搜索模板；重点检查 visited 标记时机与边界判断。",
+["ow:search/bfs/ OI Wiki·BFS","bv:蓝桥杯 DFS BFS 真题 合集"],
+["tx:限时 25 分钟默写搜索模板","lq:飞机降落","lq:岛屿个数","lg:P1434 [SHOI2002] 滑雪"],
+["lq:全球变暖"],
+"总结搜索题最常见的 3 个 bug。");
+d("冲刺·模板默写③：动态规划",
+"默写 01/完全/多重/分组背包、LIS、LCS、区间 DP；每个模板旁写一句「状态含义」。",
+["ow:dp/knapsack/ OI Wiki·背包 DP","bv:蓝桥杯 动态规划 真题 合集"],
+["tx:限时 30 分钟默写 DP 模板","lq:接龙数列","lq:砝码称重","lg:P1880 [NOI1995] 石子合并"],
+["lq:积木画"],
+"把 DP 题按「状态维度」分类写一页总结。");
+d("冲刺·模板默写④：图论与数论",
+"默写链式前向星、Dijkstra、Floyd、并查集、Kruskal、gcd、筛法、快速幂、逆元。",
+["ow:graph/shortest-path/ OI Wiki·最短路","ow:math/binary-exponentiation/ OI Wiki·快速幂","bv:蓝桥杯 图论 数论 模板"],
+["tx:限时 35 分钟默写图论/数论模板","lg:P4779 【模板】单源最短路径（标准版）","lg:P3367 【模板】并查集","lg:P1226 【模板】快速幂"],
+["lq:景区导游","lg:P3383 【模板】线性筛素数"],
+"把 4 天的默写结果整合成最终版「模板速查表」。");
+d("冲刺·Java 考场避坑专项",
+"Java 常见失分点：类名不是 Main 或带了 package；Scanner 读大数据超时；递归过深 StackOverflowError（用 new Thread(null, runnable, \"\", 1<<27).start() 扩栈）；int 溢出；比较器相减溢出；PrintWriter 忘记 flush；输出格式多空格/少换行。",
+["ow:lang/java-pro/ OI Wiki·Java 进阶","bv:Java 算法竞赛 常见错误 避坑"],
+["tx:写好并保存「扩栈 + 快读 + PrintWriter」完整模板","tx:写出「提交前 6 项检查」清单","lq:整数删除"],
+["tx:用 1e6 规模随机数据测试自己程序的耗时"],
+"把检查清单贴在显眼处，模考时每次提交前逐项过。");
+d("冲刺·部分分与骗分策略",
+"省一的关键往往不是做出最难题，而是：填空不丢、中档全对、难题暴力拿分。对难题练习：小数据暴力、特殊情况特判（n=1、全相同、有序）、按子任务分别处理。",
+["bv:蓝桥杯 骗分 部分分 技巧","url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库"],
+["tx:为第15、16届中未 AC 的题各写一个暴力版本并在题库测分","tx:总结每题「暴力能拿多少分」"],
+["tx:为 1 道难题写特判 + 暴力的组合版本"],
+"写出个人「难题处理流程」：读题 5 分钟 → 写暴力 15 分钟 → 有余力再优化。");
+d("第19周检测：全真模考",
+"按正式比赛流程完整模考 4 小时，严格执行时间表与检查清单。",
+["url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库 / 模拟赛","bv:蓝桥杯 省赛 模拟赛 Java"],
+["tx:4 小时完成一套未做过的套卷（蓝桥云课最新模拟赛，或第15届 C/C++ B组用 Java 作答）","tx:记录每题用时与得分，错题入本"],
+["tx:订正 1 道最可惜的失分题"],
+"达标：估分达到「填空全对 + 前 4 道编程基本满分」水平；未达标 → 下周错题二刷优先处理失分最多的题型。",1);
+d("冲刺·错题二刷①",
+"错题本按错因排序，先刷「会但没做对」类（边界、溢出、读题），它们是最容易挽回的分。",
+["bv:蓝桥杯 Java 易错点 总结"],
+["tx:不看题解重做错题本前一半（至少 5 题）","tx:每题写出错因与预防措施"],
+["tx:把仍做错的题标记为「二刷未过」"],
+"统计各错因占比，最高的那一类写进考场检查清单首位。");
+d("冲刺·错题二刷②",
+"继续二刷剩余错题；对「算法不会」类错题，只保留省赛高频的（二分、前缀和、搜索、DP、并查集、最短路），偏难的直接放弃，把时间留给稳拿分。",
+["bv:蓝桥杯 省赛 高频考点 冲刺"],
+["tx:重做剩余错题","tx:二刷未过的题再看一次题解并重写"],
+["tx:整理「放弃清单」：明确不再投入时间的难题类型"],
+"写下省赛「必拿分」与「争取分」题型清单。");
+d("冲刺·高频送分题速通",
+"日期、模拟、枚举、简单数学是每年省赛的稳定送分点。目标：每题 ≤ 20 分钟 AC。",
+["bv:蓝桥杯 填空题 日期 模拟 合集"],
+["lq:顺子日期","lq:时间显示","lq:卡片","lq:幸运数字"],
+["lq:回文日期"],
+"记录每题用时，超过 20 分钟的题再练一遍同类型。");
+d("冲刺·薄弱专题定向",
+"打开「进度记录」页和错题本，选出完成率最低或错题最多的专题，从阶段二对应日期的选做题中挑 3 道完成。",
+["url:https://www.luogu.com.cn/training/list 洛谷·题单广场","bv:蓝桥杯 Java 专题 突破"],
+["tx:选定最弱专题并写下理由","tx:完成该专题 3 道题"],
+["tx:再补 1 道同专题蓝桥真题"],
+"重新评估：这个专题在考场上应「全力拿分」还是「只拿暴力分」？");
+d("冲刺·全真模考",
+"最后一次完整 4 小时模考，模拟真实考场：提前 10 分钟准备好环境，中途不离开。",
+["url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库 / 模拟赛"],
+["tx:4 小时完成 第17届（2026）省赛 Java B组（若已上线），否则蓝桥云课最新模拟赛","tx:记录每题用时与得分"],
+["tx:与前几次模考成绩对比"],
+"对比 3 次以上模考的得分曲线与时间分配。");
+d("冲刺·考场时间表定稿",
+"根据历次模考数据定稿你的时间表：通读全卷 → 填空 → 按把握排序做编程 → 难题暴力 → 最后 20 分钟检查。",
+["bv:蓝桥杯 考场 时间分配 经验"],
+["tx:写出最终版考场时间表","tx:订正昨日模考中 2 道失分题"],
+["tx:重做 1 道曾经超时的题"],
+"把时间表和检查清单放在同一页，考前通读。");
+d("第20周检测：轻量综合",
+"轻量检测，确认手感：2 小时内完成 3 道中档真题，全部要求一次过样例。",
+["url:https://www.lanqiao.cn/problems/ 蓝桥云课·题库"],
+["lq:冶炼金属","lq:接龙数列","lg:P1551 亲戚"],
+["tx:错题本到期题目复习"],
+"达标：2 小时内全部 AC；未达标的题型在考前一周每天各练 1 题。",1);
+d("考前·模板通读 + 保手感",
+"考前一周不再学新算法，以保持手感和信心为主。每天少量做题，保证睡眠。",
+["bv:蓝桥杯 考前 注意事项"],
+["tx:通读模板速查表（30 分钟）","lg:P8218 【深进1.例1】求区间和","lq:日期统计"],
+["tx:复习错题本中标记为「二刷未过」的题"],
+"写 3 句给自己的考场提醒。");
+d("考前·考试环境演练",
+"按官方通知熟悉比赛环境（以当年通知为准；历年 Java 组常见为 JDK + Eclipse/IDEA，可能没有网络与插件）。练习在没有智能补全的情况下写模板；确认提交格式：类名 Main、无 package、标准输入输出。",
+["url:https://dasai.lanqiao.cn/ 蓝桥杯大赛官网（规则/练习系统）","bv:蓝桥杯 Java 比赛环境 Eclipse 提交"],
+["tx:阅读最新竞赛规则与环境说明","tx:在目标环境中完成并运行 2 道题"],
+["tx:准备一份纸质模板速查（以考场规定为准，能否携带纸质资料须看当年规则）"],
+"列出考场环境与平时练习的差异及应对方法。");
+d("考前·易错清单与填空速练",
+"通读错题本的错因统计和考场检查清单；限时完成 2 道历年填空题，练填空节奏。",
+["bv:蓝桥杯 填空题 合集 Java"],
+["tx:通读错题本错因与考场检查清单","lq:门牌制作","lq:既约分数"],
+["lq:跑步锻炼"],
+"再次确认：每题提交前过检查清单。");
+d("考前·轻量手感",
+"从错题本挑 3 道已经掌握的题快速重写，保持手感与信心；不碰新难题。",
+["bv:蓝桥杯 考前 放松 经验"],
+["tx:从错题本挑 3 道已掌握题快速重写"],
+["tx:通读模板速查表"],
+"早点休息。");
+d("考前一天·休息与准备",
+"确认考点、时间与考试形式；准备证件、准考证及考试要求的物品；检查电脑与环境（线上考试时）；只看模板不做新题；保证睡眠。",
+["url:https://dasai.lanqiao.cn/ 蓝桥杯大赛官网（考试通知）"],
+["tx:准备考试物品清单并逐项确认","tx:通读模板速查表 30 分钟"],
+["tx:轻松散步，不熬夜"],
+"相信积累，平常心。");
+d("🏆 比赛日：第18届省赛",
+"考场流程：开考先通读全卷 15 分钟 → 填空题（可暴力跑）→ 按把握排序做编程题 → 难题写暴力拿部分分 → 最后 20 分钟逐题检查 Main 类名、package、溢出、输出格式。",
+["url:https://dasai.lanqiao.cn/ 蓝桥杯大赛官网"],
+["tx:通读全卷 15 分钟并排序","tx:按时间表推进，每题设止损线","tx:每题提交前过检查清单"],
+[],
+"赛后 1 天内写比赛复盘，为国赛或来年积累经验。");
+
+const N=D.length;   // 内容单元总数（每单元原设计为 1 天）
+const CU=N-1;       // 比赛日单元
+const UA=91;        // 阶段一 + 阶段二 的单元数
+
+/* ===================== GitHub 主流开源资料（按知识点自动匹配，越具体的规则越靠前） ===================== */
+const CR="https://programmercarl.com/algo/",TA="https://github.com/TheAlgorithms/Java/tree/master/src/main/java/com/thealgorithms/";
+const GH=[
+ [/单调栈/,["url:"+CR+"monotonic-stack/ 代码随想录·单调栈专题"]],
+ [/树状数组|线段树|ST 表/,["url:"+TA+"datastructures TheAlgorithms/Java·datastructures 源码（树、堆、并查集等标准实现）"]],
+ [/背包|DP|动态规划|LCS|LIS|记忆化/,["url:"+CR+"dynamic-programming/ 代码随想录·动态规划专题（背包/子序列/打家劫舍，含 Java）","url:"+TA+"dynamicprogramming TheAlgorithms/Java·dynamicprogramming 源码"]],
+ [/拓扑|Dijkstra|Floyd|并查集|生成树|最短路|存图|BFS|连通块/,["url:"+CR+"graph/ 代码随想录·图论专题（ACM 输入输出模式，与蓝桥杯一致）","url:"+TA+"graph TheAlgorithms/Java·graph 源码"]],
+ [/回溯|DFS|全排列|子集|剪枝|八皇后/,["url:"+CR+"backtracking/ 代码随想录·回溯算法专题（组合/子集/排列/棋盘）","url:"+TA+"backtracking TheAlgorithms/Java·backtracking 源码"]],
+ [/贪心/,["url:"+CR+"greedy/ 代码随想录·贪心算法专题（区间/序列/分配）","url:"+TA+"greedyalgorithms TheAlgorithms/Java·greedyalgorithms 源码"]],
+ [/二分/,["url:"+CR+"array/0704-binary-search.html 代码随想录·二分查找（两种区间写法，含 Java）","url:"+TA+"searches TheAlgorithms/Java·searches 源码"]],
+ [/双指针|滑动窗口/,["url:"+CR+"two-pointers/ 代码随想录·双指针法专题","url:"+TA+"slidingwindow TheAlgorithms/Java·slidingwindow 源码"]],
+ [/前缀和|差分|一维数组|二维数组|方向数组/,["url:"+CR+"array/ 代码随想录·数组专题（二分/滑窗/前缀和/螺旋矩阵）","url:"+TA+"prefixsum TheAlgorithms/Java·prefixsum 源码"]],
+ [/HashMap|HashSet|哈希/,["url:"+CR+"hash-table/ 代码随想录·哈希表专题"]],
+ [/KMP|Trie|字典树|字符串|String/,["url:"+CR+"string/ 代码随想录·字符串专题（含 KMP）","url:"+TA+"strings TheAlgorithms/Java·strings 源码"]],
+ [/栈|队列|PriorityQueue|堆/,["url:"+CR+"stack-queue/ 代码随想录·栈与队列专题（含单调队列、优先队列）","url:"+TA+"stacks TheAlgorithms/Java·stacks 源码"]],
+ [/LCA|二叉树|树形|树的/,["url:"+CR+"binary-tree/ 代码随想录·二叉树专题"]],
+ [/GCD|质数|筛|快速幂|逆元|组合数|质因数|数论|数学/,["url:"+TA+"maths TheAlgorithms/Java·maths 源码（gcd/筛法/快速幂等）"]],
+ [/位运算/,["url:"+TA+"bitmanipulation TheAlgorithms/Java·bitmanipulation 源码"]],
+ [/排序/,["url:"+TA+"sorts TheAlgorithms/Java·sorts 源码"]],
+ [/复杂度/,["url:"+CR+"fundamentals/ 代码随想录·算法基础（复杂度分析）"]],
+ [/环境|Main|变量|分支|循环|方法|快速输入|输入输出|BigInteger|ArrayList/,["url:https://programmercarl.com/qita/acm1.html 代码随想录·ACM 模式输入输出练习（蓝桥杯同为 ACM 模式）"]],
+ [/真题|模考|冲刺|考前|比赛日|检测/,["url:https://leetcode.doocs.org/ doocs/leetcode·全题 Java 题解站（对照规范 Java 写法）","url:https://labuladong.online/ labuladong·算法框架思维（模板化复习）"]]];
+function ghRes(u){const t=D[u].t+" "+D[u].k,out=[],seen={};GH.forEach(g=>{if(g[0].test(t))g[1].forEach(s=>{if(!seen[s]&&out.length<3){seen[s]=1;out.push(s)}})});return out}
+
+/* ===================== 计算与排期（从今天排到省赛日，保证考前全部完成） ===================== */
+const req=u=>["learn"].concat(D[u].m.map((_,j)=>"m"+j),["sum"]);
+function pct(u){const c=S.checks[u]||{},r=req(u);return Math.round(r.filter(x=>c[x]).length/r.length*100)}
+function mustPct(u){const c=S.checks[u]||{},m=D[u].m;if(!m.length)return 100;return Math.round(m.filter((_,j)=>c["m"+j]).length/m.length*100)}
+let PLAN=[],UD={},AV=0,LN=0;
+function buildPlan(){
+  const A=Math.round((pd(S.contest)-pd(S.start))/864e5),ex=new Set(S.excl||[]),L=[];
+  for(let u=0;u<CU;u++)if(!ex.has(u))L.push(u);
+  AV=Math.max(0,A);LN=L.length;PLAN=[];
+  const split=(arr,k)=>{for(let x=0;x<k;x++)PLAN.push({u:arr.slice(Math.floor(x*arr.length/k),Math.floor((x+1)*arr.length/k))})};
+  if(A>0&&L.length){
+    if(L.length<=A){const E=A-L.length,ins=[];for(let k=1;k<=E;k++)ins.push(Math.floor(k*L.length/(E+1)));let p=0;
+      while(p<ins.length&&ins[p]===0){PLAN.push({u:[]});p++}
+      L.forEach((u,j)=>{PLAN.push({u:[u]});while(p<ins.length&&ins[p]===j+1){PLAN.push({u:[]});p++}});
+      while(p<ins.length){PLAN.push({u:[]});p++}}
+    else if(A===1)split(L,1);
+    else{const LA=L.filter(u=>u<UA),LB=L.filter(u=>u>=UA);let dA,dB;
+      if(!LA.length){dA=0;dB=A}else if(!LB.length){dA=A;dB=0}
+      else{dB=Math.min(LB.length,A-Math.ceil(LA.length/2));
+        if(dB<Math.ceil(LB.length/2)){dA=Math.round(A*LA.length/L.length);dA=Math.max(1,Math.min(A-1,dA));dB=A-dA}else dA=A-dB}
+      split(LA,dA);split(LB,dB)}
+  }else for(let x=0;x<A;x++)PLAN.push({u:[]});
+  PLAN.forEach(p=>{if(!p.u.length)p.buf=1});
+  PLAN.push({u:[CU],contest:1});
+  UD={};PLAN.forEach((p,i)=>p.u.forEach(u=>UD[u]=i));
+}
+const ND=()=>PLAN.length;
+const clamp=i=>Math.max(0,Math.min(PLAN.length-1,i));
+const uDate=u=>UD[u]!=null?dateOf(UD[u]):"已完成";
+function dayPct(i){const p=PLAN[i];if(p.buf){const c=S.bchk[dateOf(i)]||{};return Math.round(["a","b","c"].filter(k=>c[k]).length/3*100)}let s=0;p.u.forEach(u=>s+=pct(u));return Math.round(s/p.u.length)}
+function dayMust(i){let t=0,d=0;const left=[];PLAN[i].u.forEach(u=>{const c=S.checks[u]||{};D[u].m.forEach((x,j)=>{t++;if(c["m"+j])d++;else left.push(x)})});return{p:t?Math.round(d/t*100):100,left:left}}
+const dayOptAll=i=>PLAN[i].u.every(u=>{const c=S.checks[u]||{};return D[u].o.every((_,j)=>c["o"+j])});
+function backlog(){const ti=idxOf(todayStr()),r=[];for(let i=0;i<Math.min(ti,PLAN.length-1);i++)PLAN[i].u.forEach(u=>{if(pct(u)<100)r.push(u)});return r}
+function phDay(i){for(let k=i;k>=0;k--)if(PLAN[k].u.length)return phOf(PLAN[k].u[0]);for(let k=i;k<PLAN.length;k++)if(PLAN[k].u.length)return phOf(PLAN[k].u[0]);return 0}
+function wkDay(i){for(let k=i;k>=0;k--)if(PLAN[k].u.length)return Math.floor(PLAN[k].u[0]/7)+1;for(let k=i;k<PLAN.length;k++)if(PLAN[k].u.length)return Math.floor(PLAN[k].u[0]/7)+1;return 1}
+const sugH=h=>Math.min(10,Math.ceil(h*LN/Math.max(1,AV)*2)/2);
+let cur=0;
+const hm=m=>String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0");
+function sched(i){
+  const wd=wdOf(i),we=(wd===0||wd===6),h=we?+S.we:+S.wd,tot=Math.round(h*60),P=PLAN[i];
+  const parts=P.buf?[["补做欠账单元的必做",.55],["错题本到期复习",.25],["限时默写 1 个模板",.2]]
+    :P.u.some(u=>D[u].test)?[["限时检测 / 模考",.7],["对答案 · 错题录入",.2],["错题本到期复习",.1]]
+    :[["① 先学习：视频 / 资料 / 知识点解析"+(P.u.length>1?"（"+P.u.length+" 个单元平分）":""),.3],["② 后做题：必做题",.4],["③ 举一反三：变式 + 选做 + 总结",.18],["错题复盘 + 记录进度",.12]];
+  let t=we?540:1140,rows=[],lunch=false;
+  parts.forEach(function(p,k){const dur=Math.max(10,Math.round(tot*p[1]/5)*5);
+    if(we&&!lunch&&t>=720){t=840;lunch=true}
+    rows.push([hm(t)+"–"+hm(t+dur),p[0],dur]);t+=dur+(k<parts.length-1?10:0)});
+  return{we:we,h:h,rows:rows};
+}
+function dueWrong(){const td=todayStr();return S.wrong.filter(w=>!w.ok&&w.next<=td)}
+const IV=[1,3,7,15];
+
+/* ===================== 渲染：头部 ===================== */
+function renderHead(){
+  const td=todayStr(),left=Math.round((pd(S.contest)-pd(td))/864e5),ti=idxOf(td),bl=backlog().length;
+  let info;
+  if(AV<=0)info="<span style='color:#fca5a5'>开始日期不早于省赛日，请在设置中检查日期</span>";
+  else if(LN>AV)info="待排内容 "+LN+" 单元 / 可用 "+AV+" 天 → <b>已自动压缩</b>（"+(LN-AV)+" 天为双单元日），建议工作日 "+sugH(S.wd)+"h、周末 "+sugH(S.we)+"h";
+  else info="待排内容 "+LN+" 单元 / 可用 "+AV+" 天 → 另插入 "+(AV-LN)+" 个缓冲日";
+  $("#hmeta").innerHTML="今天 "+td+" · "+(ti<0?"计划 "+(-ti)+" 天后开始":ti>=ND()?"计划已结束":"第 <b>"+(ti+1)+"</b>/"+ND()+" 天")+" · 距省赛（假设 "+S.contest+"）<b>"+left+"</b> 天 · "+info+(bl?" · <span style='color:#fca5a5'>已落后 "+bl+" 个单元</span>":"");
+  $("#rangeNote").textContent="排期："+dateOf(0)+" ~ "+dateOf(ND()-1)+"（最后一天=省赛日）";
+}
+/* ===================== 渲染：侧栏（按日历周） ===================== */
+function renderSide(){
+  let h='<div class="note" style="margin-bottom:6px">绿=完成 · 黄=进行中 · 紫虚线=双单元日 · 浅蓝=缓冲日 · 橙框=今天</div>';const ti=idxOf(todayStr()),n=ND();
+  for(let w=0;w*7<n;w++){const s=w*7,e=Math.min(s+7,n);
+    h+='<div class="wk'+(cur>=s&&cur<e?' active-week':'')+'"><div class="wkt"><span class="dot '+PH[phDay(s)].c+'"></span>第'+(w+1)+'周 · '+esc(WK[wkDay(s)].n)+'</div><div class="chips">';
+    for(let i=s;i<e;i++){const p=dayPct(i),P=PLAN[i],tt=P.buf?"缓冲 / 补漏日":P.u.map(u=>"D"+(u+1)+" "+D[u].t).join(" + ");
+      h+='<button class="chip'+(i===cur?" cur":"")+(i===ti?" today":"")+(p>=100?" full":p>0?" part":"")+(P.u.some(u=>D[u].test)||P.contest?" test":"")+(P.u.length>1?" dbl":"")+(P.buf?" buf":"")+'" data-go="'+i+'" title="'+dateOf(i)+" "+esc(tt)+'">'+dateOf(i).slice(5)+"</button>"}
+    h+="</div></div>"}
+  $("#side").innerHTML=h;
+  const sd=$("#side"),c=$("#side .chip.cur");if(c){sd.scrollTop=sd.classList.contains("fold")&&isNarrow()?0:Math.max(0,c.getBoundingClientRect().top-sd.getBoundingClientRect().top+sd.scrollTop-(isNarrow()?34:90))}   // 只滚动日历本身，不带动整页
+}
+/* ===================== 渲染：当天 ===================== */
+function itemHTML(u,id,p,chk){
+  const x=prob(p);
+  return '<label class="ck'+(chk?" done":"")+'"><input type="checkbox" data-u="'+u+'" data-id="'+id+'"'+(chk?" checked":"")+'><span class="t"><span class="tg '+x.c+'">'+TAGN[x.c]+"</span>"+(x.u?'<a href="'+x.u+'" target="_blank" rel="noopener">'+esc(x.n)+"</a>":esc(x.n))+"</span></label>";
+}
+function resLi(s,gh){const r=res(s);
+  return r.v?'<li><span class="tg v">视频</span>B站：'+esc(r.n)+' — <a href="'+r.u1+'" target="_blank" rel="noopener">按播放量（热门）</a> · <a href="'+r.u2+'" target="_blank" rel="noopener">按发布时间（最新）</a></li>'
+    :'<li><span class="tg'+(gh?" gh":"")+'">'+(gh?"GitHub":"资料")+'</span><a href="'+r.u+'" target="_blank" rel="noopener">'+esc(r.n)+"</a></li>"}
+function unitHTML(u,k,K){
+  const dd=D[u],c=S.checks[u]||{},gh=ghRes(u);
+  return (K>1?'<div class="card" style="background:#f5f3ff;border-color:#ddd6fe"><b>内容单元 '+(k+1)+"/"+K+"：D"+(u+1)+" · "+esc(dd.t)+'</b> <span class="note">（合并日：本单元学习/做题时间约为当天的 1/'+K+"，选做可跳过）</span></div>":"")+
+  '<div class="card step"><h3>① 先学习<small>知识点 · 视频 / 资料</small></h3>'+
+  '<div class="kp"><b>知识点解析：</b>'+esc(dd.k)+"</div>"+
+  '<div class="lab">学习资源（B 站链接为实时搜索页，可切换热门/最新，保证可访问且内容新）</div><ul class="res">'+dd.r.map(s=>resLi(s)).join("")+"</ul>"+
+  (gh.length?'<div class="lab">GitHub 主流开源资料（同一知识点的图文讲解 / Java 标准实现）</div><ul class="res">'+gh.map(s=>resLi(s,1)).join("")+"</ul>":"")+
+  itemHTML(u,"learn","tx:已学完资料，能不看笔记口述知识点核心",c.learn)+"</div>"+
+  '<div class="card step s2"><h3>② 后做题<small>Java 基础与算法练习</small></h3>'+
+  '<div class="lab must">必做（完成标准：全部 AC / 通过）</div>'+dd.m.map((x,j)=>itemHTML(u,"m"+j,x,c["m"+j])).join("")+
+  (dd.o.length?'<div class="lab opt">选做（时间与状态允许时）</div>'+dd.o.map((x,j)=>itemHTML(u,"o"+j,x,c["o"+j])).join(""):"")+
+  '<div class="row" style="margin-top:8px"><button class="btn sm" data-tw="'+u+'">＋ 把本单元的错题加入错题本</button><span class="note">建议：把当天 AC 的代码提交到自己的 Git 仓库（如 lanqiao-java/日期/题号.java），形成个人模板库。</span></div></div>'+
+  '<div class="card step s3"><h3>③ 再举一反三<small>变式题与总结</small></h3>'+
+  '<div class="kp"><b>变式与总结要点：</b>'+esc(dd.s)+"</div>"+
+  '<textarea data-note="'+u+'" placeholder="在这里写总结：知识点一句话、模板要点、变式题思路、易错点……（自动保存）">'+esc(S.notes[u]||"")+"</textarea>"+
+  itemHTML(u,"sum","tx:已完成至少 1 个变式（或写出思路）并写好总结",c.sum)+"</div>";
+}
+function bufHTML(i){
+  const c=S.bchk[dateOf(i)]||{},bl=backlog().slice(0,12);
+  const ck=(k,t)=>'<label class="ck'+(c[k]?" done":"")+'"><input type="checkbox" data-b="'+k+'"'+(c[k]?" checked":"")+'><span class="t"><span class="tg tx">任务</span>'+t+"</span></label>";
+  return '<div class="card step"><h3>缓冲 / 补漏日<small>可用天数多于内容单元时，系统均匀插入的弹性日</small></h3>'+
+  '<div class="kp"><b>今天做什么：</b>先补完之前没完成的单元（下方列表），再复习错题本到期题目，最后限时默写 1 个模板。没有欠账时，可以提前做下一个单元，或做 1 套蓝桥云课模拟赛。</div>'+
+  (bl.length?'<div class="lab must">欠账单元（点击跳到对应日期）</div><ul class="res">'+bl.map(u=>'<li><a href="#" data-gou="'+u+'">D'+(u+1)+" "+esc(D[u].t)+"</a>（完成度 "+pct(u)+"%）</li>").join("")+"</ul>":'<p class="note">目前没有欠账。</p>')+
+  ck("a","补完欠账单元的必做题（无欠账则提前做下一个单元或 1 套模拟赛）")+ck("b","错题本到期题目全部复习")+ck("c","限时默写 1 个模板（二分 / BFS / Dijkstra / 01 背包 任选）")+"</div>";
+}
+function renderDay(){
+  const i=cur,P=PLAN[i],K=P.u.length,ti=idxOf(todayStr()),ph=PH[phDay(i)],W=WK[wkDay(i)],sc=sched(i),p=dayPct(i);
+  const tu=P.u.find(u=>D[u].test);
+  const title=P.buf?"缓冲 / 补漏日":P.u.map(u=>D[u].t).join(" ＋ ");
+  let adj=[];
+  if(i>ti)adj.push("这是未来日期：当天会根据前一天的完成情况自动生成调整提示。");
+  else if(i>0){
+    if(PLAN[i-1].buf)adj.push("前一天是缓冲日：如果欠账已清，按计划进行。");
+    else{const pm=dayMust(i-1);
+      if(pm.p<60){adj.push("<b>前一天必做完成 "+pm.p+"%（低于 60%）</b>：今天先用「③ 举一反三」时段补完："+esc(pm.left.map(x=>prob(x).n).join("；"))+"；今天的选做取消。");
+        if(i>1&&!PLAN[i-2].buf&&dayMust(i-2).p<60)adj.push("<b>已连续 2 天未达标</b>：今天启用下方低状态方案，剩余任务移到最近的检测日或缓冲日补做；欠账超过 3 个单元时，点「从今天重新排期」。")}
+      else if(pm.p<100)adj.push("前一天必做完成 "+pm.p+"%：今天开始前先用 15 分钟补完剩余必做。");
+      else adj.push(dayOptAll(i-1)?"前一天必做 + 选做全部完成：今天可额外加 1 道变式题。":"前一天必做全部完成：按计划进行。")}}
+  else adj.push("第一天：先读一遍「备赛指南」里的假设和练习环境，再开始今天的学习。");
+  const bl=backlog();
+  if(i<=ti&&bl.length)adj.push("<b>截至今天共落后 "+bl.length+" 个内容单元。</b>为保证考前全部完成："+(bl.length<=3?"在最近的检测日或缓冲日补完即可；欠账继续增加时":"")+'可以 <button class="btn sm" id="replan2">从今天重新排期（只重排未完成内容）</button>');
+  if(K>1)adj.push("今天是<b>双单元合并日</b>：从开始日到省赛的天数少于内容量，系统已优先压缩阶段一、二。两个单元的必做都要完成，选做可以跳过；如果时间不够，按页头建议适当增加学习时长。");
+  const due=dueWrong().length;if(due)adj.push("错题本有 <b>"+due+"</b> 道题到期复习，放在今天「错题复盘」时段完成。");
+  const lg=S.logs[dateOf(i)]||{};
+  const fu=P.u[0],m0=(!P.buf&&D[fu].m.length)?prob(D[fu].m[0]).n:"";
+  $("#day").innerHTML=
+  '<div class="card dh"><div class="sub"><span class="badge" style="background:'+ph.col+'">'+ph.n+"</span>第 "+(Math.floor(i/7)+1)+" 周 · 第 "+(i+1)+"/"+ND()+" 天 · "+dateOf(i)+" 周"+WD[wdOf(i)]+(i===ti?' · <b style="color:var(--wa)">今天</b>':"")+(tu!=null?' · <b style="color:var(--er)">检测日</b>':"")+(P.contest?' · <b style="color:var(--er)">省赛日</b>':"")+(K>1?' · <b style="color:var(--p2)">双单元日</b>':"")+"</div>"+
+  "<h2>"+esc(title)+'</h2><div class="sub">'+(P.buf?"弹性日":"内容单元 "+P.u.map(u=>"D"+(u+1)).join("、")+" · 主题："+esc(W.n))+"</div>"+
+  '<div class="bar"><i id="dayBar" style="width:'+p+'%"></i></div><div class="sub" id="dayPctT">今日完成度 '+p+"%</div></div>"+
+  '<div class="card adj"><b>📌 次日调整提示</b><ul style="margin:4px 0 0;padding-left:20px">'+adj.map(a=>"<li>"+a+"</li>").join("")+"</ul></div>"+
+  (P.buf?bufHTML(i):P.u.map((u,k)=>unitHTML(u,k,K)).join(""))+
+  '<div class="grid2"><div class="card"><b>⏱ 今日时间安排</b>（'+(sc.we?"周末":"工作日")+" "+sc.h+' 小时，按设置自动缩放，可整体平移）<table style="margin-top:6px"><tr><th>时间</th><th>内容</th><th>分钟</th></tr>'+sc.rows.map(r=>"<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td></tr>").join("")+"</table></div>"+
+  '<div class="card"><b>✅ 今日完成标准</b><p style="margin:6px 0">'+(P.buf?"欠账单元的必做全部补完；到期错题全部复习；默写 1 个模板无错。":tu!=null?"按检测题限时完成；"+esc(D[tu].s.split("举一反三")[0]):"① 能不看资料口述知识点；② 必做题全部 AC；③ 每个单元至少完成 1 个变式或写出思路；④ 总结写入笔记；⑤ 错题已录入错题本。")+'</p><b>🔧 本周零基础补短板</b><p style="margin:6px 0">'+esc(W.f)+"</p></div></div>"+
+  '<div class="card low"><b>🌧 低状态备选方案（状态差/时间不够时）</b><p style="margin:6px 0"><b>B 档·减量（约 60% 时长）</b>：只看 1 个资源的核心部分 + 完成前 2 道必做 + 3 行总结。<br><b>C 档·保底（约 60 分钟）</b>：读知识点解析 15 分钟 → 只做第 1 道必做'+(m0?"（"+esc(m0)+"）":"")+" → 写 3 行总结。其余必做顺延到最近的检测日或缓冲日。<br>原则：可以减量，但不连续 2 天完全不学；连续 3 天 C 档就安排 1 天彻底休息；欠账超过 3 个单元就从今天重新排期，保证考前全部完成。</p></div>"+
+  '<div class="card"><b>📝 今日记录</b><div class="row" style="margin-top:6px"><label>实际学习分钟 <input type="number" id="lgMin" min="0" style="width:90px" value="'+(lg.min||"")+'"></label><label>状态 <select id="lgMood">'+["","1 很差","2 较差","3 一般","4 良好","5 很好"].map((s,k)=>'<option value="'+k+'"'+(+lg.mood===k?" selected":"")+">"+(s||"未选")+"</option>").join("")+"</select></label></div></div>";
+}
+
+function renderPlan(){renderHead();renderSide();renderDay();$("#pick").value=dateOf(cur)}
+
+/* ===================== 错题本 ===================== */
+let wf="due";
+function renderWrong(){
+  const td=todayStr();
+  let list=S.wrong.slice().sort((a,b)=>a.next<b.next?-1:1);
+  if(wf==="due")list=list.filter(w=>!w.ok&&w.next<=td);else if(wf==="ing")list=list.filter(w=>!w.ok);else if(wf==="ok")list=list.filter(w=>w.ok);
+  const causes=["读题理解错","边界/下标","溢出(int/long)","超时(复杂度)","算法不会","实现/调试错误","输入输出格式","Java特有坑"];
+  const stat=Object.create(null);S.wrong.forEach(w=>stat[w.cause]=(stat[w.cause]||0)+1);
+  $("#t-wrong").innerHTML='<div class="grid2"><div class="card"><b>录入错题</b><div style="display:grid;gap:6px;margin-top:8px">'+
+  '<input id="wT" placeholder="题目名称（必填），如：P2678 跳石头">'+
+  '<input id="wU" placeholder="题目链接（可选）">'+
+  '<div class="row"><label>来源单元 D <input id="wD" type="number" min="1" max="'+N+'" style="width:80px" value="'+((PLAN[cur]&&PLAN[cur].u.length?PLAN[cur].u[0]:0)+1)+'"></label><label>错因 <select id="wC">'+causes.map(c=>"<option>"+c+"</option>").join("")+"</select></label></div>"+
+  '<textarea id="wI" placeholder="正确思路关键一句 + 我错在哪 + 下次怎么避免"></textarea>'+
+  '<button class="btn pr" id="wAdd">加入错题本</button></div>'+
+  '<p class="note">复习节奏：录入后第 1、3、7、15 天各复习一次（不看题解重写），4 次都通过即「已掌握」。到期题目会出现在每日计划的调整提示里。</p></div>'+
+  '<div class="card"><b>错因统计</b>（出现最多的错因写进考场检查清单首位）<table style="margin-top:6px"><tr><th>错因</th><th>次数</th></tr>'+(Object.keys(stat).length?Object.keys(stat).sort((a,b)=>stat[b]-stat[a]).map(k=>"<tr><td>"+esc(k)+"</td><td>"+stat[k]+"</td></tr>").join(""):'<tr><td colspan="2" class="note">暂无</td></tr>')+"</table></div></div>"+
+  '<div class="card"><div class="row" style="margin-bottom:8px"><b>错题列表</b>'+[["due","今日到期"],["ing","复习中"],["ok","已掌握"],["all","全部"]].map(f=>'<button class="btn sm'+(wf===f[0]?" pr":"")+'" data-wf="'+f[0]+'">'+f[1]+"</button>").join("")+"</div>"+
+  (list.length?list.map(w=>'<div class="wi'+(w.ok?" ok":w.next<=td?" due":"")+'"><b>'+(/^https?:\/\//i.test(w.u)?'<a href="'+esc(w.u)+'" target="_blank" rel="noopener">'+esc(w.t)+"</a>":esc(w.t))+'</b> <span class="tg tx">'+esc(w.cause)+'</span> <span class="note">D'+w.day+" · 录入 "+w.date+" · "+(w.ok?"已掌握":"第 "+(w.st+1)+" 次复习 · 到期 "+w.next)+"</span>"+
+   '<div style="white-space:pre-wrap;margin:4px 0">'+esc(w.idea)+'</div><div class="row">'+(w.ok?"":'<button class="btn sm" data-wr="'+w.id+'">✔ 已复习（重写通过）</button><button class="btn sm" data-wx="'+w.id+'">✘ 没做出来（明天再复习）</button>')+'<button class="btn sm" data-wgo="'+w.day+'">查看当天计划</button><button class="btn sm" data-wd="'+w.id+'">删除</button></div></div>').join(""):'<p class="note">当前筛选下没有错题。</p>')+"</div>";
+}
+
+/* ===================== 进度 ===================== */
+function renderProg(){
+  const td=todayStr(),ti=idxOf(td);let doneU=0,sumP=0;for(let u=0;u<N;u++){const p=pct(u);sumP+=p;if(p>=100)doneU++}
+  let should=(S.excl||[]).length;for(let i=0;i<=Math.min(ti,ND()-1);i++)should+=PLAN[i].u.length;
+  const shouldPct=Math.round(should/N*100);
+  let streak=0;for(let i=Math.min(ti,ND()-1);i>=0;i--){if(dayPct(i)>=60)streak++;else if(i===ti)continue;else break}
+  let mins=0;Object.keys(S.logs).forEach(k=>mins+=+(S.logs[k].min||0));
+  const phB=PH.map(function(ph,k){const r=[[0,35],[35,91],[91,126],[126,N]][k];let s=0;for(let u=r[0];u<r[1];u++)s+=pct(u);const v=Math.round(s/(r[1]-r[0]));
+    return '<div style="margin:6px 0"><span class="dot '+ph.c+'"></span>'+ph.n+" <span class='note'>"+ph.r+" · 排在 "+uDate(r[0])+" ~ "+uDate(r[1]-1)+'</span><div class="bar"><i style="width:'+v+'%;background:'+ph.col+'"></i></div><span class="note">'+v+"%</span></div>"}).join("");
+  let heat='<div class="hm"><span></span>'+[1,2,3,4,5,6,7].map(x=>"<span>第"+x+"天</span>").join("")+"</div>";
+  for(let w=0;w*7<ND();w++){heat+='<div class="hm" style="margin-top:3px"><span>第'+(w+1)+"周</span>";
+    for(let k=0;k<7;k++){const i=w*7+k;if(i>=ND()){heat+="<span></span>";continue}const p=dayPct(i),P=PLAN[i];
+      heat+='<span data-go2="'+i+'" style="cursor:pointer;background:'+(p>=100?"#86efac":p>=60?"#bbf7d0":p>0?"#fde68a":P.buf?"#e0f2fe":"#f3f4f6")+(i===ti?";outline:2px solid var(--wa)":"")+'" title="'+dateOf(i)+" "+esc(P.buf?"缓冲日":P.u.map(u=>D[u].t).join(" + "))+'">'+p+"</span>"}
+    heat+="</div>"}
+  const logs=Object.keys(S.logs).filter(k=>/^\d{4}-/.test(k)).sort().reverse().slice(0,14);
+  const lt=k=>{const i=idxOf(k);return i>=0&&i<ND()?(PLAN[i].buf?"缓冲日":PLAN[i].u.map(u=>D[u].t).join(" + ")):"—"};
+  const bl=backlog().length;
+  $("#t-prog").innerHTML='<div class="card"><div class="stat"><div><b>'+Math.round(sumP/N)+'%</b>总体完成度（按内容单元）</div><div><b>'+shouldPct+'%</b>按排期今天应完成</div><div><b>'+doneU+" / "+N+'</b>已完成单元</div><div><b style="color:'+(bl?"var(--er)":"var(--ok)")+'">'+bl+'</b>落后单元</div><div><b>'+streak+'</b>连续达标天数(≥60%)</div><div><b>'+(mins/60).toFixed(1)+'h</b>累计记录学习时长</div><div><b>'+S.wrong.length+" / "+dueWrong().length+'</b>错题总数 / 今日到期</div></div>'+
+  (bl?'<p style="margin:10px 0 0">落后的单元会让考前完不成全部内容。<button class="btn sm pr" id="replan3">从今天重新排期（只重排未完成内容）</button></p>':"")+"</div>"+
+  '<div class="grid2"><div class="card"><b>阶段进度</b>'+phB+'</div><div class="card"><b>每日完成热力图</b>（按日历周，点击跳转；数字为完成度%）<div style="margin-top:6px">'+heat+"</div></div></div>"+
+  '<div class="card"><b>最近学习记录</b><table style="margin-top:6px"><tr><th>日期</th><th>内容</th><th>分钟</th><th>状态</th></tr>'+(logs.length?logs.map(k=>"<tr><td>"+k+"</td><td>"+esc(lt(k))+"</td><td>"+(S.logs[k].min||"")+"</td><td>"+(S.logs[k].mood||"")+"</td></tr>").join(""):'<tr><td colspan="4" class="note">在每日计划底部「今日记录」中填写。</td></tr>')+"</table></div>"+
+  '<div class="card"><b>数据管理</b>（数据保存在本浏览器；开启三端同步后也会合并到 Gist。清缓存前建议导出备份）<div class="row" style="margin-top:8px"><button class="btn" id="exp">导出进度 JSON</button><label class="btn">导入进度 JSON<input type="file" id="imp" accept=".json" style="display:none"></label><button class="btn" id="rst" style="color:var(--er)">清空全部记录</button></div></div>';
+}
+
+/* ===================== 指南 ===================== */
+function renderGuide(){
+  const P=(n,u,t)=>'<tr><td><a href="'+u+'" target="_blank" rel="noopener">'+n+"</a></td><td>"+t+"</td></tr>";
+  $("#t-guide").innerHTML='<div class="card">'+
+  "<h3>一、计划假设（缺失信息与数据依据说明）</h3>"+
+  "<p><b>1. 比赛日期：</b>你没有提供。往届省赛一般在每年 4 月中上旬的周六前后举行（如第 16 届省赛在 2025 年 4 月），据此<b>假设第 18 届省赛为 "+S.contest+"</b>，实际以蓝桥杯官网通知为准，可在右上角「设置」修改。</p>"+
+  "<p><b>2. 起点与排期：</b>按你的要求，<b>从今天开始算</b>（首次打开页面的日期，当前为 <b>"+S.start+"</b>）。全部内容共 "+N+" 个单元，每个单元原本设计为 1 天。排期引擎会把<b>全部单元排在省赛日之前</b>，省赛日只放「比赛日」单元。可用天数少于内容量时，优先压缩阶段一、二（部分日子合并为 2 个单元），阶段三真题和阶段四冲刺尽量保持每天 1 个单元；可用天数多于内容量时，均匀插入缓冲日。当前情况：可用 <b>"+AV+"</b> 天，待排 <b>"+LN+"</b> 个单元"+(LN>AV?"，有 "+(LN-AV)+" 天是双单元日，建议把每日时长调到工作日约 "+sugH(S.wd)+" 小时、周末约 "+sugH(S.we)+" 小时":"")+"。如果中途落后，在设置、调整提示或进度页点「从今天重新排期」：已经 100% 完成的单元不再出现，只把剩下的单元重新从今天排到省赛前，保证考前全部完成。</p>"+
+  "<p><b>3. 每日可用时长：</b>假设工作日 <b>"+S.wd+" 小时</b>、周末 <b>"+S.we+" 小时</b>（周均约 "+(S.wd*5+S.we*2)+" 小时）。时间安排按你设置的时长自动缩放。</p>"+
+  "<p><b>4. 起点水平：</b>零编程基础、会用电脑、能上网；每天能用一台可安装 JDK 的电脑。</p>"+
+  "<p><b>5. 赛制：</b>参考近几届 Java 大学 B 组：比赛 4 小时，题型为结果填空 + 程序设计（近年多为 2 道填空 + 6 道编程，满分 150），按测试点给分、赛后统一评测，所以「部分分」很重要。第 18 届具体题型、时长、JDK 版本与 IDE 以官方规则为准。</p>"+
+  "<p><b>6. 省一标准：</b>省一按各赛区参赛人数比例评定，没有全国统一分数线，各省差异较大。本计划把目标定为「填空全对 + 前 4 道编程题基本拿满 + 其余题拿暴力部分分」，这是基于往届经验的估计，不是官方标准。</p>"+
+  "<p><b>7. 数据依据：</b>高频考点（模拟/日期、枚举、前缀和/差分、二分、贪心、DFS/BFS、DP、数论、并查集/最短路、基础数据结构）是根据第 11–16 届公开真题的经验归纳，不是官方统计。B 站视频链接用实时搜索页（可切换「热门」和「最新」），保证可访问且总能看到新内容；资料站子页面若改版，请在站内搜索同名知识点。蓝桥云课题目链接带搜索关键字，若没有自动筛选，在题库搜索框输入题名即可。</p>"+
+  "<p><b>8. Java 版本：</b>如果官方环境是 JDK 8，就不要用 var、List.of、String.repeat 等新版本语法；平时练习时也按 JDK 8 语法写最稳妥。</p>"+
+  "<h3>二、四阶段总览</h3><table><tr><th>阶段</th><th>日期范围</th><th>目标</th></tr>"+PH.map((p,k)=>{const r=[[0,34],[35,90],[91,125],[126,N-1]][k];return'<tr><td><span class="dot '+p.c+'"></span>'+p.n+"</td><td>"+p.r+"<br><span class='note'>"+uDate(r[0])+" ~ "+uDate(r[1])+"</span></td><td>"+p.g+"</td></tr>"}).join("")+"</table>"+
+  "<p>内容节奏：每 7 个单元为一个主题周，前 6 个学新内容，第 7 个是检测单元（兼补漏）。第 5、13 个主题周的检测是阶段测试，决定能否进入下一阶段。压缩排期时，主题周和日历周不再一一对应，以左侧日历为准。</p>"+
+  "<h3>三、学习平台与刷题平台</h3><table><tr><th>平台</th><th>用途</th></tr>"+
+  P("蓝桥云课题库","https://www.lanqiao.cn/problems/","官方系平台，历年真题最全，在线评测，真题阶段主力")+
+  P("蓝桥杯大赛官网","https://dasai.lanqiao.cn/","赛事通知、规则、报名、练习系统；比赛日期、环境以这里为准")+
+  P("洛谷","https://www.luogu.com.cn/","中文题库，入门到提高的官方题单系统，阶段一、二主力")+
+  P("力扣中国","https://leetcode.cn/","专题练习，题面短、讲解多，适合巩固模板")+
+  P("OI Wiki","https://oi-wiki.org/","算法知识点百科，每天的「知识点资料」主要来源")+
+  P("Hello 算法","https://www.hello-algo.com/","图解数据结构与算法，可切换 Java 代码，零基础友好")+
+  P("菜鸟教程 Java","https://www.runoob.com/java/java-tutorial.html","Java 语法速查")+
+  P("廖雪峰 Java 教程","https://liaoxuefeng.com/books/java/introduction/index.html","系统的 Java 语法教程")+
+  P("AcWing","https://www.acwing.com/","算法课与题库（讲解多为 C++，思路通用）")+
+  P("B 站","https://www.bilibili.com/","视频讲解：推荐搜「黑马程序员 Java 零基础」「蓝桥杯 Java B组 真题讲解」「Hello 算法」「代码随想录」「灵茶山艾府」等热门系列")+
+  "</table>"+
+  "<h3>四、练习环境</h3>"+
+  "<p>安装 JDK（建议与官方公布版本一致，未公布前用 JDK 8 或 11 练习）+ IntelliJ IDEA 社区版；考前一周务必在官方指定 IDE（往届常见 Eclipse）中演练。每道题的提交模板：<code>import java.util.*; import java.io.*; public class Main { public static void main(String[] args) throws IOException { … } }</code>，<b>不要写 package</b>。本地测试可把样例存成 in.txt，用 IDE 的运行配置重定向输入。建一个「模板」工程存放快读、二分、BFS、Dijkstra、并查集等代码。</p>"+
+  "<h3>五、完成标准</h3>"+
+  "<p><b>每日：</b>能口述当天知识点；必做全部 AC；至少 1 个变式或写出思路；总结写入笔记；错题入本。完成度 ≥60% 记为「达标」，100% 记为「完成」。<b>每周：</b>周检测达到当周标准。<b>每阶段：</b>阶段测试 1（第 5 周）4 小时 AC≥3 题；阶段测试 2（第 13 周）4 小时 AC≥3 题或得分 ≥60%；真题阶段估分逐周上升；冲刺阶段模考稳定达到省一目标线。</p>"+
+  "<h3>六、错题复盘方式</h3>"+
+  "<p>做错或超过 40 分钟没做出的题都要录入错题本，写清三件事：<b>错因类别</b>（读题、边界、溢出、超时、算法不会、实现错误、IO 格式、Java 坑）、<b>正解关键一句</b>（例如「最大值最小 → 二分答案 + 贪心 check」）、<b>下次怎么避免</b>。复习采用间隔重复：第 1、3、7、15 天各复习一次，复习时不看题解重写，4 次都通过即掌握。每周统计错因，最高频的写进「考场检查清单」。冲刺期做全量二刷。</p>"+
+  "<h3>七、次日调整规则（页面会自动提示）</h3>"+
+  "<p>前一天必做完成率 ≥100%：按计划进行；如果选做也全部完成，可加 1 道变式。60%–99%：开始前先用 15 分钟补完。低于 60%：先用「举一反三」时段补前一天的必做，当天选做取消。连续 2 天低于 60%：启用低状态方案，剩余任务移到周日缓冲日；本周检测只做前 2 题。有到期错题：放在「错题复盘」时段优先完成。一周内超过 3 天未达标：下周第 1 天改为回炉日，把本周最弱的 2 个知识点重学一遍。</p>"+
+  "<h3>八、低状态备选方案</h3>"+
+  "<p>A 档（正常）：按计划完成。B 档（减量，约 60% 时长）：1 个资源的核心部分 + 前 2 道必做 + 3 行总结。C 档（保底，约 60 分钟）：读知识点解析 + 第 1 道必做 + 3 行总结。原则：可以减量，但不连续 2 天完全不学；连续 3 天 C 档就安排 1 天彻底休息，再用周日缓冲补进度；身体不适时以休息为先。</p>"+
+  "<h3>九、零基础补短板任务</h3>"+
+  "<p>每周都有一个补短板任务，显示在每日计划卡片里。全程的重点有：第 1 周熟悉 IDE 和英文报错；第 2 周学会断点调试；第 3 周做集合 API 速查卡；第 4 周练读题圈要点；第 5 周练数据范围估算；第 6 周画递归树；第 7 周学对拍；第 8–9 周用 DP 表手算；第 10 周整理数学公式本；第 11 周计时默写图论模板；第 12 周掌握扩栈；第 13 周整理考场检查清单。另外两件事全程坚持：每天 10 分钟默写一个模板，每周把所有代码整理到「模板」工程。</p>"+
+  "<h3>十、省一冲刺重点</h3>"+
+  "<p><b>必拿分：</b>2 道填空（日期、枚举、数学、简单图论，允许本地暴力跑）和前 3–4 道编程题（模拟、前缀和/差分、二分/二分答案、贪心、DFS/BFS、基础 DP）。<b>争取分：</b>背包/区间/状压 DP、并查集、最短路、树状数组、LCA、数论（快速幂、逆元、筛法）。<b>部分分：</b>后 2 道难题一律先写暴力，特判小数据。<b>Java 专项：</b>Main 类、无 package、快读、long、扩栈、PrintWriter flush。<b>考场节奏：</b>通读 15 分钟 → 填空 30 分钟 → 中档题 → 难题暴力 → 最后 20 分钟检查。</p>"+
+  "<h3>十一、参考的 GitHub 主流同类开源项目（已补充进每日资料）</h3>"+
+  "<p>我在 GitHub 上搜了「蓝桥杯 Java」，专门的仓库规模都很小（Java 语言下 star 最多的约 126），而且多是个人题解，不够权威。所以补充资料主要参考下面这些主流的通用算法学习项目。star 数是 2026-12-10 通过 GitHub API 查到的，此后会变化。</p>"+
+  "<table><tr><th>项目</th><th>Star</th><th>本计划借鉴/补充了什么</th></tr>"+
+  "<tr><td><a href='https://github.com/labuladong/fucking-algorithm' target='_blank' rel='noopener'>labuladong/fucking-algorithm</a></td><td>约 13.6 万</td><td>「框架思维」：把回溯、BFS、DP 归纳成固定模板。冲刺阶段的模板默写日按这种思路组织。</td></tr>"+
+  "<tr><td><a href='https://github.com/krahets/hello-algo' target='_blank' rel='noopener'>krahets/hello-algo</a></td><td>约 13.3 万</td><td>动画图解，每节都有 Java 代码，用作阶段一、二的入门资料。</td></tr>"+
+  "<tr><td><a href='https://github.com/youngyangyang04/leetcode-master' target='_blank' rel='noopener'>youngyangyang04/leetcode-master（代码随想录）</a></td><td>约 6.3 万</td><td>按「数组→哈希→字符串→双指针→栈队列→二叉树→回溯→贪心→DP→单调栈→图论」排刷题顺序，每个专题按「理论基础→经典题→总结」推进。它的图论专题和输入输出练习用 ACM 模式，和蓝桥杯一致。每天的「GitHub 资料」会自动链接到对应专题。</td></tr>"+
+  "<tr><td><a href='https://github.com/doocs/leetcode' target='_blank' rel='noopener'>doocs/leetcode</a></td><td>约 3.7 万</td><td>主语言是 Java 的多语言题解库。做完力扣题后，可以对照它检查自己的 Java 写法。</td></tr>"+
+  "<tr><td><a href='https://github.com/TheAlgorithms/Java' target='_blank' rel='noopener'>TheAlgorithms/Java</a></td><td>—</td><td>按 searches / sorts / maths / graph / dynamicprogramming 等目录分好的 Java 标准实现，学模板时用来对照。</td></tr>"+
+  "<tr><td><a href='https://github.com/OI-wiki/OI-wiki' target='_blank' rel='noopener'>OI-wiki/OI-wiki</a></td><td>—</td><td>竞赛知识百科，每天「知识点资料」的主要来源。</td></tr></table>"+
+  "<p>另外借鉴了这些项目社区里常见的做法：<b>建自己的刷题仓库</b>，每天把 AC 代码按「日期/题号.java」提交，到冲刺期自然形成个人模板库；<b>每个专题配一页总结</b>；<b>按专题而不是按题号刷题</b>。</p>"+
+  '<p class="note">说明：学习数据默认只保存在当前浏览器的 localStorage 中；只有在「三端同步」里开启 GitHub 同步后，才会写入你自己 GitHub 账号下的非公开 Gist。外部链接需联网访问。</p></div>';
+}
+
+/* ===================== 三端同步页 ===================== */
+function renderSync(){
+  const on=!!SC.token;
+  $("#t-sync").innerHTML='<div class="card">'+
+  '<h3>当前状态</h3><p><span id="syncDot2"></span><b id="syncMsg" role="status">'+esc(syncMsg)+'</b></p>'+
+  '<p class="note">本设备：'+esc(deviceName())+' · 宽度 '+window.innerWidth+'px · 已存 '+(JSON.stringify(S).length/1024).toFixed(1)+' KB 数据'+' · 同步 ID：<code id="syncId">'+esc(SC.gist||"未连接")+"</code>"+'</p>'+
+  "<h3>方式一：GitHub 自动同步（推荐，三端自动合并）</h3>"+
+  "<p>数据存到你自己 GitHub 账号下的一个<b>非公开 Gist</b>里，不经过任何第三方服务器。打开页面、切回页面、每次勾选/写笔记约 4 秒后、页面可见时每 3 分钟及恢复联网时都会自动同步。多台设备同时改动时，<b>按每一项的修改时间合并</b>（勾选、笔记、记录、错题逐项取最新），每台设备只写自己的文件。另一端点击「立即同步」即可拉取最新进度。</p>"+
+  '<div style="display:grid;gap:8px;max-width:560px">'+
+  '<label>GitHub 令牌（只需 gist 权限）<input id="syTok" type="password" autocomplete="off" style="width:100%" placeholder="ghp_… 或 github_pat_…" value="'+esc(SC.token||"")+'"></label>'+
+  '<label>同步 ID（可留空：会自动查找或新建）<input id="syGist" style="width:100%" placeholder="自动" value="'+esc(SC.gist||"")+'"></label>'+
+  '<label class="row"><input type="checkbox" id="syAuto"'+(SC.auto?" checked":"")+'> 自动同步</label>'+
+  '<div class="row"><button class="btn pr" id="syOn">保存并立即同步</button>'+(on?'<button class="btn" id="syNow">立即同步</button><button class="btn" id="syOff" style="color:var(--er)">在本设备断开</button>':"")+"</div></div>"+
+  "<p><b>设置步骤（每台设备做一次，约 3 分钟）：</b>① 电脑上登录 GitHub，打开 <a href='https://github.com/settings/tokens/new?scopes=gist&description=lanqiao18-sync' target='_blank' rel='noopener'>新建令牌（已预选 gist 权限）</a>，有效期选到比赛之后（如 2027-05），只勾 <code>gist</code>，生成后复制。② 在电脑上粘贴到上面的输入框，点「保存并立即同步」，会自动建好非公开 Gist。③ 手机、平板打开同一个网页，填<b>同一个令牌</b>后点同步，会自动找到这份数据并合并（全新设备会采用云端的开始日期和设置）。令牌可以用方式二的同步码带过去，省得手抄。</p>"+
+  "<p class='note'>安全提示：令牌只保存在本设备浏览器里，不会写进同步数据；仅选 gist 权限的令牌可管理该账号的 Gist。非公开（secret）不等于加密：持有 Gist 链接的人也能读取，请勿分享。设备丢失时到 GitHub 的令牌页面撤销即可。国内网络访问 GitHub 偶尔不稳定，失败时会提示，联网恢复后会自动重试，也可以改用方式二。</p>"+
+  "<h3>方式二：同步码（不需要任何账号）</h3>"+
+  "<p>在 A 设备点「复制同步码」，通过微信/QQ「文件传输助手」或邮件发给自己，在 B 设备粘贴后点「合并」。合并规则和方式一相同，逐项取最新，所以两边都有新进度也不会丢。</p>"+
+  '<div class="row"><button class="btn" id="cpCode">复制同步码</button><button class="btn" id="cpCodeTok">复制同步码 + 令牌（用于新设备快速配置）</button></div>'+
+  '<textarea id="codeIn" style="margin-top:8px;min-height:90px" placeholder="把另一台设备的同步码粘贴到这里"></textarea>'+
+  '<div class="row" style="margin-top:6px"><button class="btn pr" id="mgCode">合并到本设备</button></div>'+
+  "<h3>方式三：导出 / 导入文件</h3>"+
+  '<div class="row"><button class="btn" id="exp2">导出进度 JSON</button><label class="btn">导入并合并 JSON<input type="file" id="imp2" accept=".json,application/json" style="display:none"></label></div>'+
+  "<h3>手机和平板怎么打开这个网页</h3>"+
+  "<p><b>最省事：放到 GitHub Pages，三端用同一个网址。</b>在 GitHub 新建一个仓库（比如 <code>lanqiao-plan</code>），把本文件改名为 <code>index.html</code> 上传，进入仓库 Settings → Pages，Source 选 main 分支并保存，1–2 分钟后得到 <code>https://你的用户名.github.io/lanqiao-plan/</code>。电脑、手机、平板都打开这个网址，再按方式一配置同步。可以把仓库设为私有（取决于账号类型是否支持私有仓库的 Pages），也可以直接公开，因为网页里没有你的个人数据。</p>"+
+  "<p><b>加到主屏幕，像 App 一样用：</b>iPhone/iPad 用 Safari 打开网址 → 分享 → 「添加到主屏幕」；安卓用 Chrome 或 Edge → 菜单 → 「添加到主屏幕 / 安装应用」。</p>"+
+  "<p><b>不想部署时：</b>安卓可以把 html 文件发到手机，用 Chrome / Edge 打开。iPhone/iPad 在「文件」App 里预览 html 时，脚本和本地存储可能不工作，建议走 GitHub Pages。另外要注意：直接打开本地文件时，每个浏览器、每个文件位置的本地数据互相独立，换个位置打开就像新设备，所以更要开同步。</p>"+
+  "<p class='note'>Safari 对长期不访问的网站可能清理本地数据，加到主屏幕或开启同步可以避免丢失。</p></div>";
+  const d2=$("#syncDot2"),d1=$("#syncDot");if(d2&&d1)d2.className=d1.className;
+}
+function applyRemote(obj,label){validate(obj);if(!obj.setT&&obj.start)obj.setT=1;S=merge(S,obj);observe(S);save();buildPlan();cur=clamp(idxOf(todayStr()));fillSet();renderHead();alert(label+"：已按逐项最新合并到本设备");if(SC.token&&SC.auto)doSync(false)}
+function copyText(t,ok){const done=()=>alert(ok);
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(done,()=>fallbackCopy(t,ok));else fallbackCopy(t,ok)}
+function fallbackCopy(t,ok){const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);
+  let r=false;try{r=document.execCommand("copy")}catch(e){}a.remove();if(r)alert(ok);else{const box=$("#codeIn");if(box){box.value=t;box.select()}alert("浏览器不允许自动复制，已放进下方输入框，请长按全选后手动复制")}}
+function exportFile(){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:"application/json"}));a.download="lanqiao18-progress-"+todayStr()+".json";document.body.appendChild(a);a.click();a.remove()}
+function importFile(f){if(!f)return;const r=new FileReader();r.onload=()=>{try{applyRemote(JSON.parse(r.result),"导入成功");showTab(document.querySelector("nav button.on").dataset.t)}catch(err){alert("文件格式不正确")}};r.readAsText(f)}
+
+/* ===================== 事件 ===================== */
+const isNarrow=()=>window.innerWidth<=860;
+function go(i){cur=clamp(i);showTab("plan");if(isNarrow()){$("#side").classList.add("fold");$("#sideTg").setAttribute("aria-expanded","false");$("#sideTg").textContent="📅 展开日历";const y=$("#day").getBoundingClientRect().top+window.scrollY-50;window.scrollTo({top:Math.max(0,y)})}else window.scrollTo({top:0})}
+function goUnit(u){if(UD[u]!=null)go(UD[u]);else alert("D"+(u+1)+" 在上次重新排期前已经完成，不在当前日程里。")}
+function showTab(t){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  document.querySelectorAll(".tab").forEach(s=>s.classList.toggle("on",s.id==="t-"+t));
+  if(t==="wrong")renderWrong();if(t==="prog")renderProg();if(t==="guide")renderGuide();if(t==="plan")renderPlan();if(t==="sync")renderSync()}
+function updBar(){const p=dayPct(cur);$("#dayBar").style.width=p+"%";$("#dayPctT").textContent="今日完成度 "+p+"%";renderHead();renderSide()}
+function replan(contest){
+  if(!confirm("从今天起，把所有还没 100% 完成的内容单元重新均匀排到省赛日之前；已完成的单元不再出现。勾选、笔记、错题和记录都会保留，并同步到其他设备。确定吗？"))return;
+  const ex=[];for(let u=0;u<CU;u++)if(pct(u)>=100)ex.push(u);
+  if(contest)S.contest=contest;S.excl=ex;S.start=todayStr();touchSet();save();buildPlan();cur=clamp(idxOf(todayStr()));fillSet();showTab("plan");
+  alert("已重新排期：剩余 "+LN+" 个单元排进 "+AV+" 天"+(LN>AV?"（含 "+(LN-AV)+" 个双单元日）":"")+"。");
+}
+$("#nav").addEventListener("click",e=>{const b=e.target.closest("button");if(b)showTab(b.dataset.t)});
+$("#prev").onclick=()=>go(cur-1);$("#next").onclick=()=>go(cur+1);$("#today").onclick=()=>go(idxOf(todayStr()));
+$("#pick").onchange=e=>{if(e.target.value)go(idxOf(e.target.value))};
+$("#sideTg").onclick=()=>{const f=$("#side").classList.toggle("fold");$("#sideTg").setAttribute("aria-expanded",String(!f));$("#sideTg").textContent=f?"📅 展开日历":"📅 收起日历";renderSide()};
+$("#side").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
+$("#day").addEventListener("change",e=>{const t=e.target;
+  if(t.dataset.id!=null&&t.dataset.u!=null){const u=+t.dataset.u;(S.checks[u]=S.checks[u]||{})[t.dataset.id]=t.checked;touch("c:"+u+":"+t.dataset.id);save();t.closest(".ck").classList.toggle("done",t.checked);updBar()}
+  if(t.dataset.b){const k=dateOf(cur);(S.bchk[k]=S.bchk[k]||{})[t.dataset.b]=t.checked;touch("b:"+k+":"+t.dataset.b);save();t.closest(".ck").classList.toggle("done",t.checked);updBar()}
+  if(t.id==="lgMin"||t.id==="lgMood"){const k=dateOf(cur);S.logs[k]={min:$("#lgMin").value,mood:$("#lgMood").value};touch("l:"+k);save()}});
+$("#day").addEventListener("input",e=>{const n=e.target.dataset.note;if(n!=null){S.notes[n]=e.target.value;touch("n:"+n);save()}});
+$("#day").addEventListener("click",e=>{const t=e.target;
+  if(t.dataset.tw!=null){showTab("wrong");$("#wD").value=+t.dataset.tw+1;$("#wT").focus()}
+  if(t.dataset.gou!=null){e.preventDefault();goUnit(+t.dataset.gou)}
+  if(t.id==="replan2")replan()});
+$("#t-wrong").addEventListener("click",e=>{const t=e.target,td=todayStr(),now=tick(),find=id=>S.wrong.find(w=>w.id===id);
+  if(t.id==="wAdd"){const title=$("#wT").value.trim();if(!title){alert("请填写题目名称");return}
+    S.wrong.push({id:now.toString(36)+Math.random().toString(36).slice(2,6),t:title,u:$("#wU").value.trim(),day:Math.max(1,Math.min(N,+$("#wD").value||1)),cause:$("#wC").value,idea:$("#wI").value,date:td,st:0,next:fd(pd(td)+864e5),ok:false,ut:now});save();wf="ing";renderWrong();return}
+  if(t.dataset.wf){wf=t.dataset.wf;renderWrong()}
+  if(t.dataset.wr){const w=find(t.dataset.wr);w.st++;if(w.st>=IV.length)w.ok=true;else w.next=fd(pd(td)+IV[w.st]*864e5);w.ut=now;save();renderWrong()}
+  if(t.dataset.wx){const w=find(t.dataset.wx);w.next=fd(pd(td)+864e5);w.ut=now;save();renderWrong()}
+  if(t.dataset.wd&&confirm("确定删除这道错题？")){S.del[t.dataset.wd]=now;S.wrong=S.wrong.filter(w=>w.id!==t.dataset.wd);save();renderWrong()}
+  if(t.dataset.wgo)goUnit(+t.dataset.wgo-1)});
+$("#t-prog").addEventListener("click",e=>{const t=e.target;
+  if(t.dataset.go2)go(+t.dataset.go2);
+  if(t.id==="replan3")replan();
+  if(t.id==="exp")exportFile();
+  if(t.id==="rst"&&confirm("确定清空所有勾选、笔记、错题和记录？已开启同步时，其他设备上的记录也会一起清空。这会清空各端显示的记录（Gist 历史版本不受影响），建议先导出。")){
+    const k={start:todayStr(),contest:S.contest,wd:S.wd,we:S.we,rst:tick(),setT:tick()};S=Object.assign(defaults(),k);save();buildPlan();cur=clamp(idxOf(todayStr()));fillSet();renderHead();renderProg()}});
+$("#t-prog").addEventListener("change",e=>{if(e.target.id==="imp")importFile(e.target.files[0])});
+$("#t-sync").addEventListener("click",e=>{const t=e.target;
+  if(t.id==="syOn"){const tok=$("#syTok").value.trim();if(!tok){alert("请填写令牌");return}
+    let id=$("#syGist").value.trim();if(tok!==SC.token&&id===SC.gist)id="";if(id&&!validID(id)){alert("请填写 Gist ID，而不是网址");return}
+    SC={token:tok,gist:id||null,auto:$("#syAuto").checked};saveSC();renderSync();doSync(true)}
+  if(t.id==="syNow")doSync(true);
+  if(t.id==="syOff"&&confirm("在本设备断开同步？云端数据和其他设备不受影响。")){SC={auto:true};saveSC();setSync("","未配置");renderSync()}
+  if(t.id==="cpCode")copyText(makeCode(),"同步码已复制，发到另一台设备后粘贴合并即可");
+  if(t.id==="cpCodeTok"){if(!SC.token){alert("本设备还没配置令牌");return}if(!confirm("这段同步码包含可读取和修改 Gist 的令牌。只通过可信方式传给自己的设备，继续复制？"))return;copyText("LQ18T:"+b64e(JSON.stringify({token:SC.token,gist:SC.gist}))+"\n"+makeCode(),"已复制（含令牌，请只发给自己）")}
+  if(t.id==="mgCode"){const raw=$("#codeIn").value.trim();if(!raw){alert("请先粘贴同步码");return}
+    try{let data=raw,c=null;const m=raw.match(/^LQ18T:(\S+)\s+/);
+      if(m){c=JSON.parse(b64d(m[1]));if(typeof c.token!=="string"||!c.token||(c.gist&&!validID(c.gist)))throw Error("令牌配置不完整");data=raw.slice(m[0].length)}
+      const obj=validate(readCode(data));
+      if(c){if(!confirm("使用同步码内的令牌连接对应的 GitHub Gist，并合并本机数据？"))return;SC={token:c.token,gist:c.gist||null,auto:true};saveSC()}
+      applyRemote(obj,"同步码合并成功");renderSync()}catch(err){alert("同步码不完整或格式不对："+err.message)}}
+  if(t.id==="exp2")exportFile()});
+$("#t-sync").addEventListener("change",e=>{if(e.target.id==="imp2")importFile(e.target.files[0]);if(e.target.id==="syAuto"){SC.auto=e.target.checked;saveSC()}});
+function fillSet(){$("#sStart").value=S.start;$("#sContest").value=S.contest;$("#sWd").value=S.wd;$("#sWe").value=S.we}
+$("#sSave").onclick=()=>{if($("#sStart").value)S.start=$("#sStart").value;if($("#sContest").value)S.contest=$("#sContest").value;S.wd=+$("#sWd").value||2.5;S.we=+$("#sWe").value||4;touchSet();save();buildPlan();cur=clamp(idxOf(todayStr()));showTab(document.querySelector("nav button.on").dataset.t);alert("已保存并重新生成排期")};
+$("#sBack").onclick=()=>{replan($("#sContest").value)};
+/* 自动同步触发：打开页面、切回页面、恢复联网、每 3 分钟（页面可见时） */
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&SC.token&&SC.auto)doSync(false)});
+window.addEventListener("online",()=>{if(SC.token&&SC.auto)doSync(false)});
+setInterval(()=>{if(document.visibilityState==="visible"&&SC.token&&SC.auto)doSync(false)},180000);
+let rzT;window.addEventListener("resize",()=>{clearTimeout(rzT);rzT=setTimeout(()=>{if(document.querySelector("nav button.on").dataset.t==="plan")renderSide()},200)});
+save(true);buildPlan();cur=clamp(idxOf(todayStr()));fillSet();renderPlan();setSync("",syncMsg);
+if(SC.token&&SC.auto)doSync(false);
+</script>
+</body>
+</html>
