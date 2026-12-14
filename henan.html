@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#7f1d1d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="河南省考备考">
+<meta name="format-detection" content="telephone=no">
+<title>河南省考 + 非定向选调 · 行测申论 140+ 每日备考计划</title>
+<style>
+:root{--bg:#f6f5f3;--card:#fff;--tx:#1f2937;--mu:#6b7280;--bd:#e5e7eb;--pr:#b91c1c;--ok:#16a34a;--wa:#d97706;--er:#dc2626;--p1:#0ea5e9;--p2:#8b5cf6;--p3:#f59e0b;--p4:#ef4444}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:15px/1.7 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--tx);overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom)}
+a{color:#1d4ed8;text-decoration:none}a:hover{text-decoration:underline}
+button,a,label,.chip{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+header{background:#7f1d1d;color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+header h1{font-size:17px;margin:0;font-weight:600}header .meta{font-size:13px;color:#fecaca}header .meta b{color:#fde68a}
+nav{display:flex;gap:4px;background:#fff;border-bottom:1px solid var(--bd);padding:0 12px;position:sticky;top:0;z-index:5;overflow-x:auto}
+nav button{border:0;background:none;padding:11px 14px;font-size:14px;cursor:pointer;color:var(--mu);border-bottom:2px solid transparent;white-space:nowrap}
+nav button.on{color:var(--pr);border-color:var(--pr);font-weight:600}
+main{max-width:1280px;margin:0 auto;padding:14px}.tab{display:none}.tab.on{display:block}
+.layout{display:grid;grid-template-columns:300px 1fr;gap:14px;align-items:start}
+aside{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px;max-height:calc(100vh - 70px);overflow:auto;position:sticky;top:56px}
+.wk{margin-bottom:8px}.wkt{font-size:12.5px;color:var(--mu);margin:4px 0}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.p1{background:var(--p1)}.p2{background:var(--p2)}.p3{background:var(--p3)}.p4{background:var(--p4)}
+.chips{display:grid;grid-template-columns:repeat(7,1fr);gap:3px}
+.chip{font-size:11px;padding:4px 0;border:1px solid var(--bd);background:#fafafa;border-radius:5px;cursor:pointer;color:#374151}
+.chip.part{background:#fef3c7}.chip.full{background:#bbf7d0}.chip.test{font-weight:700}.chip.dbl{border:1.5px dashed var(--p2)}.chip.buf{background:#e0f2fe}
+.chip.ex{background:#fecaca;font-weight:700}.chip.today{outline:2px solid var(--wa)}.chip.cur{border-color:var(--pr);box-shadow:0 0 0 2px #fecaca inset}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.toolbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.btn{border:1px solid var(--bd);background:#fff;border-radius:7px;padding:6px 11px;cursor:pointer;font-size:13.5px}
+.btn:hover{border-color:var(--pr)}.btn.pr{background:var(--pr);color:#fff;border-color:var(--pr)}.btn.sm{padding:3px 8px;font-size:12.5px}
+input,select,textarea{font:inherit;border:1px solid var(--bd);border-radius:7px;padding:6px 8px;background:#fff}
+textarea{width:100%;min-height:70px;resize:vertical}
+.badge{display:inline-block;color:#fff;border-radius:5px;padding:1px 8px;font-size:12px;margin-right:6px}
+.dh h2{margin:6px 0;font-size:21px}.sub{color:var(--mu);font-size:13px}
+.bar{height:8px;background:#eef0f3;border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--ok)}
+.step{border-left:4px solid var(--pr);padding-left:12px}.s2{border-color:var(--p2)}.s3{border-color:var(--p3)}
+.step h3{margin:0 0 8px;font-size:16.5px}.step h3 small{color:var(--mu);font-weight:400;font-size:12.5px;margin-left:6px}
+.kp{background:#fafaf9;border:1px dashed #d6d3d1;border-radius:8px;padding:9px 12px;margin-bottom:9px}
+ul.res{margin:0 0 8px;padding-left:4px;list-style:none}ul.res li{margin:5px 0}
+.tg{display:inline-block;font-size:11.5px;border-radius:4px;padding:0 6px;margin-right:6px;background:#e0e7ff;color:#3730a3}
+.tg.v{background:#fee2e2;color:#991b1b}.tg.xc{background:#dcfce7;color:#166534}.tg.sl{background:#ffedd5;color:#9a3412}.tg.tx{background:#f3f4f6;color:#374151}
+.tg.gh{background:#111827;color:#fff}.tg.xd{background:#fce7f3;color:#9d174d}
+.ck{display:flex;gap:8px;align-items:flex-start;padding:5px 6px;border-radius:6px}.ck:hover{background:#fafaf9}
+.ck input{margin-top:5px;width:16px;height:16px;flex:none}.ck.done span.t{color:var(--mu);text-decoration:line-through}
+.lab{font-size:12.5px;font-weight:700;margin:8px 0 2px}.lab.must{color:var(--er)}.lab.opt{color:var(--mu)}
+.adj{background:#fffbeb;border:1px solid #fde68a}.adj li{margin:3px 0}.low{background:#f0f9ff;border:1px solid #bae6fd}
+table{border-collapse:collapse;width:100%;font-size:14px;word-break:break-word}th,td{border:1px solid var(--bd);padding:6px 8px;text-align:left;vertical-align:top}th{background:#f9fafb}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat div{background:#fafaf9;border:1px solid var(--bd);border-radius:8px;padding:10px}.stat b{font-size:22px;display:block}
+.wi{border:1px solid var(--bd);border-radius:8px;padding:9px 11px;margin-bottom:8px}.wi.due{border-color:var(--wa);background:#fffbeb}.wi.ok{opacity:.65}
+.guide h3{margin:18px 0 6px;font-size:17px;border-left:4px solid var(--pr);padding-left:8px}.guide p{margin:6px 0}
+.note{font-size:12.5px;color:var(--mu)}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.hm{display:grid;grid-template-columns:70px repeat(7,1fr);gap:3px;font-size:11.5px}.hm span{padding:3px;border-radius:4px;text-align:center;background:#f3f4f6}
+code{word-break:break-all;background:#f3f4f6;padding:0 4px;border-radius:4px}
+#syncDot,#syncDot2{display:inline-block;width:8px;height:8px;border-radius:50%;background:#6b7280;margin-right:4px}
+.sy-ok{background:#22c55e!important}.sy-run{background:#f59e0b!important}.sy-err{background:#ef4444!important}
+.sidetg{display:none}
+.sc{display:inline-block;min-width:44px;text-align:center;border-radius:4px;padding:0 4px;font-weight:600}
+@media(min-width:861px) and (max-width:1100px){.layout{grid-template-columns:250px 1fr}}
+@media(max-width:860px){.layout{grid-template-columns:1fr}aside{position:relative;top:0;max-height:300px}aside.fold{max-height:118px}.sidetg{display:inline-block}.grid2{grid-template-columns:1fr}.dh h2{font-size:18px}}
+@media(max-width:600px){
+ header{padding:10px 12px}header h1{font-size:15px}header .meta{font-size:12px;line-height:1.6}header details{width:100%}header details input[type=date]{width:100%}
+ main{padding:8px}.card{padding:12px;border-radius:9px}.step{padding-left:10px}.step h3 small{display:block;margin:2px 0 0}
+ nav{padding:0 4px}nav button{padding:10px 9px;font-size:13.5px}
+ .toolbar #pick{order:-1;flex:1 1 100%}.toolbar .btn{flex:1 1 0;padding:9px 6px}#rangeNote{flex-basis:100%}
+ .chip{padding:7px 0}.ck{padding:8px 4px}.ck input{width:20px;height:20px;margin-top:3px}.btn.sm{padding:6px 10px;font-size:13px}
+ input,select,textarea{font-size:16px}.stat{grid-template-columns:1fr 1fr}.stat b{font-size:19px}
+ .hm{grid-template-columns:44px repeat(7,1fr);font-size:10px}.hm span{padding:3px 1px}table{font-size:13px}th,td{padding:5px 6px}.dh h2{font-size:17px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>河南省考 + 非定向选调 · 行测申论 140+ · 每日备考计划</h1>
+  <div class="meta" id="hmeta"></div></div>
+  <details style="font-size:13px"><summary style="cursor:pointer">⚙ 设置（考试日期/时长）</summary>
+    <div style="background:#991b1b;padding:10px;border-radius:8px;margin-top:6px;display:grid;gap:6px">
+      <label>计划开始日期（默认=首次打开当天）<input type="date" id="sStart"></label>
+      <label>省考笔试日期（假设，可改）<input type="date" id="sExB"></label>
+      <label>非定向选调笔试日期（假设；与省考同场就填同一天；不考就清空）<input type="date" id="sExA"></label>
+      <label>工作日每天(小时) <input type="number" step="0.5" min="0.5" max="10" id="sWd" style="width:70px"></label>
+      <label>周末每天(小时) <input type="number" step="0.5" min="0.5" max="12" id="sWe" style="width:70px"></label>
+      <div class="row"><button class="btn sm" id="sSave">保存</button><button class="btn sm" id="sBack">从今天重新排期（只排未完成）</button></div>
+    </div>
+  </details>
+</header>
+<nav id="nav">
+  <button data-t="plan" class="on">📅 每日计划</button>
+  <button data-t="wrong">📕 错题本</button>
+  <button data-t="prog">📈 进度与模考分</button>
+  <button data-t="sync"><span id="syncDot"></span>三端同步</button>
+  <button data-t="guide">📘 备考指南（假设/平台/规则）</button>
+</nav>
+<main>
+<section class="tab on" id="t-plan">
+  <div class="toolbar">
+    <button class="btn" id="prev">◀ 前一天</button>
+    <input type="date" id="pick">
+    <button class="btn" id="next">后一天 ▶</button>
+    <button class="btn pr" id="today">回到今天</button>
+    <span class="note" id="rangeNote"></span>
+    <button class="btn sm sidetg" id="sideTg">📅 展开日历</button>
+  </div>
+  <div class="layout">
+    <aside id="side" class="fold"></aside>
+    <div id="day"></div>
+  </div>
+</section>
+<section class="tab" id="t-wrong"></section>
+<section class="tab" id="t-prog"></section>
+<section class="tab guide" id="t-sync"></section>
+<section class="tab guide" id="t-guide"></section>
+</main>
+<script>
+/* ===================== 工具与本地数据 ===================== */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd=s=>{const a=s.split("-").map(Number);return Date.UTC(a[0],a[1]-1,a[2])};
+const fd=t=>new Date(t).toISOString().slice(0,10);
+const todayStr=()=>{const n=new Date();return fd(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate()))};
+const WD="日一二三四五六",KEY="hngk_plan_v1";
+function defaults(){return{start:"",exB:"2027-03-13",exA:"2027-02-27",wd:3,we:6,checks:{},notes:{},logs:{},wrong:[],mk:[],bchk:{},excl:[],mt:{},del:{},setT:0,rst:0}}
+function backfill(s){s.mt=s.mt||{};const m=s.mt,f=k=>{if(!m[k])m[k]=1};
+  Object.keys(s.checks||{}).forEach(u=>Object.keys(s.checks[u]||{}).forEach(id=>f("c:"+u+":"+id)));
+  Object.keys(s.notes||{}).forEach(u=>f("n:"+u));Object.keys(s.logs||{}).forEach(d=>f("l:"+d));
+  Object.keys(s.bchk||{}).forEach(d=>Object.keys(s.bchk[d]||{}).forEach(k=>f("b:"+d+":"+k)));
+  (s.wrong||[]).forEach(w=>{if(!w.ut)w.ut=1});(s.mk||[]).forEach(w=>{if(!w.ut)w.ut=1});return s}
+function load(){let o=null;try{o=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){o=null}
+  const s=Object.assign(defaults(),o||{});if(!s.start)s.start=todayStr();if(o&&!s.setT)s.setT=1;return backfill(s)}
+let S=load(),syncTimer=null;
+function save(quiet){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){alert("本地保存失败："+e.message)}
+  if(!quiet&&SC.token&&SC.auto){clearTimeout(syncTimer);syncTimer=setTimeout(()=>doSync(false),4000)}}
+const touch=k=>{S.mt[k]=Date.now()},touchSet=()=>{S.setT=Date.now()};
+
+/* ===================== 多设备合并：逐项按修改时间取新 ===================== */
+function gv(s,k){const p=k.split(":");if(p[0]==="c")return(s.checks[p[1]]||{})[p[2]];if(p[0]==="n")return s.notes[p[1]];if(p[0]==="l")return s.logs[p[1]];if(p[0]==="b")return(s.bchk[p[1]]||{})[p[2]]}
+function sv(s,k,v){const p=k.split(":");if(v===undefined)return;
+  if(p[0]==="c")(s.checks[p[1]]=s.checks[p[1]]||{})[p[2]]=v;else if(p[0]==="n")s.notes[p[1]]=v;else if(p[0]==="l")s.logs[p[1]]=v;else if(p[0]==="b")(s.bchk[p[1]]=s.bchk[p[1]]||{})[p[2]]=v}
+function mergeList(a,b,del,rst){const W={};a.concat(b).forEach(w=>{if(del[w.id]||(w.ut||0)<rst)return;if(!W[w.id]||(w.ut||0)>(W[w.id].ut||0))W[w.id]=w});return Object.keys(W).map(k=>W[k])}
+function merge(A,B){A=backfill(Object.assign(defaults(),A));B=backfill(Object.assign(defaults(),B));
+  const o=defaults();o.rst=Math.max(A.rst||0,B.rst||0);const st=(A.setT||0)>(B.setT||0)?A:B;
+  ["start","exA","exB","wd","we","excl"].forEach(k=>o[k]=st[k]);o.setT=st.setT||0;if(!o.start)o.start=A.start||B.start||todayStr();
+  new Set(Object.keys(A.mt).concat(Object.keys(B.mt))).forEach(k=>{const ta=A.mt[k]||0,tb=B.mt[k]||0,src=ta>tb?A:B,t=Math.max(ta,tb);if(t<o.rst)return;o.mt[k]=t;sv(o,k,gv(src,k))});
+  o.del=Object.assign({},A.del,B.del);o.wrong=mergeList(A.wrong,B.wrong,o.del,o.rst);o.mk=mergeList(A.mk,B.mk,o.del,o.rst);return o}
+
+/* ===================== GitHub Gist 云同步（令牌只存本设备） ===================== */
+const SKEY="hngk_sync_cfg",GF="henan-gk-sync.json",API="https://api.github.com";
+let SC={};try{SC=JSON.parse(localStorage.getItem(SKEY)||"{}")}catch(e){SC={}}
+if(SC.auto==null)SC.auto=true;
+const saveSC=()=>localStorage.setItem(SKEY,JSON.stringify(SC));
+let syncing=false,syncAgain=false,syncMsg=SC.token?"已配置，等待同步":"未配置";
+function setSync(st,msg){syncMsg=msg;["#syncDot","#syncDot2"].forEach(s=>{const d=$(s);if(d)d.className=st?"sy-"+st:""});const m=$("#syncMsg");if(m)m.textContent=msg}
+async function gh(path,opt){opt=opt||{};
+  const r=await fetch(API+path,{method:opt.method||"GET",headers:{"Authorization":"Bearer "+SC.token,"Accept":"application/vnd.github+json","Content-Type":"application/json"},body:opt.body?JSON.stringify(opt.body):undefined,cache:"no-store"});
+  if(r.status===401)throw new Error("令牌无效或已过期（401）");if(r.status===403)throw new Error("无权限或请求过于频繁（403），请确认令牌勾选了 gist 权限");
+  if(r.status===404)throw new Error("找不到同步数据（404）");if(!r.ok)throw new Error("GitHub 返回 "+r.status);return r.json()}
+async function findGist(){for(let p=1;p<=5;p++){const l=await gh("/gists?per_page=100&page="+p);const g=l.find(x=>x.files&&x.files[GF]);if(g)return g.id;if(l.length<100)break}return null}
+async function doSync(manual){
+  if(!SC.token){if(manual)alert("请先填写 GitHub 令牌");return}
+  if(!navigator.onLine){setSync("err","离线中，联网后自动同步");return}
+  if(syncing){syncAgain=true;return}syncing=true;setSync("run","同步中…");
+  try{if(!SC.gist)SC.gist=await findGist();let remote=null;
+    if(SC.gist){let g;try{g=await gh("/gists/"+SC.gist)}catch(e){if(/404/.test(e.message)){SC.gist=null;g=null}else throw e}
+      if(g&&g.files[GF]){const f=g.files[GF];const txt=f.truncated?await(await fetch(f.raw_url,{cache:"no-store"})).text():f.content;try{remote=JSON.parse(txt)}catch(e){remote=null}}}
+    const before=JSON.stringify(S);if(remote)S=merge(S,remote);else if(!S.setT)S.setT=1;
+    const body={files:{}};body.files[GF]={content:JSON.stringify(S)};
+    if(SC.gist)await gh("/gists/"+SC.gist,{method:"PATCH",body:body});
+    else{body.description="河南省考+选调备考计划·三端同步数据（自动生成，请勿删除）";body.public=false;const g=await gh("/gists",{method:"POST",body:body});SC.gist=g.id}
+    SC.last=new Date().toLocaleString();saveSC();save(true);setSync("ok","已同步 "+SC.last);
+    if(JSON.stringify(S)!==before)refreshAfterSync();
+  }catch(e){setSync("err","同步失败："+e.message+(/Failed to fetch|NetworkError|Load failed/i.test(e.message)?"（网络无法访问 GitHub，可改用同步码）":""))}
+  finally{syncing=false;if(syncAgain){syncAgain=false;setTimeout(()=>doSync(false),1500)}}}
+function refreshAfterSync(){buildPlan();cur=clamp(cur);fillSet();const a=document.activeElement;
+  if(a&&(a.tagName==="TEXTAREA"||a.tagName==="INPUT"))return renderHead();showTab(document.querySelector("nav button.on").dataset.t)}
+const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(escape(atob(s)));
+const makeCode=()=>"HNGK:"+b64e(JSON.stringify(S));
+function readCode(t){t=(t||"").trim();if(t.indexOf("HNGK:")===0)t=t.slice(5);return JSON.parse(t[0]==="{"?t:b64d(t))}
+const idxOf=ds=>Math.round((pd(ds)-pd(S.start))/864e5),dateOf=i=>fd(pd(S.start)+i*864e5),wdOf=i=>new Date(pd(dateOf(i))).getUTCDay();
+/* ===================== 资源 / 练习解析 ===================== */
+const BV=k=>"https://search.bilibili.com/all?keyword="+encodeURIComponent(k);
+function res(s){const i=s.indexOf(":"),c=s.slice(0,i),r=s.slice(i+1);
+  if(c==="bv")return{v:1,n:r,u1:BV(r)+"&order=click",u2:BV(r)+"&order=pubdate"};
+  const sp=r.indexOf(" ");return{n:r.slice(sp+1),u:r.slice(0,sp)}}
+function prob(s){const i=s.indexOf(":");return{c:s.slice(0,i),n:s.slice(i+1)}}
+const TAGN={xc:"行测",sl:"申论",tx:"任务",sz:"时政",xd:"选调"};
+const FB="url:https://www.fenbi.com/ 粉笔（专项练习/真题/模考）",HT="url:https://www.huatu.com/ 华图（真题解析/申论范文）",
+ RM="url:http://opinion.people.com.cn/ 人民网·观点（申论标杆文章）",QS="url:http://www.qstheory.cn/ 求是网（理论文章）",
+ XH="url:http://www.news.cn/ 新华网（时政）",BY="url:http://www.banyuetan.org/ 半月谈（基层治理/申论素材）",
+ DH="url:https://www.dahe.cn/ 大河网（河南日报系，河南时政）",HG="url:https://www.henan.gov.cn/ 河南省人民政府（政府工作报告/省情）",
+ GV="url:https://www.gov.cn/ 中国政府网（政策/政府工作报告）",FL="url:https://flk.npc.gov.cn/ 国家法律法规数据库",
+ RS="url:http://www.hnrsks.com/ 河南省人事考试中心（省考公告/成绩）",XD="url:https://xds.jyt.henan.gov.cn/ 河南省选调生网（选调公告/报名）",
+ GHX="url:https://github.com/zhangxiangliang/civil-service-exam GitHub·civil-service-exam（公考攻略，约 1000 star）";
+
+/* ===================== 阶段与周 ===================== */
+const PH=[
+ {n:"阶段一·基础夯实",c:"p1",col:"var(--p1)",r:"单元 D1–D28",g:"摸底，掌握行测五大模块和申论五类题型的基本方法，建立错题本和素材本。"},
+ {n:"阶段二·专项突破",c:"p2",col:"var(--p2)",r:"单元 D29–D56",g:"言语、判断、资料提速提正确率；申论小题和大作文成型；常识和时政系统梳理。"},
+ {n:"阶段三·真题与选调",c:"p3",col:"var(--p3)",r:"单元 D57–D78",g:"河南省考真题套卷限时训练；穿插非定向选调专项（案例分析、材料写作），D78 为选调笔试日。"},
+ {n:"阶段四·省考冲刺",c:"p4",col:"var(--p4)",r:"单元 D79–D92",g:"全真模考、错题二刷、时间策略定稿、考前调整，D92 为省考笔试日。"}];
+const phOf=u=>u<28?0:u<56?1:u<78?2:3;
+const PR=[[0,28],[28,56],[56,78],[78,92]];
+const MK="达标看「进度与模考分」页的记录：行测、申论分数都要录入。";
+const WK=[null,
+ {n:"摸底与言语基础",f:"装好粉笔或华图 App，建「错题本（本页）」和纸质「申论素材本」；每天固定时间段学习。",t:["xc:言语理解 40 题限时 35 分钟","sl:申论归纳概括 1 题（限时 25 分钟）"],p:"达标：言语正确率 ≥70%；归纳题要点覆盖 ≥50%。"},
+ {n:"判断推理",f:"逻辑判断画图：每道翻译推理都写出「如果…那么…」箭头式。",t:["xc:判断推理 35 题限时 35 分钟","sl:申论归纳概括 1 题"],p:"达标：判断正确率 ≥70%。"},
+ {n:"资料分析与数量关系",f:"每天 10 分钟速算练习（两位数乘除、百分数化分数），坚持到考前。",t:["xc:资料分析 20 题限时 25 分钟","xc:数量关系 10 题限时 15 分钟"],p:"达标：资料正确率 ≥75%，数量会做的题 ≥5 道。"},
+ {n:"常识与申论基础题型（阶段测试1）",f:"每天看 15 分钟新华网/人民网时政，记 3 条到素材本。",t:["xc:行测全真一套 120 分钟","sl:申论对策题 + 公文题各 1 道"],p:"阶段测试1 达标：行测 ≥60 分（按粉笔估分）。未达标：下周前两天回炉最弱的两个模块。"},
+ {n:"言语与资料强化",f:"言语错题按「选项陷阱类型」分类：偷换概念、扩大范围、无中生有。",t:["xc:言语 30 题 + 资料 20 题限时 50 分钟"],p:"达标：言语 ≥78%，资料 ≥80%。"},
+ {n:"判断与数量强化",f:"给自己定数量关系「止损线」：每题 90 秒没思路就跳。",t:["xc:判断 35 题 + 数量 10 题限时 50 分钟"],p:"达标：判断 ≥78%。"},
+ {n:"申论强化",f:"每天手写 300 字（练字速和格子纸书写），用正式答题纸格式。",t:["sl:申论小题 2 道 + 大作文 1 篇（限时 100 分钟）"],p:"达标：大作文 60 分钟内写完 1000 字，结构完整。"},
+ {n:"模块整合（阶段测试2）",f:"固定行测做题顺序，写在卡片上，之后每次模考都按它执行。",t:["xc:行测全真一套 120 分钟","sl:申论全真一套 150 分钟（可隔天做）"],p:"阶段测试2 达标：行测 ≥68、申论 ≥60（自评或对照参考答案）。"+MK},
+ {n:"真题①",f:"申论对照参考答案逐条找漏点，漏点写进素材本。",t:["xc:行测真题全套（限时）","sl:申论真题全套（限时）"],p:"达标：两科合计 ≥130。"+MK},
+ {n:"真题② + 选调专项",f:"案例分析按「问题—原因—对策—启示」四段写。",t:["xd:非定向选调全真模拟（1 张卷，满分 100，限时按公告/约 150 分钟）"],p:"达标：选调模拟 ≥65 分。"},
+ {n:"真题③ + 选调考前",f:"考前一周，每天只练不学新方法。",t:["xc:行测真题全套","sl:申论真题全套"],p:"达标：两科合计 ≥135。"+MK},
+ {n:"省考冲刺",f:"每天早上 20 分钟过一遍常识时政卡片。",t:["xc:行测全真模考","sl:申论全真模考"],p:"达标：两科合计 ≥140，连续两次即视为稳定。"+MK},
+ {n:"考前调整",f:"作息调到考试时间：上午 9 点做行测，下午 2 点做申论。",t:[],p:""}];
+/* ===================== 每日内容单元 ===================== */
+const D=[];let CW=1;
+function d(t,k,r,m,o,s,x){D.push({t:t,k:k,r:r,m:m,o:o,s:s,test:!!x,w:CW})}
+function wt(w){const W=WK[w];CW=w;
+ d("第"+w+"周检测："+W.n,"检测日=考场演练：关掉解析，按考试时间限时完成下列检测，结束后对照达标标准判断，并把错题录入错题本。本日也是本周缓冲日：先补完本周没做完的必做，再检测。",
+  [FB,"bv:"+W.n.replace(/（.*）/,"")+" 公考 复盘"],
+  W.t.concat(["tx:在「进度与模考分」页录入本次分数/正确率","tx:错题全部录入错题本"]),
+  ["tx:补完本周未完成的必做","tx:本周最弱的知识点再看一遍讲解"],
+  W.p+" 举一反三：写本周复盘，包括 3 个收获、2 个错因、1 个下周改进动作。",1);CW=w+1}
+/* 第1周 摸底与言语基础 */
+d("摸底测试与考试认知",
+"河南省考笔试考行测和申论：行测是客观题，往年 120 分钟、满分 100；申论是主观题，往年 150 分钟、满分 100。河南使用多省联考试卷。非定向（普通类）选调往年只考 1 张卷，内容包括行政能力测试、案例分析和材料写作，满分 100。今天做一套行测真题摸底，不追求分数，只记录各模块的正确率和用时。",
+[RS,XD,"bv:河南省考 行测 申论 备考规划 零基础",FB],
+["xc:行测真题一套摸底（记录言语/判断/资料/数量/常识各模块正确率）","tx:在「进度与模考分」页录入摸底分","tx:定好每天固定的学习时段"],
+["sl:通读一套申论真题，只读不写，了解题型"],
+"把目标拆开写：140 分可以是行测约 75 + 申论约 65（示例），找出最弱的 2 个模块，作为前 4 周的重点。");
+d("言语·逻辑填空（实词辨析）",
+"实词辨析分三步：先看语境（转折、并列、解释、递进关系），再比较选项的语素差异，最后看搭配对象、感情色彩和轻重程度。注意不要只凭语感选。",
+["bv:逻辑填空 实词辨析 技巧 公考",FB],
+["xc:逻辑填空 30 题（限时 25 分钟）","tx:整理 10 组易混实词（如：发掘/发现、制定/制订）"],
+["xc:再做逻辑填空 15 题"],
+"变式：把同一组词放进褒贬相反的两个语境，判断各选哪个。总结「语境→语素→搭配」三步。");
+d("言语·逻辑填空（成语辨析）",
+"成语题看三点：含义是否准确、适用对象是否对（形容人还是事物）、感情色彩是否匹配。高频陷阱是望文生义，例如「差强人意」是大体还能让人满意，「不刊之论」是不能修改的言论。",
+["bv:逻辑填空 高频成语 积累 公考",FB],
+["xc:成语类逻辑填空 30 题（限时 25 分钟）","tx:积累 30 个高频易错成语（写出含义和适用对象）"],
+["xc:成语专项再练 15 题"],
+"把今天错的成语造一个正确的句子。");
+d("言语·片段阅读（中心理解）",
+"找主旨句的优先顺序：转折词之后、因果中的结论、对策句（应该、需要、必须）、总结句。排除只讲细节、过度引申、无中生有的选项。",
+["bv:片段阅读 主旨概括 技巧 公考",FB],
+["xc:中心理解 25 题（限时 25 分钟）","tx:每题在原文中划出你认为的重点句"],
+["xc:标题填入题 10 题"],
+"对比你划的重点句和解析给出的重点句，统计不一致的次数，找出自己的判断偏差。");
+d("言语·语句表达与细节判断",
+"语句排序：首句一般是背景句或观点句，不用代词、关联词开头；用指代词和关联词捆绑句子；再看尾句。接语选择看文段最后一句的话题。细节判断要逐项和原文比对，警惕偷换概念、扩大范围、时态错误。",
+["bv:语句排序 技巧 首句 捆绑 公考",FB],
+["xc:语句排序 10 题 + 接语选择 5 题","xc:细节判断 10 题"],
+["xc:言语综合 20 题"],
+"把细节判断错题按「偷换/扩大/时态/无中生有」分类计数。");
+d("申论入门·归纳概括",
+"申论有五类题：归纳概括、综合分析、提出对策、贯彻执行（公文）、文章写作。归纳概括四步：审题（作答对象、范围、字数）→ 在材料中找要点（尽量用原文词句）→ 归类合并 → 分条作答（每条「总括词 + 具体内容」）。",
+["bv:申论 归纳概括 答题方法",HT,BY],
+["sl:归纳概括真题 2 道（每道限时 20 分钟，手写）","tx:对照参考答案，用红笔标出遗漏要点"],
+["sl:再做 1 道归纳概括"],
+"统计遗漏要点出现在材料哪个位置（段首/段中/举例中），下次重点看这些位置。");
+wt(1);
+/* 第2周 判断推理 */
+d("判断·图形推理（位置与样式规律）",
+"图形推理先看整体特征再选规律：元素组成相同看位置（平移、旋转、翻转），组成相似看样式（叠加、遍历、黑白运算），组成杂乱看属性（对称、曲直、封闭开放）或数量（点、线、面、角、笔画）。",
+["bv:图形推理 规律 位置 样式 公考",FB],
+["xc:图形推理 20 题（限时 20 分钟）","tx:按「位置/样式/属性/数量」给错题分类"],
+["xc:图形推理再练 10 题"],
+"整理一页「看到什么特征 → 先试什么规律」的速查表。");
+d("判断·图形推理（数量规律与空间重构）",
+"数量规律：面数看封闭区域，线数看直线曲线，笔画数用奇点数判断（奇点数为 0 或 2 时一笔画）。六面体展开图：相对面不相邻（「一」字隔一个、「Z」字两端），相邻面用公共边、公共点判断。",
+["bv:图形推理 一笔画 六面体 空间重构",FB],
+["xc:数量类图形推理 15 题","xc:空间重构 10 题"],
+["xc:立体截面/三视图 5 题"],
+"自己剪一个纸盒展开，验证相对面规则。");
+d("判断·定义判断与类比推理",
+"定义判断：拆出主体、客体、条件、目的、方式等关键要素，逐项比对选项，只看定义本身不加常识。类比推理：先找词语间的关系（并列、包容、对应、因果、组成），再用二级辨析（词性、语法结构、感情色彩）排除。",
+["bv:定义判断 类比推理 技巧 公考",FB],
+["xc:定义判断 20 题（限时 18 分钟）","xc:类比推理 15 题（限时 8 分钟）"],
+["xc:多定义题 5 题"],
+"对每道错的定义题，写出你漏看的那个关键词。");
+d("判断·逻辑判断（翻译推理）",
+"翻译规则：如果 A 那么 B 写作 A→B；只有 A 才 B 写作 B→A；A 除非 B 写作 ¬A→B。逆否命题等价：A→B 等价于 ¬B→¬A。肯定前件可以推出后件，否定后件可以推出否定前件，其余推不出。",
+["bv:翻译推理 逆否命题 公考 逻辑判断",FB],
+["xc:翻译推理 20 题（每题都写箭头式）","tx:默写「如果/只有/除非/或者」四种翻译规则"],
+["xc:真假推理 10 题"],
+"自己出 3 道「只有…才…」的题，交换前后件让自己判断真假。");
+d("判断·逻辑判断（加强削弱与分析推理）",
+"论证题先找论点和论据。削弱力度：否定论点 > 拆桥（论据和论点无关）> 否定论据 > 他因；加强：搭桥 > 补充论据 > 排除他因。分析推理用排除法、代入法，信息最多的条件优先使用。",
+["bv:加强削弱 论证 公考 逻辑判断",FB],
+["xc:加强削弱 20 题","xc:分析推理（排序/匹配）10 题"],
+["xc:原因解释 5 题"],
+"给每道论证题写出「论点 / 论据 / 正确选项的作用」三行。");
+d("申论·综合分析题",
+"综合分析常见三类：解释词句含义、评价观点或做法、分析原因或影响。答题框架：表态或解释含义 → 分析（原因、意义、问题）→ 落脚到对策或结论。观点评价题要写清楚「对在哪、不足在哪」。",
+["bv:申论 综合分析题 答题思路",HT,RM],
+["sl:综合分析真题 2 道（手写，各限时 25 分钟）","tx:对照答案标出缺失的分析层次"],
+["sl:读 1 篇人民网评论，划出「观点—分析—结论」结构"],
+"同一材料换成「谈谈你的理解」和「你怎么看」两种问法，各列一个提纲。");
+wt(2);
+/* 第3周 资料分析与数量关系 */
+d("资料·基础概念与速算",
+"必会概念：增长量 = 现期 − 基期，增长率 = 增长量 ÷ 基期，比重 = 部分 ÷ 整体，平均数 = 总量 ÷ 个数。速算方法：截位直除（保留前 2–3 位有效数字）、百分数化分数（如 12.5% ≈ 1/8）、选项差距大时大胆估算。",
+["bv:资料分析 速算 截位直除 公考",FB],
+["xc:资料分析 15 题（限时 20 分钟）","tx:背熟 1/2 到 1/20 对应的百分数"],
+["tx:两位数乘法速算 20 道"],
+"每道题写出用到的公式名称，错题标注「公式错」还是「算错」。");
+d("资料·增长与比重",
+"基期 = 现期 ÷ (1 + r)，增长量 = 现期 × r ÷ (1 + r)；当 r 较小时可以用「现期 × r」估算。比重变化：部分增速 > 整体增速时比重上升；两期比重差 = 现期比重 ×(a − b)/(1 + a)。",
+["bv:资料分析 基期 增长量 比重 公式",FB],
+["xc:增长类 10 题 + 比重类 10 题"],
+["xc:间隔增长率 / 年均增长率 5 题"],
+"总结比重题的三步：判断升降 → 估算幅度 → 选出答案。");
+d("资料·平均数、倍数与综合分析",
+"平均数增长率 = (a − b)/(1 + b)，a 是总量增长率，b 是份数增长率。综合分析题四个选项先做简单的（直接读数），最后做需要计算的，已经找到正确选项就不必核验其余选项。",
+["bv:资料分析 平均数 综合分析 技巧",FB],
+["xc:资料分析一套 20 题（限时 25 分钟）","tx:统计各题用时，超过 90 秒的题标记"],
+["xc:再练 1 篇资料（5 题）"],
+"把时间超过 90 秒的题重做一遍，看能不能用估算省时间。");
+d("数量·方程与工程问题",
+"数量关系的原则是「先挑会做的」。方程法：设未知数时选题目问什么就设什么，不定方程用奇偶性、尾数、倍数特性缩小范围。工程问题：设工作总量为各效率的公倍数，按「总量 = 效率 × 时间」计算。",
+["bv:数量关系 方程法 工程问题 公考",FB],
+["xc:方程/工程问题 12 题","tx:写出「效率×时间=总量」的 3 种变式"],
+["xc:行程问题 5 题"],
+"记录每题思考时间，超过 90 秒还没思路的题型列入「考场直接放弃」清单。");
+d("数量·排列组合、概率与经济利润",
+"分类相加、分步相乘；相邻用捆绑，不相邻用插空，有顺序用排列（A），无顺序用组合（C）。概率 = 满足条件的情况数 ÷ 总情况数。利润 = 售价 − 成本，利润率 = 利润 ÷ 成本。",
+["bv:排列组合 概率 经济利润 公考 数量",FB],
+["xc:排列组合与概率 10 题","xc:经济利润 5 题"],
+["xc:最值与容斥问题 5 题"],
+"用代入排除法重做今天的错题，比较哪种更快。");
+d("申论·提出对策",
+"对策来源：材料中的经验做法、针对问题的反向推导、政策中的提法。表述格式「主体 + 措施 + 目的」，例如「街道办应建立网格员走访制度，及时发现群众困难」。对策要具体，避免空喊口号。",
+["bv:申论 提出对策 答题技巧",HT,BY],
+["sl:提出对策真题 2 道（手写）","tx:把每条对策改写成「主体+措施+目的」格式"],
+["sl:读半月谈 1 篇基层治理文章，摘 3 条可借鉴做法"],
+"对同一问题从「政府、社会、群众」三个主体各写一条对策。");
+wt(3);
+/* 第4周 常识与申论基础题型 */
+d("常识·政治理论与时政",
+"政治常识重点：习近平新时代中国特色社会主义思想的核心要义、党的二十大和二十届历次全会精神、当年政府工作报告的主要目标。时政不用背细节数字，记住提法、关键词和年份。河南省情也要了解，如「十大战略」、黄河流域生态保护和高质量发展等提法（以最新官方表述为准）。",
+[GV,XH,HG,"bv:公考 常识 时政 政治理论 梳理"],
+["xc:政治常识 20 题","tx:整理近 3 个月时政 15 条（提法 + 关键词）"],
+["xc:河南省情相关常识 10 题"],
+"把时政按「经济/科技/民生/生态/党建」分类，每类一张卡片。");
+d("常识·法律",
+"高频考点：宪法（国家机构、公民基本权利义务）、民法典（民事行为能力、诉讼时效、婚姻家庭、继承）、行政法（行政处罚、行政复议、行政诉讼）、刑法基本原则。法律题不需要背法条原文，但要分清概念。",
+[FL,"bv:公考 法律常识 宪法 民法典 高频考点",FB],
+["xc:法律常识 25 题","tx:整理「民事行为能力年龄」「诉讼时效」两张对照表"],
+["xc:行政法 10 题"],
+"错题对应法条在国家法律法规数据库中查原文，抄下关键一句。");
+d("常识·经济、历史、科技与地理",
+"经济：宏观调控（财政政策、货币政策工具）、供需关系、通货膨胀。历史：中国古代史朝代顺序与重大事件、中国近现代史。科技：航天、生物、信息技术等近年的成就。地理：中国地理基本常识。常识覆盖面广，以刷题积累为主，不求面面俱到。",
+["bv:公考 常识 经济 历史 科技 地理 速记",FB],
+["xc:经济常识 10 题 + 人文历史 10 题","xc:科技地理常识 10 题"],
+["xc:常识综合 20 题"],
+"建立「常识卡片」：每天睡前看 10 分钟，一直坚持到考前。");
+d("申论·贯彻执行（公文写作）",
+"常考公文：倡议书、讲话稿、宣传稿、简报、工作方案、调研报告。三要素：格式（标题、称谓、落款）、内容（按材料要点组织）、语言（符合身份和受众）。通用结构：开头（背景+目的）→ 主体（分条写措施或内容）→ 结尾（号召或总结）。",
+["bv:申论 贯彻执行 公文写作 格式",HT],
+["sl:公文写作真题 2 道（手写，各限时 30 分钟）","tx:整理 6 种常考公文的格式模板"],
+["sl:读一篇本地政府网的工作通知，学习用语"],
+"同一材料分别写成「倡议书」和「讲话稿」的开头段，比较语气差异。");
+d("申论·大作文入门",
+"大作文是议论文，常见结构：标题 → 开头（引材料 + 提出总论点）→ 3 个分论点（每段「分论点句 + 论证 + 小结」）→ 结尾（总结升华）。总论点要从给定资料中提炼，不能偏题。字数一般 1000–1200 字，用时约 60 分钟。",
+["bv:申论 大作文 结构 分论点 入门",RM,QS],
+["sl:真题大作文 1 篇，只写提纲：标题 + 总论点 + 3 个分论点","tx:读 2 篇人民网评论，划出它们的分论点句"],
+["sl:把提纲展开写出开头段和第一个分论点段"],
+"同一主题用「是什么/为什么/怎么做」和「三个并列方面」两种结构各写一个提纲。");
+d("行测·做题顺序与时间分配",
+"行测 120 分钟题量大，时间分配直接影响分数。常见顺序：常识（约 10 分钟）→ 言语（约 30 分钟）→ 判断（约 35 分钟）→ 资料（约 25 分钟）→ 数量（剩余时间，挑会的做）。最后 5 分钟用来涂卡和蒙题（不倒扣分时不留空）。",
+["bv:行测 做题顺序 时间分配 技巧",FB],
+["tx:写出自己的做题顺序和每个模块的时间上限","xc:行测半套（言语+判断）限时 65 分钟"],
+["xc:资料一套限时 25 分钟"],
+"复盘：哪个模块超时最多？下次在该模块设倒计时提醒。");
+wt(4);
+/* 第5周 言语与资料强化（阶段二） */
+d("言语·逻辑填空提速",
+"目标是每题 40 秒以内。先读空格前后的句子找对应关系（解释、同义复现、反义对比），能直接确定方向的不必读完全文；两空题先做把握大的那一空排除选项。",
+["bv:逻辑填空 提速 对应关系 公考",FB],
+["xc:逻辑填空 40 题（限时 30 分钟）","tx:错题写出「语境提示词」"],
+["xc:逻辑填空再练 20 题"],"统计平均用时，超过 45 秒的题看能否用对应关系更快解决。");
+d("言语·片段阅读高频陷阱",
+"常见错误选项：偷换主体、扩大或缩小范围、把可能说成必然、把手段说成目的、只概括了论据没概括论点。做题时先排除这些，再在剩下的选项中比较哪个更全面。",
+["bv:片段阅读 错误选项 陷阱 公考",FB],
+["xc:片段阅读 30 题（限时 30 分钟）","tx:每道错题标注陷阱类型"],["xc:意图判断 10 题"],
+"按陷阱类型统计错题，出现最多的一类写进考前提醒卡。");
+d("资料·混合增长与复杂材料",
+"混合增长率介于两个部分增长率之间，偏向基数大的一方（线段法）。复杂材料（多表格、文字+表格）先看时间、单位、统计口径，再动笔。",
+["bv:资料分析 混合增长率 线段法",FB],
+["xc:混合增长 10 题","xc:资料综合 2 篇（10 题，限时 12 分钟）"],["xc:隔年增长 5 题"],
+"把「单位/时间/口径」三个检查点写在草稿纸角落，每篇资料先核对。");
+d("资料·限时整套",
+"资料分析是最能稳定拿分的模块，目标正确率 85% 以上。练习时严格按 25 分钟一套（20 题）计时，做完立即对答案，算错的题要找出是哪一步估算误差过大。",
+["bv:资料分析 一套 限时 讲解",FB],
+["xc:资料分析 2 套（各 20 题，各限时 25 分钟）","tx:录入正确率到进度页"],["xc:第 3 套"],
+"对比两套的用时分布，确定自己在哪类题上最慢。");
+d("申论·归纳概括进阶",
+"进阶题型：分主体概括（按政府/企业/群众分开写）、分时间概括、问题加原因一起概括。要点的合并归类比单纯摘抄重要，答案要有总括词，条理清楚。",
+["bv:申论 归纳概括 分类 合并",HT],
+["sl:归纳概括真题 2 道（限时各 20 分钟）","tx:每道题先写分类框架再填要点"],["sl:再做 1 道问题+原因题"],
+"用同一材料分别按「主体」和「层面」两种方式分类，比较哪种更清楚。");
+d("时政与河南省情专题",
+"本日系统整理：最新的党中央全会精神和五年规划提法（以官方原文为准）、当年全国和河南政府工作报告的重点任务、河南近期重大部署。申论大作文常从这些政策中出题，所以既要记关键词，也要理解为什么这样提。",
+[GV,HG,DH,QS,"bv:河南 政府工作报告 解读 申论 素材"],
+["tx:读河南省最新政府工作报告的「重点任务」部分，摘 10 条关键表述","xc:时政常识 20 题"],["tx:把摘录按申论常考主题分类"],
+"选 1 条河南的重点部署，写 200 字说明它解决什么问题。");
+wt(5);
+/* 第6周 判断与数量强化 */
+d("判断·图形推理难题",
+"难题常把两种规律叠加，或者要看图形之间的关系（相交、相离、公共边）。解题时先试最常见的规律，3 种都不对就跳过，留到最后。",
+["bv:图形推理 难题 综合规律 公考",FB],
+["xc:图形推理 20 题（限时 18 分钟）","tx:错题按规律类型归档"],["xc:分组分类 5 题"],"整理「我容易漏看的规律」清单。");
+d("判断·逻辑判断综合",
+"逻辑判断占判断推理的比重大，目标正确率 80%。综合训练翻译推理、真假推理、分析推理和论证。论证题注意题干是「最能削弱」还是「不能削弱」。",
+["bv:逻辑判断 综合 真题 讲解",FB],
+["xc:逻辑判断 25 题（限时 25 分钟）"],["xc:论证题专项 10 题"],"错题写出「题干问法 + 我选错的原因」。");
+d("判断·定义与类比提速",
+"定义判断用「关键词定位法」，只看与选项相关的要素；类比推理先判断第一层关系，选项不唯一时再看第二层。目标：定义每题 50 秒，类比每题 25 秒。",
+["bv:定义判断 类比推理 提速",FB],
+["xc:定义判断 20 题 + 类比推理 15 题（共限时 25 分钟）"],["xc:再练 10 题"],"记录用时，未达标的题型继续练。");
+d("数量·代入、赋值与特值技巧",
+"代入排除：从选项入手，结合奇偶、倍数、尾数快速排除。赋值法：工程问题赋总量，比例问题赋份数。特值法：题目没给具体数值时设一个方便计算的数。",
+["bv:数量关系 代入排除 赋值法 特值法",FB],
+["xc:数量关系 15 题（全部尝试用技巧法）"],["xc:再练 5 题"],"对比方程法和技巧法的用时。");
+d("数量·几何与最值问题",
+"几何：记住常用面积体积公式和勾股数（3-4-5、5-12-13）；最值问题用「构造最不利情况」或「和定最值」思路。数量关系中能拿 4–6 题即可，不要恋战。",
+["bv:数量关系 几何 最值 最不利原则",FB],
+["xc:几何问题 8 题 + 最值问题 8 题"],["xc:日期与周期问题 5 题"],"更新「考场直接放弃」题型清单。");
+d("申论·综合分析进阶",
+"进阶题型：辨析观点（先拆解观点中的对与错）、解释含义（先解释字面，再结合材料讲实质）、分析启示。写作时用「分点 + 分析」的结构，每点都要从材料找依据。",
+["bv:申论 综合分析 进阶 解释含义",HT,RM],
+["sl:综合分析真题 2 道"],["sl:再做 1 道启示类题"],"给每道题列出「观点—依据—结论」三栏。");
+wt(6);
+/* 第7周 申论强化 */
+d("申论·大作文立意与标题",
+"立意三步：找材料主题词（高频出现的词）→ 看作答要求中的限定（如「围绕……」）→ 确定总论点（一句完整的判断句）。标题可用「论点式」（如《以数字赋能推动基层治理提质增效》）或「对仗式」。",
+["bv:申论 大作文 立意 标题 技巧",RM,QS],
+["sl:3 道真题大作文只做立意 + 标题 + 分论点","tx:对照参考范文，检查立意是否偏题"],["sl:读 2 篇人民日报评论员文章"],
+"同一材料写 3 个不同角度的标题，选出最贴合材料的一个并说明理由。");
+d("申论·大作文论证方法",
+"分论点段的结构：分论点句 → 阐释（为什么）→ 论据（材料案例、政策、名言）→ 小结（回扣总论点）。论证方法有举例论证、道理论证、对比论证、因果论证。素材优先用给定资料中的案例。",
+["bv:申论 大作文 分论点段落 论证",RM],
+["sl:写 2 个完整的分论点段落（每段约 250 字）"],["tx:摘录 5 句可用于申论的高质量表述"],
+"把一个分论点段分别用举例论证和对比论证各写一遍。");
+d("申论·大作文开头与结尾",
+"开头常用方法：引用名言或政策提法、引用材料现象、提出问题，3–5 句话引出总论点。结尾：总结全文、呼应开头、展望升华，不再引入新论点。开头结尾各约 150 字。",
+["bv:申论 大作文 开头 结尾 模板",RM],
+["sl:为 3 道真题各写开头段","sl:为其中 1 道写结尾段"],["tx:积累 5 个开头可用的政策提法"],
+"开头段改写练习：把「名言式」开头改成「现象式」开头。");
+d("申论·大作文全文写作",
+"今天写一篇完整大作文，严格限时 60 分钟，字数 1000–1200 字，在格子纸上手写。写完后对照参考范文，从立意、结构、论证、语言四方面自评打分。",
+["bv:申论 大作文 范文 讲评",HT,RM],
+["sl:限时 60 分钟写完 1 篇真题大作文","tx:按立意/结构/论证/语言四项自评（每项 1–10 分）"],["sl:请同学或老师互评"],
+"找出自评最低的一项，下次写作重点改进。");
+d("申论·全题型串联",
+"一套申论一般 4–5 道题，前面的小题和大作文都使用同一组材料。小题做完后，对材料已经很熟悉，大作文要充分利用小题中归纳出的要点。时间分配参考：读材料 30 分钟，小题共 60 分钟，大作文 60 分钟。",
+["bv:申论 答题顺序 时间分配",HT],
+["sl:申论小题 3 道（限时 60 分钟）","tx:记录读材料和每道题的实际用时"],["sl:本套大作文提纲"],
+"对比计划用时和实际用时，调整申论时间表。");
+d("非定向选调·考试结构与案例分析",
+"河南普通类（非定向）选调往年笔试为 1 张卷，内容包括行政能力测试、案例分析、材料写作，满分 100，具体题型以当年公告为准。案例分析可用「问题—原因—对策—启示」框架，比申论更强调基层工作的实际做法。",
+[XD,"bv:河南 选调生 笔试 案例分析 题型",HT],
+["xd:选调案例分析练习 2 道（各限时 30 分钟）","tx:对照框架检查答案是否覆盖四个部分"],["xd:读 1 篇半月谈基层治理案例，写 200 字启示"],
+"把同一个案例分别从「村干部」和「乡镇干部」的角度写对策，比较侧重点。");
+wt(7);
+/* 第8周 模块整合 */
+d("行测·言语判断全真限时",
+"今天把言语和判断合在一起做，限时 65 分钟，模拟考场的连续作答。做完后立即对答案，统计两个模块各自的正确率和用时。",
+["bv:行测 言语 判断 真题 讲解",FB],["xc:言语 40 题 + 判断 40 题（限时 65 分钟）","tx:录入正确率"],["xc:订正全部错题"],
+"复盘：哪个模块下滑最明显？原因是时间不够还是方法不熟？");
+d("行测·资料数量常识全真限时",
+"资料、数量、常识合在一起做，限时 55 分钟。数量关系严格执行止损线，常识不纠结，凭第一感觉选。",
+["bv:行测 资料分析 数量关系 真题",FB],["xc:资料 20 题 + 数量 10 题 + 常识 20 题（限时 55 分钟）","tx:录入正确率"],["xc:订正错题"],
+"统计数量关系放弃了几题、做对了几题，评估止损策略是否合理。");
+d("申论·大作文第二篇",
+"再写一篇完整大作文，限时 60 分钟。重点改进上次自评最低的一项。写完后重新自评，看是否提高。",
+["bv:申论 大作文 范文",RM],["sl:限时 60 分钟写完 1 篇大作文","tx:四项自评并与上次对比"],["sl:精读 1 篇范文，抄写其中最好的分论点段"],
+"记录两次自评的变化。");
+d("常识·时政冲刺梳理",
+"梳理近一年时政：国家重大会议、重要政策、科技成就、重大纪念日。常识考题的时政部分往往以考前 12 个月为主。",
+[XH,GV,"bv:公考 时政 一年 汇总"],["xc:时政常识 30 题","tx:整理近一年时政 30 条卡片"],["tx:河南本地时政 10 条"],
+"每天睡前看卡片 10 分钟。");
+d("非定向选调·材料写作",
+"选调材料写作类似申论大作文或公文，侧重基层工作和政策落实，要求观点明确、语言规范。题目可能给出具体身份（如乡镇干部），答题时要符合身份。",
+[XD,"bv:选调生 材料写作 范文",RM],["xd:选调材料写作 1 篇（限时 50 分钟）"],["xd:选调行政能力测试 20 题"],
+"对比申论大作文，写下选调材料写作在角度和语言上的 2 个不同点。");
+d("错题本第一次全面回顾",
+"打开错题本，按错因统计：方法不会、粗心、时间不够、知识点没记住。出现最多的错因就是下一阶段的重点。把到期的错题重做一遍。",
+["bv:公考 错题 复盘 方法"],["tx:重做错题本中所有到期错题","tx:写出错因统计和改进计划"],["tx:把高频错因写进考场提醒卡"],
+"写一段 200 字的阶段二总结。");
+wt(8);
+/* 阶段三：真题与选调（第9–11周） */
+function xcSet(y){d(y+"年河南省考行测真题（全真限时）",
+ "按考场标准做 "+y+" 年河南省考（多省联考卷）行测真题：120 分钟，用答题卡涂卡，按你定好的做题顺序和时间上限执行。做完先估分，再对答案。真题比模拟题更能反映出题风格，每套都要做透。",
+ [FB,HT,"bv:"+y+" 河南省考 行测 真题 解析"],
+ ["xc:"+y+"年河南省考行测真题全套（限时 120 分钟）","tx:在「进度与模考分」页录入行测分数","tx:错题录入错题本"],
+ ["xc:当天订正所有错题"],
+ "复盘四个问题：哪个模块失分最多？有没有超时？蒙对和蒙错各几题？下一套要改哪一点？")}
+function slSet(y){d(y+"年河南省考申论真题（全真限时）",
+ "按考场标准做 "+y+" 年河南省考申论真题：150 分钟，手写在答题纸上，严格控制字数。先通读材料，再按小题到大作文的顺序作答。做完对照 2 份不同机构的参考答案取交集自评，因为申论没有唯一标准答案。",
+ [HT,FB,"bv:"+y+" 河南省考 申论 真题 解析 范文"],
+ ["sl:"+y+"年河南省考申论真题全套（限时 150 分钟，手写）","tx:对照参考答案自评，录入申论分数"],
+ ["sl:精读本套大作文的 1 篇高分范文"],
+ "把每道小题的遗漏要点抄进素材本，标注它在材料中的位置。")}
+function xdSet(n){d("非定向选调全真模拟（第 "+n+" 套）",
+ "按河南普通类选调往年形式模拟：1 张卷，满分 100，内容包括行政能力测试（客观题）、案例分析、材料写作。题型和时长以当年公告为准，公告出来后在设置里改选调日期即可。没有官方真题时，用培训机构的河南选调模拟卷，或者用「行测 40 题 + 申论 2 道小题 + 1 篇材料写作」自己组卷。",
+ [XD,HT,FB,"bv:河南 选调生 笔试 真题 模拟 讲解"],
+ ["xd:选调全真模拟一套（限时约 150 分钟）","tx:录入选调模拟分数","tx:错题录入错题本"],
+ ["xd:订正案例分析，补全「问题—原因—对策—启示」"],
+ "比较这次和上次选调模拟：客观题和主观题哪部分进步、哪部分退步。")}
+/* 第9周 真题① */
+xcSet(2026);
+d("行测真题订正与模块回炉",
+"真题订正比做题更重要。把昨天的错题分成三类：方法不会（回看第 1–8 周对应单元）、知道方法但做错（练同类题）、时间不够（调整时间分配）。今天只处理第一类和第二类。",
+[FB,"bv:行测 真题 错题 订正 方法"],["tx:昨日错题全部重做，写出正确思路","xc:错误最多的模块再练 20 题"],["tx:回看对应单元的知识点解析"],
+"写出本套行测距离目标分的差距，以及最快能补回分数的模块。");
+slSet(2026);
+d("申论真题订正与范文学习",
+"申论订正重点看三点：要点是否齐全、表述是否规范、大作文立意是否准确。把参考答案中的规范表述（如「健全……机制」「推动……落地见效」）摘到素材本。",
+[RM,HT,"bv:申论 真题 范文 精讲"],["tx:重写昨天得分最低的一道小题","tx:抄写范文中最好的 2 个分论点段"],["sl:用范文结构重写自己大作文的提纲"],
+"对比重写前后的答案，写出差别最大的 3 处。");
+xdSet(1);
+d("薄弱模块专项回炉",
+"打开「进度与模考分」页，找出近三次分数最低的模块，今天全部时间用来补它。行测弱就做 40 道该模块的真题，申论弱就重写一道小题和一个分论点段。",
+[FB,HT,"bv:行测 申论 薄弱 模块 提分"],["tx:选定最弱模块，写下选择理由","xc:该模块专项 40 题（申论弱则改为申论小题 2 道）"],["tx:回看第 1–8 周的对应单元"],
+"写出这个模块下一次模考的目标正确率。");
+wt(9);
+/* 第10周 真题② + 选调专项 */
+xdSet(2);
+d("选调·行政能力测试与案例分析强化",
+"根据上一套选调模拟的失分点做强化。行政能力测试部分沿用行测方法；案例分析注意结合基层实际，对策要可操作，比如「建立村民议事会」「推行网格化管理」。",
+[XD,BY,"bv:选调生 案例分析 基层治理 答题"],["xd:案例分析 2 道（各限时 30 分钟）","xd:行政能力测试 30 题"],["xd:读半月谈基层案例 2 篇，摘录做法"],
+"整理 10 条可复用的基层治理做法到素材本。");
+xcSet(2025);slSet(2025);
+d("选调·材料写作强化",
+"选调材料写作通常要求以特定身份写文章或讲话稿。写作要点：身份意识、贴近基层、观点鲜明、有具体做法。限时 50 分钟，字数按题目要求。",
+[RM,BY,"bv:选调生 材料写作 讲话稿 范文"],["xd:材料写作 1 篇（限时 50 分钟）","tx:对照范文自评"],["xd:换一个身份重写开头段"],
+"写下 3 句适合基层干部身份的开头句式。");
+xdSet(3);
+wt(10);
+/* 第11周 真题③ + 选调考前 */
+xcSet(2024);slSet(2024);
+d("选调错题与素材总复习",
+"选调考前最后一轮复习：重做选调模拟中的错题，通读素材本中的基层治理做法和规范表述，背熟案例分析的四段框架。",
+[XD,"bv:选调生 考前 复习 重点"],["tx:重做全部选调错题","tx:通读素材本（基层治理部分）"],["xd:案例分析框架默写 1 遍"],
+"写一张选调考场提醒卡：时间分配、答题框架、易错点。");
+d("时政速记与常识查漏",
+"考前常识只做两件事：过一遍时政卡片，刷 30 道常识题保持手感。不再看新的常识资料。",
+[XH,HG,"bv:公考 考前 时政 速记"],["tx:通读时政卡片","xc:常识 30 题"],["tx:河南省情卡片通读"],"把最近仍然记不住的 10 条时政抄在一张纸上，考前一天再看。");
+d("选调考前保手感",
+"最后一个完整练习日：行测 40 题 + 1 道案例分析，强度降到平时的 60%。重点是保持手感和节奏，不追求做难题。",
+[FB,"bv:考前 保持手感 公考"],["xc:行测混合 40 题（限时 35 分钟）","xd:案例分析 1 道"],["tx:通读选调考场提醒卡"],"今天早睡。");
+wt(11);CW=11;
+d("选调考前一天·准备与休息",
+"确认准考证、身份证、考点位置和交通路线，准备 2B 铅笔、黑色签字笔、橡皮、手表（以考场规定为准）。只看素材本和提醒卡，不做新题，保证睡眠。",
+[XD,"bv:考试 前一天 注意事项 公考"],["tx:打印准考证并核对考点、时间","tx:准备文具和证件"],["tx:通读选调考场提醒卡 1 遍"],"按考试当天的时间起床，提前适应作息。");
+d("🏛 非定向选调笔试日",
+"考场流程：先浏览整张试卷，按客观题→案例分析→材料写作的顺序作答（以试卷实际结构为准），每部分设好时间上限。主观题先列提纲再写。交卷前检查姓名、准考证号和填涂。考完不对答案，第二天就进入省考冲刺。",
+[XD],["tx:按时间分配完成全部题目","tx:主观题每题先列提纲","tx:交卷前检查信息和填涂"],[],
+"考后当天休息，第二天写 200 字复盘：哪些经验可以直接用在省考。");
+/* 第12周 省考冲刺 */
+CW=12;
+d("省考冲刺·行测全真模考①",
+"选调考完立刻转入省考冲刺。今天做一套最新的行测全真模考（粉笔/华图的河南省考模考卷），严格计时，用答题卡。",
+[FB,"bv:河南省考 行测 模考 讲评"],["xc:行测全真模考一套（120 分钟）","tx:录入行测分数"],["xc:订正错题"],"和上一套真题的分数比较，确认时间分配是否稳定。");
+d("省考冲刺·申论全真模考①",
+"申论全真模考一套，150 分钟手写。重点检查大作文能否在 60 分钟内写完，字数是否达标。",
+[HT,"bv:河南省考 申论 模考 讲评"],["sl:申论全真模考一套（150 分钟）","tx:录入申论分数"],["sl:精读本套范文"],"记下本套申论每道题的实际用时。");
+d("冲刺·错题二刷",
+"错题本全量二刷：按错因排序，先做「知道方法但做错」的题，这类最容易挽回分数。二刷仍错的题标记出来，考前再看一次。",
+["bv:公考 错题 二刷 方法"],["tx:二刷错题本（至少 40 题）","tx:标记仍做错的题"],["tx:统计二刷正确率"],"写下最后 2 周仍需注意的 3 个错因。");
+d("冲刺·行测全真模考②",
+"第二套行测全真模考。这次在时间分配上执行最终方案，如果和上次一样，就定稿为考场方案。",
+[FB],["xc:行测全真模考一套（120 分钟）","tx:录入行测分数"],["xc:订正错题"],"定稿行测做题顺序和时间表。");
+d("冲刺·申论全真模考②",
+"第二套申论全真模考。重点看两次模考的大作文立意是否准确，小题要点覆盖率是否提高。",
+[HT,RM],["sl:申论全真模考一套（150 分钟）","tx:录入申论分数"],["sl:重写得分最低的小题"],"定稿申论时间表。");
+d("冲刺·时政与申论素材定稿",
+"把素材本精简成 2 页：高频主题（基层治理、乡村振兴、科技创新、生态保护、民生保障、文化传承等）各 3 条规范表述和 1 个案例。考前只看这 2 页。",
+[RM,QS,BY,"bv:申论 热点 素材 2027"],["tx:素材本精简为 2 页","tx:时政卡片精简为 1 页"],["xc:常识 20 题"],"把 2 页素材读给自己听一遍。");
+wt(12);
+/* 第13周 考前调整 */
+d("考前·行测保手感",
+"每个模块各做 10 题，按考场顺序，限时 40 分钟。只求手感，不追求难题。",
+[FB],["xc:言语/判断/资料/数量/常识各 10 题"],["tx:通读行测考场提醒卡"],"今天的错题只看解析，不再纠结。");
+d("考前·申论保手感",
+"做 1 道小题，写 1 篇大作文提纲加开头段。保持手写速度和答题节奏。",
+[HT],["sl:申论小题 1 道","sl:大作文提纲 + 开头段"],["tx:通读素材 2 页"],"检查书写是否工整。");
+d("考前·错题与提醒卡",
+"只看二刷仍做错的题和考场提醒卡，不做新题。",
+["bv:考前 心态 调整"],["tx:复看二刷未过的错题","tx:通读行测/申论考场提醒卡"],["tx:散步或轻运动 30 分钟"],"写 3 句给自己的考场提醒。");
+d("考前·模拟作息",
+"按考试当天作息安排：上午 9:00 做 40 道行测题，下午 14:00 写 1 道申论小题。让身体适应考试时间。",
+[FB],["xc:上午 9:00 行测 40 题","sl:下午 14:00 申论小题 1 道"],["tx:早睡"],"调整到考试当天的作息。");
+d("考前·时政最后一遍",
+"只看时政卡片和素材 2 页，保持放松。",
+[XH,HG],["tx:通读时政卡片","tx:通读申论素材 2 页"],[],"相信积累。");
+d("省考前一天·准备与休息",
+"确认准考证、身份证、考点位置和交通路线，准备文具和手表（以考场规定为准）。不做新题，只看提醒卡，保证睡眠。",
+[RS],["tx:打印准考证并核对考点、时间","tx:准备文具和证件"],["tx:通读考场提醒卡"],"今天早睡。");
+d("🏛 河南省考笔试日",
+"上午行测：按定稿的顺序和时间作答，最后 5 分钟检查涂卡，不倒扣分时不留空。下午申论：先通读材料，小题按要点作答，大作文先列提纲再写，留 5 分钟检查。中午吃清淡食物、短暂休息，不对上午的答案。",
+[RS],["tx:上午行测：按时间表作答，检查涂卡","tx:下午申论：小题要点齐全，大作文先列提纲","tx:中午不对答案，休息 20 分钟"],[],
+"考后 3 天内写复盘，并开始准备面试（笔试成绩公布后通常时间很紧）。");
+/* ===================== 排期：从今天起；选调笔试日、省考笔试日都是固定锚点 ===================== */
+const N=D.length,UA_PRE=76,UA_X=77,UB_X=91;   // 选调前一天、选调笔试日、省考笔试日
+const req=u=>["learn"].concat(D[u].m.map((_,j)=>"m"+j),["sum"]);
+function pct(u){const c=S.checks[u]||{},r=req(u);return Math.round(r.filter(x=>c[x]).length/r.length*100)}
+let PLAN=[],UD={},INFO={},LN=0,AV=0;
+function fill(L,A,cut){const out=[];if(A<=0)return out;
+  const split=(arr,k)=>{for(let x=0;x<k;x++)out.push({u:arr.slice(Math.floor(x*arr.length/k),Math.floor((x+1)*arr.length/k))})};
+  if(!L.length){for(let x=0;x<A;x++)out.push({u:[]});return out}
+  if(L.length<=A){const E=A-L.length,ins=[];for(let k=1;k<=E;k++)ins.push(Math.floor(k*L.length/(E+1)));let p=0;
+    while(p<ins.length&&ins[p]===0){out.push({u:[]});p++}
+    L.forEach((u,j)=>{out.push({u:[u]});while(p<ins.length&&ins[p]===j+1){out.push({u:[]});p++}});
+    while(p<ins.length){out.push({u:[]});p++}return out}
+  if(A===1){split(L,1);return out}
+  const LA=L.filter(u=>u<cut),LB=L.filter(u=>u>=cut);let dA,dB;
+  if(!LA.length){dA=0;dB=A}else if(!LB.length){dA=A;dB=0}
+  else{dB=Math.min(LB.length,A-Math.ceil(LA.length/2));
+    if(dB<Math.ceil(LB.length/2)){dA=Math.max(1,Math.min(A-1,Math.round(A*LA.length/L.length)));dB=A-dA}else dA=A-dB}
+  split(LA,dA);split(LB,dB);return out}
+function buildPlan(){
+  const ex=new Set(S.excl||[]),iB=S.exB?idxOf(S.exB):-1,iA=S.exA?idxOf(S.exA):-1;
+  PLAN=[];INFO={two:iA>0&&iB>iA};LN=0;AV=0;
+  const seg=(L,A,cut)=>{LN+=L.length;AV+=Math.max(0,A);if(A<=0){if(L.length)INFO.over=1;return L.slice()}
+    fill(L,A,cut).forEach(p=>{if(!p.u.length)p.buf=1;PLAN.push(p)});return[]};
+  if(iB<=0){INFO.err=1;for(let u=0;u<N;u++)if(!ex.has(u)||u===UB_X)PLAN.push({u:[u]})}
+  else if(INFO.two){
+    const L1=[],L2=[];for(let u=0;u<UA_X;u++)if(!ex.has(u))L1.push(u);for(let u=UA_X+1;u<UB_X;u++)if(!ex.has(u))L2.push(u);
+    INFO.l1=L1.length;INFO.a1=iA;INFO.l2=L2.length;INFO.a2=iB-iA-1;
+    const r1=seg(L1,iA,56);PLAN.push({u:r1.concat([UA_X]),exam:"A"});
+    const r2=seg(L2,iB-iA-1,999);PLAN.push({u:r2.concat([UB_X]),exam:"B"});
+  }else{
+    const L=[];for(let u=0;u<UB_X;u++)if(!ex.has(u)&&u!==UA_PRE&&u!==UA_X)L.push(u);
+    INFO.l1=L.length;INFO.a1=iB;const r=seg(L,iB,56);PLAN.push({u:r.concat([UB_X]),exam:"B"});
+  }
+  UD={};PLAN.forEach((p,i)=>p.u.forEach(u=>UD[u]=i));
+}
+const ND=()=>PLAN.length,clamp=i=>Math.max(0,Math.min(PLAN.length-1,i));
+const uDate=u=>{for(let k=u;k>=0;k--)if(UD[k]!=null)return dateOf(UD[k]);for(let k=u;k<N;k++)if(UD[k]!=null)return dateOf(UD[k]);return"—"};
+function dayPct(i){const p=PLAN[i];if(p.buf){const c=S.bchk[dateOf(i)]||{};return Math.round(["a","b","c"].filter(k=>c[k]).length/3*100)}let s=0;p.u.forEach(u=>s+=pct(u));return Math.round(s/p.u.length)}
+function dayMust(i){let t=0,dn=0;const left=[];PLAN[i].u.forEach(u=>{const c=S.checks[u]||{};D[u].m.forEach((x,j)=>{t++;if(c["m"+j])dn++;else left.push(x)})});return{p:t?Math.round(dn/t*100):100,left:left}}
+const dayOptAll=i=>PLAN[i].u.every(u=>{const c=S.checks[u]||{};return D[u].o.every((_,j)=>c["o"+j])});
+function backlog(){const ti=idxOf(todayStr()),r=[];for(let i=0;i<Math.min(ti,PLAN.length);i++)PLAN[i].u.forEach(u=>{if(pct(u)<100&&u!==UA_X&&u!==UB_X)r.push(u)});return r}
+function near(i,f){for(let k=i;k>=0;k--)if(PLAN[k].u.length)return f(PLAN[k].u[0]);for(let k=i;k<PLAN.length;k++)if(PLAN[k].u.length)return f(PLAN[k].u[0]);return f(0)}
+const phDay=i=>near(i,phOf),wkDay=i=>near(i,u=>D[u].w);
+const sugH=h=>Math.min(12,Math.ceil(h*LN/Math.max(1,AV)*2)/2);
+let cur=0;
+const hm=m=>String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0");
+function sched(i){
+  const wd=wdOf(i),we=(wd===0||wd===6),h=we?+S.we:+S.wd,tot=Math.round(h*60),P=PLAN[i];
+  const parts=P.exam?[["考前 30 分钟：看提醒卡，不做新题",.15],["按考场时间表作答",.85]]
+    :P.buf?[["补做欠账单元的必做",.55],["错题本到期复习",.25],["时政卡片 / 申论素材复习",.2]]
+    :P.u.some(u=>D[u].test)?[["限时检测 / 模考",.7],["对答案 · 错题录入 · 录分",.2],["错题本到期复习",.1]]
+    :[["① 先学习：视频 / 资料 / 知识点解析"+(P.u.length>1?"（"+P.u.length+" 个单元平分）":""),.28],["② 后做题：限时练习（行测/申论）",.42],["③ 举一反三：变式 + 选做 + 总结",.18],["时政 15 分钟 + 错题复盘 + 记录",.12]];
+  let t=we?540:1140,rows=[],lunch=false;
+  parts.forEach(function(p,k){const dur=Math.max(10,Math.round(tot*p[1]/5)*5);
+    if(we&&!lunch&&t>=720){t=840;lunch=true}
+    rows.push([hm(t)+"–"+hm(t+dur),p[0],dur]);t+=dur+(k<parts.length-1?10:0)});
+  return{we:we,h:h,rows:rows}}
+function dueWrong(){const td=todayStr();return S.wrong.filter(w=>!w.ok&&w.next<=td)}
+const IV=[1,3,7,15];
+/* ===================== 渲染：头部与日历 ===================== */
+const isNarrow=()=>window.innerWidth<=860;
+function renderHead(){
+  const td=todayStr(),ti=idxOf(td),bl=backlog().length,dd=x=>x?Math.round((pd(x)-pd(td))/864e5):null,a=dd(S.exA),b=dd(S.exB);
+  const seg=(l,n)=>l+" 单元/"+n+" 天"+(l>n?"（已压缩）":"");let info;
+  if(INFO.err)info="<span style='color:#fde68a'>省考日期不晚于开始日期，请在设置中检查</span>";
+  else{info=INFO.two?"选调前 "+seg(INFO.l1,INFO.a1)+" · 选调后 "+seg(INFO.l2,INFO.a2):seg(INFO.l1,INFO.a1);
+    if(LN>AV)info+=" → 建议工作日 "+sugH(S.wd)+"h、周末 "+sugH(S.we)+"h"}
+  $("#hmeta").innerHTML="今天 "+td+" · "+(ti<0?"计划 "+(-ti)+" 天后开始":ti>=ND()?"计划已结束":"第 <b>"+(ti+1)+"</b>/"+ND()+" 天")+
+    (INFO.two&&a>=0?" · 距选调笔试（假设 "+S.exA+"）<b>"+a+"</b> 天":"")+(b!=null&&b>=0?" · 距省考笔试（假设 "+S.exB+"）<b>"+b+"</b> 天":"")+
+    " · "+info+(bl?" · <span style='color:#fde68a'>已落后 "+bl+" 个单元</span>":"");
+  $("#rangeNote").textContent="排期："+dateOf(0)+" ~ "+dateOf(ND()-1)+"（最后一天=省考笔试日）";
+}
+function dayTitle(P){return P.buf?"缓冲 / 补漏日":P.u.map(u=>D[u].t).join(" ＋ ")}
+function renderSide(){
+  let h='<div class="note" style="margin-bottom:6px">绿=完成 · 黄=进行中 · 红=笔试日 · 紫虚线=双单元日 · 浅蓝=缓冲日 · 橙框=今天</div>';const ti=idxOf(todayStr()),n=ND();
+  for(let w=0;w*7<n;w++){const s=w*7,e=Math.min(s+7,n);
+    h+='<div class="wk"><div class="wkt"><span class="dot '+PH[phDay(s)].c+'"></span>第'+(w+1)+'周 · '+esc(WK[wkDay(s)].n)+'</div><div class="chips">';
+    for(let i=s;i<e;i++){const p=dayPct(i),P=PLAN[i];
+      h+='<button class="chip'+(i===cur?" cur":"")+(i===ti?" today":"")+(p>=100?" full":p>0?" part":"")+(P.u.some(u=>D[u].test)?" test":"")+(P.exam?" ex":"")+(P.u.length>1?" dbl":"")+(P.buf?" buf":"")+'" data-go="'+i+'" title="'+dateOf(i)+" "+esc(dayTitle(P))+'">'+dateOf(i).slice(5)+"</button>"}
+    h+="</div></div>"}
+  $("#side").innerHTML=h;
+  const sd=$("#side"),c=$("#side .chip.cur");if(c)sd.scrollTop=Math.max(0,c.offsetTop-(isNarrow()?34:90));
+}
+/* ===================== 渲染：单元卡片 ===================== */
+function itemHTML(u,id,p,chk){const x=prob(p);
+  return '<label class="ck'+(chk?" done":"")+'"><input type="checkbox" data-u="'+u+'" data-id="'+id+'"'+(chk?" checked":"")+'><span class="t"><span class="tg '+x.c+'">'+(TAGN[x.c]||"任务")+"</span>"+esc(x.n)+"</span></label>"}
+function resLi(s){const r=res(s);
+  return r.v?'<li><span class="tg v">视频</span>B站：'+esc(r.n)+' — <a href="'+r.u1+'" target="_blank" rel="noopener">按播放量（热门）</a> · <a href="'+r.u2+'" target="_blank" rel="noopener">按发布时间（最新）</a></li>'
+    :'<li><span class="tg'+(/github\.com/.test(r.u)?" gh":"")+'">'+(/github\.com/.test(r.u)?"GitHub":"资料")+'</span><a href="'+r.u+'" target="_blank" rel="noopener">'+esc(r.n)+"</a></li>"}
+function unitHTML(u,k,K){const dd=D[u],c=S.checks[u]||{};
+  return (K>1?'<div class="card" style="background:#f5f3ff;border-color:#ddd6fe"><b>内容单元 '+(k+1)+"/"+K+"：D"+(u+1)+" · "+esc(dd.t)+'</b> <span class="note">（合并日：本单元约占当天时间的 1/'+K+"，选做可跳过）</span></div>":"")+
+  '<div class="card step"><h3>① 先学习<small>知识点 · 视频 / 资料</small></h3><div class="kp"><b>知识点解析：</b>'+esc(dd.k)+"</div>"+
+  '<div class="lab">学习资源（B 站链接为实时搜索页，可切换热门/最新，保证可访问且内容新）</div><ul class="res">'+dd.r.map(resLi).join("")+"</ul>"+
+  itemHTML(u,"learn","tx:已学完资料，能不看笔记说出本单元的方法要点",c.learn)+"</div>"+
+  '<div class="card step s2"><h3>② 后做题<small>行测 / 申论 / 选调限时练习</small></h3>'+
+  '<div class="lab must">必做（完成标准：按时限做完，并对完答案）</div>'+dd.m.map((x,j)=>itemHTML(u,"m"+j,x,c["m"+j])).join("")+
+  (dd.o.length?'<div class="lab opt">选做（时间与状态允许时）</div>'+dd.o.map((x,j)=>itemHTML(u,"o"+j,x,c["o"+j])).join(""):"")+
+  '<div class="row" style="margin-top:8px"><button class="btn sm" data-tw="'+u+'">＋ 把本单元错题加入错题本</button><button class="btn sm" data-tm="'+u+'">＋ 录入本单元分数</button></div></div>'+
+  '<div class="card step s3"><h3>③ 再举一反三<small>变式与总结</small></h3><div class="kp"><b>变式与总结要点：</b>'+esc(dd.s)+"</div>"+
+  '<textarea data-note="'+u+'" placeholder="写总结：方法一句话、错因、申论好句子、时政素材……（自动保存）">'+esc(S.notes[u]||"")+"</textarea>"+
+  itemHTML(u,"sum","tx:已完成至少 1 个变式（或写出思路）并写好总结",c.sum)+"</div>"}
+function bufHTML(i){const c=S.bchk[dateOf(i)]||{},bl=backlog().slice(0,12);
+  const ck=(k,t)=>'<label class="ck'+(c[k]?" done":"")+'"><input type="checkbox" data-b="'+k+'"'+(c[k]?" checked":"")+'><span class="t"><span class="tg tx">任务</span>'+t+"</span></label>";
+  return '<div class="card step"><h3>缓冲 / 补漏日<small>可用天数多于内容单元时系统均匀插入的弹性日</small></h3>'+
+  '<div class="kp"><b>今天做什么：</b>先补完之前没完成的单元，再复习到期错题，最后过一遍时政卡片和申论素材。没有欠账时，可以提前做下一个单元，或做一套行测/申论模考。</div>'+
+  (bl.length?'<div class="lab must">欠账单元（点击跳转）</div><ul class="res">'+bl.map(u=>'<li><a href="#" data-gou="'+u+'">D'+(u+1)+" "+esc(D[u].t)+"</a>（完成度 "+pct(u)+"%）</li>").join("")+"</ul>":'<p class="note">目前没有欠账。</p>')+
+  ck("a","补完欠账单元的必做（无欠账则提前做下一单元或 1 套模考）")+ck("b","错题本到期题目全部复习")+ck("c","时政卡片 + 申论素材各过一遍")+"</div>"}
+/* ===================== 渲染：当天 ===================== */
+function renderDay(){
+  const i=cur,P=PLAN[i],K=P.u.length,ti=idxOf(todayStr()),ph=PH[phDay(i)],W=WK[wkDay(i)],sc=sched(i),p=dayPct(i);
+  const tu=P.u.find(u=>D[u].test);let adj=[];
+  if(i>ti)adj.push("这是未来日期：当天会根据前一天的完成情况自动生成调整提示。");
+  else if(i>0){
+    if(PLAN[i-1].buf)adj.push("前一天是缓冲日：如果欠账已清，按计划进行。");
+    else{const pm=dayMust(i-1);
+      if(pm.p<60){adj.push("<b>前一天必做完成 "+pm.p+"%（低于 60%）</b>：今天先用「③ 举一反三」时段补完："+esc(pm.left.map(x=>prob(x).n).join("；"))+"；今天的选做取消。");
+        if(i>1&&!PLAN[i-2].buf&&dayMust(i-2).p<60)adj.push("<b>已连续 2 天未达标</b>：今天启用下方低状态方案，剩余任务移到最近的检测日或缓冲日；欠账超过 3 个单元时，点「从今天重新排期」。")}
+      else if(pm.p<100)adj.push("前一天必做完成 "+pm.p+"%：今天开始前先用 15 分钟补完剩余必做。");
+      else adj.push(dayOptAll(i-1)?"前一天必做和选做全部完成：今天可以多做 1 组限时题。":"前一天必做全部完成：按计划进行。")}}
+  else adj.push("第一天：先读一遍「备考指南」里的假设和考试结构，再开始今天的摸底。");
+  const bl=backlog();
+  if(i<=ti&&bl.length)adj.push("<b>截至今天共落后 "+bl.length+" 个内容单元。</b>为保证考前全部完成："+(bl.length<=3?"在最近的检测日或缓冲日补完即可；欠账继续增加时":"")+'可以 <button class="btn sm" id="replan2">从今天重新排期（只重排未完成内容）</button>');
+  if(K>1&&!P.exam)adj.push("今天是<b>双单元合并日</b>：离考试的天数少于内容量，系统已优先压缩阶段一、二。两个单元的必做都要完成，选做可以跳过；时间不够时，按页头建议适当增加学习时长。");
+  if(P.exam&&K>1)adj.push("<b>今天是笔试日，但前面还有未完成的单元被压到今天。</b>这些单元考后补做即可，考试本身最重要。");
+  const lastMk=S.mk.slice().sort((a,b)=>a.date<b.date?1:-1)[0];
+  if(lastMk&&i<=ti&&lastMk.x!=null&&lastMk.s!=null&&(+lastMk.x)+(+lastMk.s)<140&&phDay(i)>=2)adj.push("最近一次模考两科合计 "+((+lastMk.x)+(+lastMk.s))+" 分，距 140 还差 "+(140-(+lastMk.x)-(+lastMk.s))+" 分：今天的选做优先练失分最多的模块。");
+  const due=dueWrong().length;if(due)adj.push("错题本有 <b>"+due+"</b> 道题到期复习，放在今天「错题复盘」时段完成。");
+  const lg=S.logs[dateOf(i)]||{};
+  const fu=P.u[0],m0=(!P.buf&&D[fu].m.length)?prob(D[fu].m[0]).n:"";
+  $("#day").innerHTML=
+  '<div class="card dh"><div class="sub"><span class="badge" style="background:'+ph.col+'">'+ph.n+"</span>第 "+(Math.floor(i/7)+1)+" 周 · 第 "+(i+1)+"/"+ND()+" 天 · "+dateOf(i)+" 周"+WD[wdOf(i)]+(i===ti?' · <b style="color:var(--wa)">今天</b>':"")+(tu!=null?' · <b style="color:var(--er)">检测日</b>':"")+(P.exam?' · <b style="color:var(--er)">'+(P.exam==="A"?"非定向选调笔试日":"河南省考笔试日")+"</b>":"")+(K>1?' · <b style="color:var(--p2)">双单元日</b>':"")+"</div>"+
+  "<h2>"+esc(dayTitle(P))+'</h2><div class="sub">'+(P.buf?"弹性日":"内容单元 "+P.u.map(u=>"D"+(u+1)).join("、")+" · 主题："+esc(W.n))+"</div>"+
+  '<div class="bar"><i id="dayBar" style="width:'+p+'%"></i></div><div class="sub" id="dayPctT">今日完成度 '+p+"%</div></div>"+
+  '<div class="card adj"><b>📌 次日调整提示</b><ul style="margin:4px 0 0;padding-left:20px">'+adj.map(a=>"<li>"+a+"</li>").join("")+"</ul></div>"+
+  (P.buf?bufHTML(i):P.u.map((u,k)=>unitHTML(u,k,K)).join(""))+
+  '<div class="grid2"><div class="card"><b>⏱ 今日时间安排</b>（'+(sc.we?"周末":"工作日")+" "+sc.h+' 小时，按设置自动缩放，可整体平移）<div class="tw"><table style="margin-top:6px"><tr><th>时间</th><th>内容</th><th>分钟</th></tr>'+sc.rows.map(r=>"<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td></tr>").join("")+"</table></div></div>"+
+  '<div class="card"><b>✅ 今日完成标准</b><p style="margin:6px 0">'+(P.buf?"欠账单元的必做全部补完；到期错题全部复习；时政和素材各过一遍。":P.exam?"按考场时间表完成全部题目，交卷前检查信息和填涂。":tu!=null?"按检测要求限时完成；"+esc(D[tu].s.split("举一反三")[0]):"① 能说出本单元的方法要点；② 必做按时限做完并对完答案，行测正确率达到当周目标；③ 至少完成 1 个变式或写出思路；④ 申论题必须手写；⑤ 错题已录入错题本。")+'</p><b>🔧 本周补短板</b><p style="margin:6px 0">'+esc(W.f)+"</p></div></div>"+
+  '<div class="card low"><b>🌧 低状态备选方案（状态差/时间不够时）</b><p style="margin:6px 0"><b>B 档·减量（约 60% 时长）</b>：只看 1 个资源的核心部分，完成前 2 项必做，写 3 行总结。<br><b>C 档·保底（约 60 分钟）</b>：读知识点解析 15 分钟，只做第 1 项必做'+(m0?"（"+esc(m0)+"）":"")+"，写 3 行总结，其余必做顺延到最近的检测日或缓冲日。<br>原则：可以减量，但不要连续 2 天完全不学；连续 3 天 C 档就安排 1 天彻底休息；欠账超过 3 个单元就从今天重新排期，保证考前全部完成。</p></div>"+
+  '<div class="card"><b>📝 今日记录</b><div class="row" style="margin-top:6px"><label>实际学习分钟 <input type="number" id="lgMin" min="0" style="width:90px" value="'+(lg.min||"")+'"></label><label>状态 <select id="lgMood">'+["","1 很差","2 较差","3 一般","4 良好","5 很好"].map((s,k)=>'<option value="'+k+'"'+(+lg.mood===k?" selected":"")+">"+(s||"未选")+"</option>").join("")+"</select></label></div></div>";
+}
+function renderPlan(){renderHead();renderSide();renderDay();$("#pick").value=dateOf(cur)}
+/* ===================== 错题本 ===================== */
+let wf="due";
+const CAUSES=["方法不会","知道方法但做错","时间不够","知识点没记住","审题错误","申论要点遗漏","申论表述不规范","大作文偏题/结构乱"];
+const MODS=["言语理解","判断推理","资料分析","数量关系","常识判断","申论小题","申论大作文","选调案例/写作"];
+function renderWrong(){
+  const td=todayStr();let list=S.wrong.slice().sort((a,b)=>a.next<b.next?-1:1);
+  if(wf==="due")list=list.filter(w=>!w.ok&&w.next<=td);else if(wf==="ing")list=list.filter(w=>!w.ok);else if(wf==="ok")list=list.filter(w=>w.ok);
+  const st={},sm={};S.wrong.forEach(w=>{st[w.cause]=(st[w.cause]||0)+1;sm[w.mod]=(sm[w.mod]||0)+1});
+  const tb=(o,h)=>'<table style="margin-top:6px"><tr><th>'+h+"</th><th>次数</th></tr>"+(Object.keys(o).length?Object.keys(o).sort((a,b)=>o[b]-o[a]).map(k=>"<tr><td>"+esc(k)+"</td><td>"+o[k]+"</td></tr>").join(""):'<tr><td colspan="2" class="note">暂无</td></tr>')+"</table>";
+  const u0=(PLAN[cur]&&PLAN[cur].u.length?PLAN[cur].u[0]:0)+1;
+  $("#t-wrong").innerHTML='<div class="grid2"><div class="card"><b>录入错题</b><div style="display:grid;gap:6px;margin-top:8px">'+
+  '<input id="wT" placeholder="题目来源（必填），如：2026 河南行测 第 58 题 / 申论第二题">'+
+  '<div class="row"><label>模块 <select id="wM">'+MODS.map(c=>"<option>"+c+"</option>").join("")+'</select></label><label>错因 <select id="wC">'+CAUSES.map(c=>"<option>"+c+"</option>").join("")+'</select></label><label>来源单元 D <input id="wD" type="number" min="1" max="'+N+'" style="width:70px" value="'+u0+'"></label></div>'+
+  '<textarea id="wI" placeholder="正确思路关键一句 + 我错在哪 + 下次怎么避免（申论写遗漏的要点或规范表述）"></textarea>'+
+  '<button class="btn pr" id="wAdd">加入错题本</button></div>'+
+  '<p class="note">复习节奏：录入后第 1、3、7、15 天各复习一次（不看解析重做），4 次都通过即「已掌握」。到期题目会出现在每日计划的调整提示里。</p></div>'+
+  '<div class="card"><b>按模块统计</b>'+tb(sm,"模块")+'<b style="display:block;margin-top:10px">按错因统计</b>'+tb(st,"错因")+"</div></div>"+
+  '<div class="card"><div class="row" style="margin-bottom:8px"><b>错题列表</b>'+[["due","今日到期"],["ing","复习中"],["ok","已掌握"],["all","全部"]].map(f=>'<button class="btn sm'+(wf===f[0]?" pr":"")+'" data-wf="'+f[0]+'">'+f[1]+"</button>").join("")+"</div>"+
+  (list.length?list.map(w=>'<div class="wi'+(w.ok?" ok":w.next<=td?" due":"")+'"><b>'+esc(w.t)+'</b> <span class="tg tx">'+esc(w.mod||"")+'</span><span class="tg tx">'+esc(w.cause)+'</span> <span class="note">D'+w.day+" · 录入 "+w.date+" · "+(w.ok?"已掌握":"第 "+(w.st+1)+" 次复习 · 到期 "+w.next)+"</span>"+
+   '<div style="white-space:pre-wrap;margin:4px 0">'+esc(w.idea)+'</div><div class="row">'+(w.ok?"":'<button class="btn sm" data-wr="'+w.id+'">✔ 已复习（重做通过）</button><button class="btn sm" data-wx="'+w.id+'">✘ 没做出来（明天再复习）</button>')+'<button class="btn sm" data-wgo="'+w.day+'">查看对应单元</button><button class="btn sm" data-wd="'+w.id+'">删除</button></div></div>').join(""):'<p class="note">当前筛选下没有错题。</p>')+"</div>";
+}
+/* ===================== 进度与模考分 ===================== */
+const scC=(v,t)=>v==null||v===""?"#f3f4f6":(+v>=t?"#bbf7d0":+v>=t-8?"#fde68a":"#fecaca");
+function mkChart(){
+  const L=S.mk.filter(m=>m.x!==""&&m.x!=null||m.s!==""&&m.s!=null).sort((a,b)=>a.date<b.date?-1:1).slice(-20);
+  if(L.length<2)return'<p class="note">录入 2 次以上模考后，这里会显示两科合计分的变化曲线。</p>';
+  const W=600,H=180,pl=34,pr=8,pt=10,pb=24,mn=80,mx=170,X=k=>pl+k*(W-pl-pr)/(L.length-1),Y=v=>pt+(mx-Math.max(mn,Math.min(mx,v)))*(H-pt-pb)/(mx-mn);
+  const tot=m=>(+m.x||0)+(+m.s||0);let g="";
+  [80,100,120,140,160].forEach(v=>{g+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="'+(v===140?"#dc2626":"#e5e7eb")+'" stroke-dasharray="'+(v===140?"4 3":"")+'"/><text x="2" y="'+(Y(v)+4)+'" font-size="10" fill="#6b7280">'+v+"</text>"});
+  const pts=L.map((m,k)=>X(k)+","+Y(tot(m))).join(" ");
+  g+='<polyline fill="none" stroke="#b91c1c" stroke-width="2" points="'+pts+'"/>'+L.map((m,k)=>'<circle cx="'+X(k)+'" cy="'+Y(tot(m))+'" r="3" fill="#b91c1c"><title>'+esc(m.date+" "+(m.name||"")+" 合计 "+tot(m))+"</title></circle>").join("");
+  g+='<text x="'+(W-pr)+'" y="'+(Y(140)-4)+'" font-size="10" fill="#dc2626" text-anchor="end">目标 140</text>';
+  return'<svg viewBox="0 0 '+W+" "+H+'" style="width:100%;height:auto;max-height:220px">'+g+"</svg>"}
+function renderProg(){
+  const td=todayStr(),ti=idxOf(td);let doneU=0,sumP=0;for(let u=0;u<N;u++){const p=pct(u);sumP+=p;if(p>=100)doneU++}
+  let should=(S.excl||[]).length;for(let i=0;i<=Math.min(ti,ND()-1);i++)should+=PLAN[i].u.length;
+  let streak=0;for(let i=Math.min(ti,ND()-1);i>=0;i--){if(dayPct(i)>=60)streak++;else if(i===ti)continue;else break}
+  let mins=0;Object.keys(S.logs).forEach(k=>mins+=+(S.logs[k].min||0));const bl=backlog().length;
+  const phB=PH.map((ph,k)=>{const r=PR[k];let s=0;for(let u=r[0];u<r[1];u++)s+=pct(u);const v=Math.round(s/(r[1]-r[0]));
+    return'<div style="margin:6px 0"><span class="dot '+ph.c+'"></span>'+ph.n+" <span class='note'>"+ph.r+" · 排在 "+uDate(r[0])+" ~ "+uDate(r[1]-1)+'</span><div class="bar"><i style="width:'+v+'%;background:'+ph.col+'"></i></div><span class="note">'+v+"%</span></div>"}).join("");
+  let heat='<div class="hm"><span></span>'+[1,2,3,4,5,6,7].map(x=>"<span>第"+x+"天</span>").join("")+"</div>";
+  for(let w=0;w*7<ND();w++){heat+='<div class="hm" style="margin-top:3px"><span>第'+(w+1)+"周</span>";
+    for(let k=0;k<7;k++){const i=w*7+k;if(i>=ND()){heat+="<span></span>";continue}const p=dayPct(i),P=PLAN[i];
+      heat+='<span data-go2="'+i+'" style="cursor:pointer;background:'+(P.exam?"#fecaca":p>=100?"#86efac":p>=60?"#bbf7d0":p>0?"#fde68a":P.buf?"#e0f2fe":"#f3f4f6")+(i===ti?";outline:2px solid var(--wa)":"")+'" title="'+dateOf(i)+" "+esc(dayTitle(P))+'">'+p+"</span>"}
+    heat+="</div>"}
+  const mk=S.mk.slice().sort((a,b)=>a.date<b.date?1:-1);
+  const best=mk.reduce((b,m)=>Math.max(b,(+m.x||0)+(+m.s||0)),0);
+  $("#t-prog").innerHTML='<div class="card"><div class="stat"><div><b>'+Math.round(sumP/N)+'%</b>总体完成度（按内容单元）</div><div><b>'+Math.round(should/N*100)+'%</b>按排期今天应完成</div><div><b>'+doneU+" / "+N+'</b>已完成单元</div><div><b style="color:'+(bl?"var(--er)":"var(--ok)")+'">'+bl+'</b>落后单元</div><div><b>'+streak+'</b>连续达标天数(≥60%)</div><div><b>'+(mins/60).toFixed(1)+'h</b>累计学习时长</div><div><b>'+(best||"—")+'</b>模考两科合计最高分</div><div><b>'+S.wrong.length+" / "+dueWrong().length+'</b>错题总数 / 今日到期</div></div>'+
+  (bl?'<p style="margin:10px 0 0">落后的单元会让考前完不成全部内容。<button class="btn sm pr" id="replan3">从今天重新排期（只重排未完成内容）</button></p>':"")+"</div>"+
+  '<div class="card" id="mkCard"><b>📊 模考 / 真题分数记录</b>（行测满分 100、申论满分 100、选调卷满分 100；目标：行测 + 申论 ≥ 140）'+
+  '<div class="row" style="margin-top:8px"><input id="mDate" type="date" value="'+td+'"><input id="mName" placeholder="名称，如：2026 河南真题" style="flex:1;min-width:160px"><input id="mX" type="number" step="0.1" min="0" max="100" placeholder="行测" style="width:80px"><input id="mS" type="number" step="0.5" min="0" max="100" placeholder="申论" style="width:80px"><input id="mA" type="number" step="0.5" min="0" max="100" placeholder="选调卷" style="width:80px"><button class="btn pr" id="mAdd">记录</button></div>'+
+  '<p class="note">行测各模块正确率可写在名称里（如「言语82 判断75 资料85」）。申论没有标准分，按两份参考答案的要点覆盖率自评。</p>'+mkChart()+
+  '<div class="tw"><table style="margin-top:6px"><tr><th>日期</th><th>名称</th><th>行测</th><th>申论</th><th>合计</th><th>选调卷</th><th></th></tr>'+(mk.length?mk.map(m=>{const t=(m.x!==""&&m.x!=null)&&(m.s!==""&&m.s!=null)?(+m.x)+(+m.s):"";
+    return"<tr><td>"+m.date+"</td><td>"+esc(m.name)+'</td><td><span class="sc" style="background:'+scC(m.x,75)+'">'+(m.x??"")+'</span></td><td><span class="sc" style="background:'+scC(m.s,65)+'">'+(m.s??"")+'</span></td><td><span class="sc" style="background:'+scC(t,140)+'">'+t+'</span></td><td><span class="sc" style="background:'+scC(m.a,70)+'">'+(m.a??"")+'</span></td><td><button class="btn sm" data-md="'+m.id+'">删</button></td></tr>'}).join(""):'<tr><td colspan="7" class="note">还没有记录。</td></tr>')+"</table></div></div>"+
+  '<div class="grid2"><div class="card"><b>阶段进度</b>'+phB+'</div><div class="card"><b>每日完成热力图</b>（按日历周，点击跳转；红=笔试日）<div style="margin-top:6px">'+heat+"</div></div></div>"+
+  '<div class="card"><b>数据管理</b>（多设备同步见「三端同步」页）<div class="row" style="margin-top:8px"><button class="btn" id="exp">导出进度 JSON</button><label class="btn">导入并合并 JSON<input type="file" id="imp" accept=".json,application/json" style="display:none"></label><button class="btn" id="rst" style="color:var(--er)">清空全部记录</button></div></div>';
+}
+/* ===================== 备考指南 ===================== */
+function renderGuide(){
+  const P=(n,u,t)=>'<tr><td><a href="'+u+'" target="_blank" rel="noopener">'+n+"</a></td><td>"+t+"</td></tr>";
+  $("#t-guide").innerHTML='<div class="card">'+
+  "<h3>一、计划假设（缺失信息与数据依据）</h3>"+
+  "<p><b>1. 省考笔试日期：</b>2027 年河南省考公告还没发布。2026 年河南和其他 20 多个省在 3 月 14 日（周六）同步笔试，所以<b>假设 2027 年省考笔试为 "+S.exB+"</b>（3 月中旬的周六）。公告发布后在右上角设置中修改，排期会自动重算。公告看河南省人事考试中心。</p>"+
+  "<p><b>2. 非定向（普通类）选调笔试日期：</b>你说的非定向选调，我理解为河南普通类选调生（面向应届生、到乡镇和县直机关，不限高校）。我在河南省选调生网核实到：2024 年普通类选调笔试在 2024-03-02（单独一场考试，不和省考同场）；「2025 年定向选调」笔试在 2024-11-30；「2027 年定向选调」公告已于 2026-12-14 发布，笔试在 2027-01-16，只面向名单内高校的硕士及以上应届生。2027 年普通类选调公告目前还没发布。所以<b>假设 2027 年普通类选调笔试为 "+S.exA+"</b>，比省考早约两周。如果公告显示和省考同一天，把两个日期设成一样即可，排期会合并；如果不考选调，就清空选调日期。</p>"+
+  "<p><b>3. 考试内容：</b>省考笔试按往年为行测（客观题，120 分钟，满分 100）和申论（主观题，150 分钟，满分 100），以 2027 年公告为准。普通类选调往年为 1 张卷，包括行政能力测试、案例分析、材料写作，满分 100，最低合格分数线由省委组织部划定（2024 年定向选调为 40 分）。</p>"+
+  "<p><b>4. 140+ 的含义：</b>我理解为行测 + 申论两科合计 140 分以上。河南省考按岗位排名进面，没有统一分数线；140 是参考往年竞争较激烈岗位的经验目标，不是官方标准。计划把它拆成行测约 75 + 申论约 65（示例），你可以按自己的强项调整。</p>"+
+  "<p><b>5. 起点与时长：</b>假设从今天（首次打开当天）开始，零基础或基础较弱；工作日每天 "+S.wd+" 小时、周末 "+S.we+" 小时。实际情况不同就在设置中修改。</p>"+
+  "<p><b>6. 数据依据：</b>题型方法、高频考点、时间分配来自多省联考的公开真题和常见备考经验，不是官方统计。视频链接是 B 站实时搜索页，可切换热门和最新。真题年份（2024–2026）请在粉笔、华图等平台的河南省考真题中查找；平台对真题的收录和收费以其官网为准。</p>"+
+  "<h3>二、四阶段总览</h3><div class='tw'><table><tr><th>阶段</th><th>排期</th><th>目标</th></tr>"+PH.map((p,k)=>{const r=PR[k];return'<tr><td><span class="dot '+p.c+'"></span>'+p.n+"</td><td>"+p.r+"<br><span class='note'>"+uDate(r[0])+" ~ "+uDate(r[1]-1)+"</span></td><td>"+p.g+"</td></tr>"}).join("")+"</table></div>"+
+  "<p>排期规则：选调笔试日和省考笔试日是两个固定锚点。选调前的所有内容排在选调日之前，选调后的冲刺内容排在两次考试之间。天数不够时，优先把阶段一、二的单元合并成双单元日，真题和冲刺阶段尽量保持一天一个单元；天数多余时，均匀插入缓冲日。每 7 个单元为一个主题周，第 7 个是检测单元。</p>"+
+  "<h3>三、学习平台与刷题平台</h3><div class='tw'><table><tr><th>平台</th><th>用途</th></tr>"+
+  P("河南省人事考试中心","http://www.hnrsks.com/","省考公告、报名、成绩查询，日期以这里为准")+
+  P("河南省选调生网","https://xds.jyt.henan.gov.cn/","选调生公告、报名、准考证、成绩查询")+
+  P("粉笔","https://www.fenbi.com/","行测专项练习、历年真题、模考估分，App 也可用")+
+  P("华图","https://www.huatu.com/","真题解析、申论参考答案和范文、河南地方考试信息")+
+  P("中公教育","https://www.offcn.com/","真题解析和申论参考答案，可与华图答案对照取交集")+
+  P("人民网·观点","http://opinion.people.com.cn/","申论大作文的标杆文章，学习结构和表述")+
+  P("求是网","http://www.qstheory.cn/","理论文章和重要讲话原文")+
+  P("半月谈","http://www.banyuetan.org/","基层治理案例，申论和选调案例分析素材")+
+  P("新华网 / 中国政府网","https://www.gov.cn/","时政、政策原文、政府工作报告")+
+  P("河南省人民政府 / 大河网","https://www.henan.gov.cn/","河南省情、省政府工作报告、本地时政")+
+  P("国家法律法规数据库","https://flk.npc.gov.cn/","法律常识查原文")+
+  P("B 站","https://www.bilibili.com/","各模块方法讲解视频，每天的视频链接都是搜索页")+
+  "</table></div>"+
+  "<h3>四、练习环境</h3><p>行测：用答题卡（打印或 App 内答题卡）练涂卡，严格计时，做题时手机静音放远。申论：<b>必须手写</b>，用申论方格答题纸（网上可下载打印），练字速和卷面。准备一个纸质「素材本」记申论好句子和案例，一个「时政卡片」小本。每天固定时间段学习，考前两周把作息调到考试时间。</p>"+
+  "<h3>五、完成标准</h3><p><b>每日：</b>能说出本单元的方法要点；必做按时限完成并对完答案；至少一个变式或写出思路；申论手写；错题入本。完成度 ≥60% 为达标，100% 为完成。<b>每周：</b>周检测达到当周标准，分数录入进度页。<b>阶段：</b>阶段测试 1 行测 ≥60；阶段测试 2 行测 ≥68、申论 ≥60；真题阶段两科合计逐步升到 135；冲刺阶段连续两次模考 ≥140。</p>"+
+  "<h3>六、错题复盘方式</h3><p>行测错题和超时题都要录入，写清模块、错因（方法不会、做错、时间不够、知识点没记住、审题错误）和正确思路的关键一句。申论记录遗漏的要点和它在材料中的位置，以及参考答案中的规范表述。复习采用间隔重复：第 1、3、7、15 天各复习一次，4 次都通过即掌握。每周看一次按模块和错因的统计，最高的一项作为下周重点。</p>"+
+  "<h3>七、次日调整规则（页面会自动提示）</h3><p>前一天必做 100%：按计划，选做也完成的可以多做一组限时题。60%–99%：开始前先用 15 分钟补完。低于 60%：用「举一反三」时段补前一天必做，当天选做取消。连续 2 天低于 60%：启用低状态方案，剩余任务移到检测日或缓冲日。欠账超过 3 个单元：从今天重新排期。真题阶段之后，最近一次模考合计低于 140 时，选做优先练失分最多的模块。</p>"+
+  "<h3>八、低状态备选方案</h3><p>A 档（正常）：按计划完成。B 档（减量，约 60% 时长）：一个资源的核心部分、前两项必做、三行总结。C 档（保底，约 60 分钟）：读知识点解析、第一项必做、三行总结。原则：可以减量，但不要连续 2 天完全不学；连续 3 天 C 档就休息一天；身体不适以休息为先。</p>"+
+  "<h3>九、零基础补短板任务</h3><p>每周一个补短板任务显示在每日卡片里：第 1 周建错题本和素材本；第 2 周逻辑判断写箭头式；第 3 周每天 10 分钟速算（一直坚持）；第 4 周每天 15 分钟时政；第 5 周言语错题按陷阱分类；第 6 周数量关系定止损线；第 7 周每天手写 300 字；第 8 周固定行测做题顺序；之后是真题对照、选调框架、考前作息调整。</p>"+
+  "<h3>十、140+ 冲刺重点</h3><p><b>行测拿分顺序：</b>资料分析（最稳定，目标 85%+）→ 判断推理（目标 80%）→ 言语理解（目标 80%）→ 常识（靠积累，不恋战）→ 数量关系（只做会的 4–6 题）。<b>申论：</b>小题要点覆盖是基础分，大作文立意准确、结构完整、字数达标就能拿到中上分。<b>选调：</b>案例分析用「问题—原因—对策—启示」，材料写作注意身份意识和基层实际。<b>考场：</b>行测按定稿顺序和时间表，最后 5 分钟检查涂卡；申论先列提纲，留 5 分钟检查。</p>"+
+  "<h3>十一、参考的 GitHub 同类项目</h3><p>GitHub 上专门的公考备考仓库不多。我查到 <a href='https://github.com/zhangxiangliang/civil-service-exam' target='_blank' rel='noopener'>zhangxiangliang/civil-service-exam</a>（公务员和事业单位考试攻略，约 1000 star，2026-12-14 通过 GitHub API 查询，最近一次提交在 2021 年，内容较旧）。本页面的结构沿用你蓝桥杯计划的做法：每天「先学习→后做题→举一反三」、错题间隔复习、按考试日倒排、三端同步。</p>"+
+  '<p class="note">说明：学习数据默认只保存在当前浏览器；只有在「三端同步」里开启 GitHub 同步后，才会写入你自己 GitHub 账号下的私密 Gist。考试日期、题型、合格分数线一律以官方公告为准。</p></div>';
+}
+/* ===================== 三端同步页 ===================== */
+function renderSync(){const on=!!SC.token;
+  $("#t-sync").innerHTML='<div class="card"><h3>当前状态</h3><p><span id="syncDot2"></span><b id="syncMsg">'+esc(syncMsg)+'</b></p>'+
+  '<p class="note">本设备：'+esc((navigator.userAgent.match(/iPad|iPhone|Android|Windows|Macintosh|Linux/)||["未知"])[0])+" · 宽度 "+window.innerWidth+"px · 已存 "+(JSON.stringify(S).length/1024).toFixed(1)+" KB"+(SC.gist?" · 同步 ID：<code>"+esc(SC.gist)+"</code>":"")+"</p>"+
+  "<h3>方式一：GitHub 自动同步（推荐）</h3><p>数据存到你自己 GitHub 账号下的一个<b>私密 Gist</b>（文件名 <code>"+GF+"</code>，和蓝桥杯计划的同步文件互不影响，可以用同一个令牌）。打开页面、切回页面、每次改动 4 秒后、每 3 分钟都会自动同步。多设备同时改动时按每一项的修改时间合并，不会整份覆盖。</p>"+
+  '<div style="display:grid;gap:8px;max-width:560px"><label>GitHub 令牌（只需 gist 权限）<input id="syTok" type="password" autocomplete="off" style="width:100%" placeholder="ghp_… 或 github_pat_…" value="'+esc(SC.token||"")+'"></label>'+
+  '<label>同步 ID（可留空，会自动查找或新建）<input id="syGist" style="width:100%" placeholder="自动" value="'+esc(SC.gist||"")+'"></label>'+
+  '<label class="row"><input type="checkbox" id="syAuto"'+(SC.auto?" checked":"")+'> 自动同步</label>'+
+  '<div class="row"><button class="btn pr" id="syOn">保存并立即同步</button>'+(on?'<button class="btn" id="syNow">立即同步</button><button class="btn" id="syOff" style="color:var(--er)">在本设备断开</button>':"")+"</div></div>"+
+  "<p><b>步骤：</b>① 打开 <a href='https://github.com/settings/tokens/new?scopes=gist&description=henan-gk-sync' target='_blank' rel='noopener'>新建令牌（已预选 gist 权限）</a>，有效期选到考试之后，只勾 <code>gist</code>，生成后复制。② 在电脑上粘贴并点「保存并立即同步」。③ 手机、平板打开同一个网址，填同一个令牌后同步。令牌可以用下方「同步码 + 令牌」带过去。</p>"+
+  "<p class='note'>令牌只保存在本设备浏览器，不写进同步数据，只能读写 Gist。国内访问 GitHub 偶尔不稳定，失败会提示并在联网后重试，也可以用方式二。</p>"+
+  "<h3>方式二：同步码（不需要账号）</h3><p>在 A 设备复制同步码，通过微信或 QQ 的文件传输助手发给自己，在 B 设备粘贴后点「合并」，规则同样是逐项取最新。</p>"+
+  '<div class="row"><button class="btn" id="cpCode">复制同步码</button><button class="btn" id="cpCodeTok">复制同步码 + 令牌</button></div>'+
+  '<textarea id="codeIn" style="margin-top:8px;min-height:90px" placeholder="把另一台设备的同步码粘贴到这里"></textarea><div class="row" style="margin-top:6px"><button class="btn pr" id="mgCode">合并到本设备</button></div>'+
+  "<h3>方式三：导出 / 导入文件</h3>"+'<div class="row"><button class="btn" id="exp2">导出进度 JSON</button><label class="btn">导入并合并 JSON<input type="file" id="imp2" accept=".json,application/json" style="display:none"></label></div>'+
+  "<h3>手机和平板怎么打开</h3><p>你的蓝桥杯计划已经放在 GitHub Pages（<code>sorrow23.github.io/-/</code>）。把本文件上传到同一个仓库，例如命名为 <code>henan.html</code>，网址就是 <code>https://sorrow23.github.io/-/henan.html</code>；或者新建一个仓库放 <code>index.html</code>。三端打开同一个网址再配置同步。iPhone/iPad 用 Safari 的「分享 → 添加到主屏幕」，安卓用 Chrome/Edge 的「添加到主屏幕」。</p></div>";
+  const d2=$("#syncDot2"),d1=$("#syncDot");if(d2&&d1)d2.className=d1.className}
+function applyRemote(obj,label){S=merge(S,obj);save();buildPlan();cur=clamp(idxOf(todayStr()));fillSet();renderHead();alert(label+"：已按逐项最新合并到本设备");if(SC.token&&SC.auto)doSync(false)}
+function fallbackCopy(t,ok){const a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;top:0;left:0;opacity:0";document.body.appendChild(a);a.focus();a.select();a.setSelectionRange(0,t.length);
+  let r=false;try{r=document.execCommand("copy")}catch(e){}a.remove();if(r)alert(ok);else{const b=$("#codeIn");if(b){b.value=t;b.select()}alert("浏览器不允许自动复制，已放进下方输入框，请长按全选后手动复制")}}
+function copyText(t,ok){if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(()=>alert(ok),()=>fallbackCopy(t,ok));else fallbackCopy(t,ok)}
+function exportFile(){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(S,null,1)],{type:"application/json"}));a.download="henan-gk-progress-"+todayStr()+".json";document.body.appendChild(a);a.click();a.remove()}
+function importFile(f){if(!f)return;const r=new FileReader();r.onload=()=>{try{applyRemote(JSON.parse(r.result),"导入成功");showTab(document.querySelector("nav button.on").dataset.t)}catch(e){alert("文件格式不正确")}};r.readAsText(f)}
+/* ===================== 事件 ===================== */
+function go(i){cur=clamp(i);showTab("plan");if(isNarrow()){$("#side").classList.add("fold");$("#sideTg").textContent="📅 展开日历";const y=$("#day").getBoundingClientRect().top+window.scrollY-50;window.scrollTo({top:Math.max(0,y)})}else window.scrollTo({top:0})}
+function goUnit(u){if(UD[u]!=null)go(UD[u]);else alert("D"+(u+1)+" 已完成或不在当前日程里。")}
+function showTab(t){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  document.querySelectorAll(".tab").forEach(s=>s.classList.toggle("on",s.id==="t-"+t));
+  if(t==="wrong")renderWrong();if(t==="prog")renderProg();if(t==="guide")renderGuide();if(t==="plan")renderPlan();if(t==="sync")renderSync()}
+function updBar(){const p=dayPct(cur);$("#dayBar").style.width=p+"%";$("#dayPctT").textContent="今日完成度 "+p+"%";renderHead();renderSide()}
+function replan(){
+  if(!confirm("从今天起，把所有还没 100% 完成的内容单元重新排到考试日之前；已完成的单元不再出现。勾选、笔记、错题和分数都会保留，并同步到其他设备。确定吗？"))return;
+  const ex=[];for(let u=0;u<N;u++)if(u!==UA_X&&u!==UB_X&&pct(u)>=100)ex.push(u);
+  S.excl=ex;S.start=todayStr();touchSet();save();buildPlan();cur=clamp(idxOf(todayStr()));fillSet();showTab("plan");
+  alert("已重新排期：剩余 "+LN+" 个单元排进 "+AV+" 天"+(LN>AV?"（含合并日）":"")+"。")}
+$("#nav").addEventListener("click",e=>{const b=e.target.closest("button");if(b)showTab(b.dataset.t)});
+$("#prev").onclick=()=>go(cur-1);$("#next").onclick=()=>go(cur+1);$("#today").onclick=()=>go(idxOf(todayStr()));
+$("#pick").onchange=e=>{if(e.target.value)go(idxOf(e.target.value))};
+$("#sideTg").onclick=()=>{const f=$("#side").classList.toggle("fold");$("#sideTg").textContent=f?"📅 展开日历":"📅 收起日历";renderSide()};
+$("#side").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
+$("#day").addEventListener("change",e=>{const t=e.target;
+  if(t.dataset.id!=null&&t.dataset.u!=null){const u=+t.dataset.u;(S.checks[u]=S.checks[u]||{})[t.dataset.id]=t.checked;touch("c:"+u+":"+t.dataset.id);save();t.closest(".ck").classList.toggle("done",t.checked);updBar()}
+  if(t.dataset.b){const k=dateOf(cur);(S.bchk[k]=S.bchk[k]||{})[t.dataset.b]=t.checked;touch("b:"+k+":"+t.dataset.b);save();t.closest(".ck").classList.toggle("done",t.checked);updBar()}
+  if(t.id==="lgMin"||t.id==="lgMood"){const k=dateOf(cur);S.logs[k]={min:$("#lgMin").value,mood:$("#lgMood").value};touch("l:"+k);save()}});
+$("#day").addEventListener("input",e=>{const n=e.target.dataset.note;if(n!=null){S.notes[n]=e.target.value;touch("n:"+n);save()}});
+$("#day").addEventListener("click",e=>{const t=e.target;
+  if(t.dataset.tw!=null){showTab("wrong");$("#wD").value=+t.dataset.tw+1;$("#wT").focus()}
+  if(t.dataset.tm!=null){showTab("prog");const nm=$("#mName");if(nm){nm.value=D[+t.dataset.tm].t.slice(0,30);$("#mkCard").scrollIntoView({block:"start"});$("#mX").focus()}}
+  if(t.dataset.gou!=null){e.preventDefault();goUnit(+t.dataset.gou)}
+  if(t.id==="replan2")replan()});
+$("#t-wrong").addEventListener("click",e=>{const t=e.target,td=todayStr(),now=Date.now(),find=id=>S.wrong.find(w=>w.id===id);
+  if(t.id==="wAdd"){const title=$("#wT").value.trim();if(!title){alert("请填写题目来源");return}
+    S.wrong.push({id:now.toString(36)+Math.random().toString(36).slice(2,6),t:title,mod:$("#wM").value,day:Math.max(1,Math.min(N,+$("#wD").value||1)),cause:$("#wC").value,idea:$("#wI").value,date:td,st:0,next:fd(pd(td)+864e5),ok:false,ut:now});save();wf="ing";renderWrong();return}
+  if(t.dataset.wf){wf=t.dataset.wf;renderWrong()}
+  if(t.dataset.wr){const w=find(t.dataset.wr);w.st++;if(w.st>=IV.length)w.ok=true;else w.next=fd(pd(td)+IV[w.st]*864e5);w.ut=now;save();renderWrong()}
+  if(t.dataset.wx){const w=find(t.dataset.wx);w.next=fd(pd(td)+864e5);w.ut=now;save();renderWrong()}
+  if(t.dataset.wd&&confirm("确定删除这道错题？")){S.del[t.dataset.wd]=now;S.wrong=S.wrong.filter(w=>w.id!==t.dataset.wd);save();renderWrong()}
+  if(t.dataset.wgo)goUnit(+t.dataset.wgo-1)});
+$("#t-prog").addEventListener("click",e=>{const t=e.target,now=Date.now();
+  if(t.dataset.go2)go(+t.dataset.go2);
+  if(t.id==="replan3")replan();
+  if(t.id==="mAdd"){const v=id=>{const x=$(id).value.trim();return x===""?null:Math.max(0,Math.min(100,+x))};const x=v("#mX"),s=v("#mS"),a=v("#mA");
+    if(x==null&&s==null&&a==null){alert("至少填一个分数");return}
+    S.mk.push({id:"m"+now.toString(36)+Math.random().toString(36).slice(2,5),date:$("#mDate").value||todayStr(),name:$("#mName").value.trim(),x:x,s:s,a:a,ut:now});save();renderProg()}
+  if(t.dataset.md&&confirm("删除这条分数记录？")){S.del[t.dataset.md]=now;S.mk=S.mk.filter(m=>m.id!==t.dataset.md);save();renderProg()}
+  if(t.id==="exp")exportFile();
+  if(t.id==="rst"&&confirm("确定清空所有勾选、笔记、错题和分数？已开启同步时，其他设备上的记录也会一起清空。建议先导出。")){
+    const k={start:todayStr(),exA:S.exA,exB:S.exB,wd:S.wd,we:S.we,rst:now,setT:now};S=Object.assign(defaults(),k);save();buildPlan();cur=clamp(idxOf(todayStr()));fillSet();renderHead();renderProg()}});
+$("#t-prog").addEventListener("change",e=>{if(e.target.id==="imp")importFile(e.target.files[0])});
+$("#t-sync").addEventListener("click",e=>{const t=e.target;
+  if(t.id==="syOn"){const tok=$("#syTok").value.trim();if(!tok){alert("请填写令牌");return}
+    if(tok!==SC.token)SC.gist=null;SC.token=tok;SC.gist=$("#syGist").value.trim()||SC.gist||null;SC.auto=$("#syAuto").checked;saveSC();renderSync();doSync(true)}
+  if(t.id==="syNow")doSync(true);
+  if(t.id==="syOff"&&confirm("在本设备断开同步？云端数据和其他设备不受影响。")){SC={auto:true};saveSC();setSync("","未配置");renderSync()}
+  if(t.id==="cpCode")copyText(makeCode(),"同步码已复制，发到另一台设备后粘贴合并即可");
+  if(t.id==="cpCodeTok"){if(!SC.token){alert("本设备还没配置令牌");return}copyText("HNGKT:"+b64e(JSON.stringify({token:SC.token,gist:SC.gist}))+"\n"+makeCode(),"已复制（含令牌，请只发给自己）")}
+  if(t.id==="mgCode"){const raw=$("#codeIn").value.trim();if(!raw){alert("请先粘贴同步码");return}
+    try{let data=raw;const m=raw.match(/HNGKT:(\S+)/);
+      if(m){const c=JSON.parse(b64d(m[1]));SC.token=c.token;SC.gist=c.gist;saveSC();data=raw.replace(m[0],"").trim()}
+      if(data)applyRemote(readCode(data),"同步码合并成功");else alert("令牌已配置");
+      renderSync();if(m)doSync(true)}catch(err){alert("同步码不完整或格式不对："+err.message)}}
+  if(t.id==="exp2")exportFile()});
+$("#t-sync").addEventListener("change",e=>{if(e.target.id==="imp2")importFile(e.target.files[0]);if(e.target.id==="syAuto"){SC.auto=e.target.checked;saveSC()}});
+function fillSet(){$("#sStart").value=S.start;$("#sExB").value=S.exB||"";$("#sExA").value=S.exA||"";$("#sWd").value=S.wd;$("#sWe").value=S.we}
+$("#sSave").onclick=()=>{if($("#sStart").value)S.start=$("#sStart").value;if($("#sExB").value)S.exB=$("#sExB").value;S.exA=$("#sExA").value||"";
+  S.wd=+$("#sWd").value||3;S.we=+$("#sWe").value||6;touchSet();save();buildPlan();cur=clamp(idxOf(todayStr()));showTab(document.querySelector("nav button.on").dataset.t);alert("已保存并重新生成排期")};
+$("#sBack").onclick=()=>{if($("#sExB").value)S.exB=$("#sExB").value;S.exA=$("#sExA").value||"";replan()};
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&SC.token&&SC.auto)doSync(false)});
+window.addEventListener("online",()=>{if(SC.token&&SC.auto)doSync(false)});
+setInterval(()=>{if(document.visibilityState==="visible"&&SC.token&&SC.auto)doSync(false)},180000);
+let rzT;window.addEventListener("resize",()=>{clearTimeout(rzT);rzT=setTimeout(()=>{if(document.querySelector("nav button.on").dataset.t==="plan")renderSide()},200)});
+save(true);buildPlan();cur=clamp(idxOf(todayStr()));fillSet();renderPlan();setSync("",syncMsg);
+if(SC.token&&SC.auto)doSync(false);
+</script>
+</body>
+</html>
